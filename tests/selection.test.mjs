@@ -163,11 +163,12 @@ check('device collisions, duplicate lines and out-of-bounds pastes fail atomical
   assert.deepEqual(source, before);
 });
 
-check('merging respects the existing blueprint device limit', () => {
+check('merging into a blueprint with many devices still places the fragment', () => {
   const full = layout(Array.from({ length: 160 }, (_, i) => node(i % 40, Math.floor(i / 40), 'unit')));
   const fragment = C.copyFragment(layout([node(0, 0, 'unit')]), buildings);
-  assert.throws(() => C.mergeFragment(full, fragment, { x: 0, z: 10 }, buildings), /160/);
-  assert.equal(full.nodes.length, 160);
+  const merged = C.mergeFragment(full, fragment, { x: 0, z: 10 }, buildings);
+  assert.equal(merged.nodes.length, 161);
+  assert.equal(full.nodes.length, 160, 'merge must not mutate the source layout');
 });
 
 const previousStorage = globalThis.localStorage;

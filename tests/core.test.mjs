@@ -284,14 +284,17 @@ check('size limits are enforced', () => {
   assert.throws(() => C.validate(e, buildings), /1–50/);
 });
 
-check('device count limit is enforced', () => {
+check('there is no device count limit, matching the game', () => {
   const d = layout();
-  d.nodes = Array.from({ length: C.MAX_NODES + 1 }, (_, i) => ({
-    templateId: 'udpipe_loader_1',
-    position: { x: i % 32, z: Math.floor(i / 32) },
+  d.size = { x: 50, z: 50 };
+  // One device every other cell, so the dense layout stays collision-free.
+  d.nodes = Array.from({ length: 400 }, (_, i) => ({
+    templateId: 'log_splitter',
+    position: { x: (i % 25) * 2, z: Math.floor(i / 25) * 2 },
     direction: 0,
   }));
-  assert.throws(() => C.validate(d, buildings), /160/);
+  assert.equal(C.MAX_NODES, Number.POSITIVE_INFINITY);
+  assert.equal(C.validate(d, buildings).nodes.length, 400);
 });
 
 check('presentation fields are validated', () => {
