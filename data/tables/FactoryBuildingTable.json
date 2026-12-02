@@ -1259,6 +1259,66 @@
     "roadAttachSide": 0,
     "type": 21
   },
+  "biscuitmountain_1": {
+    "allowPlayerMove": true,
+    "bandwidth": 0,
+    "bgOnPanel": "",
+    "buildCamState": "Factory/CCS_Fac_Building_Small",
+    "canBatchModeTogglePower": false,
+    "canBatchSelect": true,
+    "canDelete": true,
+    "defaultRendererTemplate": "normal__0",
+    "delConfirmText": {
+      "id": 0,
+      "text": ""
+    },
+    "desc": {
+      "id": -551957861672256872,
+      "text": ""
+    },
+    "iconOnPanel": "icon_port_decorate_1",
+    "id": "biscuitmountain_1",
+    "inputPorts": [],
+    "limitType": 0,
+    "liquidEnabled": false,
+    "markInfoId": "mark_bd_decorate_biscuitmountain_1",
+    "modelHeight": 3.5,
+    "name": {
+      "id": 7062630139453152497,
+      "text": ""
+    },
+    "needPower": false,
+    "onlyShowOnMain": false,
+    "outputPorts": [],
+    "placeDomainLimitCnt": [],
+    "placeDomains": [],
+    "placeLevels": [],
+    "powerConsume": 0,
+    "quickBarFacRegionTypeFlags": 0,
+    "quickBarType": "",
+    "range": {
+      "depth": 4,
+      "height": 4,
+      "width": 4,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "recommendDomains": [],
+    "rendererTemplateMap": {
+      "normal__0": {
+        "logisticBaseUnit": "",
+        "machineId": "biscuitmountain_1",
+        "machineLevel": 0,
+        "machineModeType": "normal",
+        "machineRenderId": "biscuitmountain_1",
+        "nonLogisticBaseUnit": "",
+        "suppressExternalDither": true
+      }
+    },
+    "roadAttachSide": 0,
+    "type": 42
+  },
   "burger_1": {
     "allowPlayerMove": true,
     "bandwidth": 0,
@@ -1307,12 +1367,12 @@
     "recommendDomains": [],
     "rendererTemplateMap": {
       "normal__0": {
-        "logisticBaseUnit": "",
+        "logisticBaseUnit": "pedestal+1_001_04x04_01",
         "machineId": "burger_1",
         "machineLevel": 0,
         "machineModeType": "normal",
         "machineRenderId": "burger_1",
-        "nonLogisticBaseUnit": "",
+        "nonLogisticBaseUnit": "pedestal+1_001_04x04_01",
         "suppressExternalDither": true
       }
     },
@@ -1351,7 +1411,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 5,
     "quickBarFacRegionTypeFlags": 3,
@@ -1695,7 +1758,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 20,
     "quickBarFacRegionTypeFlags": 3,
@@ -1777,6 +1843,66 @@
         "machineModeType": "normal",
         "machineRenderId": "crystal_ball_1",
         "nonLogisticBaseUnit": "",
+        "suppressExternalDither": true
+      }
+    },
+    "roadAttachSide": 0,
+    "type": 42
+  },
+  "dg017oven_1": {
+    "allowPlayerMove": true,
+    "bandwidth": 0,
+    "bgOnPanel": "",
+    "buildCamState": "Factory/CCS_Fac_Building_Small",
+    "canBatchModeTogglePower": false,
+    "canBatchSelect": true,
+    "canDelete": true,
+    "defaultRendererTemplate": "normal__0",
+    "delConfirmText": {
+      "id": 0,
+      "text": ""
+    },
+    "desc": {
+      "id": 7624412465315647176,
+      "text": ""
+    },
+    "iconOnPanel": "icon_port_decorate_1",
+    "id": "dg017oven_1",
+    "inputPorts": [],
+    "limitType": 0,
+    "liquidEnabled": false,
+    "markInfoId": "mark_bd_decorate_dg017oven_1",
+    "modelHeight": 7.300000190734863,
+    "name": {
+      "id": 1268708985853595039,
+      "text": ""
+    },
+    "needPower": false,
+    "onlyShowOnMain": false,
+    "outputPorts": [],
+    "placeDomainLimitCnt": [],
+    "placeDomains": [],
+    "placeLevels": [],
+    "powerConsume": 0,
+    "quickBarFacRegionTypeFlags": 0,
+    "quickBarType": "",
+    "range": {
+      "depth": 5,
+      "height": 8,
+      "width": 5,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "recommendDomains": [],
+    "rendererTemplateMap": {
+      "normal__0": {
+        "logisticBaseUnit": "pedestal+1_001_05x05_03",
+        "machineId": "dg017oven_1",
+        "machineLevel": 0,
+        "machineModeType": "normal",
+        "machineRenderId": "dg017oven_1",
+        "nonLogisticBaseUnit": "pedestal+1_001_05x05_03",
         "suppressExternalDither": true
       }
     },
@@ -2038,7 +2164,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 20,
     "quickBarFacRegionTypeFlags": 3,
@@ -2307,7 +2436,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 10,
     "quickBarFacRegionTypeFlags": 3,
@@ -2387,7 +2519,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -2672,7 +2807,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 20,
     "quickBarFacRegionTypeFlags": 3,
@@ -2888,7 +3026,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 5,
     "quickBarFacRegionTypeFlags": 3,
@@ -3052,7 +3193,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 5,
     "quickBarFacRegionTypeFlags": 0,
@@ -3130,7 +3274,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 3,
@@ -3262,7 +3409,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 50,
     "quickBarFacRegionTypeFlags": 3,
@@ -3360,7 +3510,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 7,
@@ -3526,7 +3679,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 5,
     "quickBarFacRegionTypeFlags": 3,
@@ -3553,6 +3709,66 @@
     },
     "roadAttachSide": 0,
     "type": 6
+  },
+  "horse_1": {
+    "allowPlayerMove": true,
+    "bandwidth": 0,
+    "bgOnPanel": "",
+    "buildCamState": "Factory/CCS_Fac_Building_Small",
+    "canBatchModeTogglePower": false,
+    "canBatchSelect": true,
+    "canDelete": true,
+    "defaultRendererTemplate": "normal__0",
+    "delConfirmText": {
+      "id": 0,
+      "text": ""
+    },
+    "desc": {
+      "id": 5025092673230069035,
+      "text": ""
+    },
+    "iconOnPanel": "icon_port_decorate_1",
+    "id": "horse_1",
+    "inputPorts": [],
+    "limitType": 0,
+    "liquidEnabled": false,
+    "markInfoId": "mark_bd_decorate_horse_1",
+    "modelHeight": 2.200000047683716,
+    "name": {
+      "id": 7746509978726769584,
+      "text": ""
+    },
+    "needPower": false,
+    "onlyShowOnMain": false,
+    "outputPorts": [],
+    "placeDomainLimitCnt": [],
+    "placeDomains": [],
+    "placeLevels": [],
+    "powerConsume": 0,
+    "quickBarFacRegionTypeFlags": 0,
+    "quickBarType": "",
+    "range": {
+      "depth": 1,
+      "height": 3,
+      "width": 1,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "recommendDomains": [],
+    "rendererTemplateMap": {
+      "normal__0": {
+        "logisticBaseUnit": "",
+        "machineId": "horse_1",
+        "machineLevel": 0,
+        "machineModeType": "normal",
+        "machineRenderId": "horse_1",
+        "nonLogisticBaseUnit": "",
+        "suppressExternalDither": true
+      }
+    },
+    "roadAttachSide": 0,
+    "type": 42
   },
   "jail_1": {
     "allowPlayerMove": true,
@@ -3664,7 +3880,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -3706,7 +3925,7 @@
       "text": ""
     },
     "desc": {
-      "id": 3083677699693606037,
+      "id": -2303963420659858719,
       "text": ""
     },
     "iconOnPanel": "icon_port_liquid_cleaner_1",
@@ -3735,14 +3954,16 @@
     "markInfoId": "mark_bd_formula_liquid_cleaner_1",
     "modelHeight": 3.4000000953674316,
     "name": {
-      "id": -7349549195938711637,
+      "id": 6148785564227829538,
       "text": ""
     },
     "needPower": true,
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 50,
     "quickBarFacRegionTypeFlags": 3,
@@ -3976,7 +4197,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 50,
     "quickBarFacRegionTypeFlags": 3,
@@ -4065,7 +4289,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -4161,7 +4388,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 7,
@@ -4259,7 +4489,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -4339,7 +4572,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 3,
@@ -4494,6 +4730,406 @@
     },
     "roadAttachSide": 0,
     "type": 31
+  },
+  "magic_balancer_1": {
+    "allowPlayerMove": true,
+    "bandwidth": 2,
+    "bgOnPanel": "bg_port_magic_balancer_1",
+    "buildCamState": "Factory/CCS_Fac_Building_Large",
+    "canBatchModeTogglePower": true,
+    "canBatchSelect": true,
+    "canDelete": true,
+    "defaultRendererTemplate": "normal__0",
+    "delConfirmText": {
+      "id": 0,
+      "text": ""
+    },
+    "desc": {
+      "id": 8685218740569232832,
+      "text": ""
+    },
+    "iconOnPanel": "icon_port_magic_balancer_1",
+    "id": "magic_balancer_1",
+    "inputPorts": [
+      {
+        "index": 0,
+        "isOutput": 0,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 4
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      },
+      {
+        "index": 1,
+        "isOutput": 0,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 1,
+            "y": 0,
+            "z": 4
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      },
+      {
+        "index": 2,
+        "isOutput": 0,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 2,
+            "y": 0,
+            "z": 4
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      },
+      {
+        "index": 3,
+        "isOutput": 0,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 3,
+            "y": 0,
+            "z": 4
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      },
+      {
+        "index": 4,
+        "isOutput": 0,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 4,
+            "y": 0,
+            "z": 4
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      }
+    ],
+    "limitType": 0,
+    "liquidEnabled": true,
+    "markInfoId": "mark_bd_magic_balancer_1",
+    "modelHeight": 5.099999904632568,
+    "name": {
+      "id": 3901204866740063239,
+      "text": ""
+    },
+    "needPower": true,
+    "onlyShowOnMain": false,
+    "outputPorts": [
+      {
+        "index": 0,
+        "isOutput": 1,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      },
+      {
+        "index": 1,
+        "isOutput": 1,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      },
+      {
+        "index": 2,
+        "isOutput": 1,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 2,
+            "y": 0,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      },
+      {
+        "index": 3,
+        "isOutput": 1,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 3,
+            "y": 0,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      },
+      {
+        "index": 4,
+        "isOutput": 1,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 4,
+            "y": 0,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      }
+    ],
+    "placeDomainLimitCnt": [],
+    "placeDomains": [
+      "domain_2"
+    ],
+    "placeLevels": [],
+    "powerConsume": 50,
+    "quickBarFacRegionTypeFlags": 3,
+    "quickBarType": "assemble_machine",
+    "range": {
+      "depth": 5,
+      "height": 5,
+      "width": 5,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "recommendDomains": [
+      "domain_2"
+    ],
+    "rendererTemplateMap": {
+      "normal__0": {
+        "logisticBaseUnit": "pedestal+1_001_05x05_01",
+        "machineId": "magic_balancer_1",
+        "machineLevel": 0,
+        "machineModeType": "normal",
+        "machineRenderId": "magic_balancer_1",
+        "nonLogisticBaseUnit": "pedestal+1_001_05x05_03",
+        "suppressExternalDither": false
+      }
+    },
+    "roadAttachSide": 0,
+    "type": 6
+  },
+  "magic_spawner_1": {
+    "allowPlayerMove": true,
+    "bandwidth": 2,
+    "bgOnPanel": "bg_port_magic_spawner_1",
+    "buildCamState": "Factory/CCS_Fac_Building_Large",
+    "canBatchModeTogglePower": true,
+    "canBatchSelect": true,
+    "canDelete": true,
+    "defaultRendererTemplate": "gas__0",
+    "delConfirmText": {
+      "id": 0,
+      "text": ""
+    },
+    "desc": {
+      "id": 4013762407762084616,
+      "text": ""
+    },
+    "iconOnPanel": "icon_port_magic_spawner_1",
+    "id": "magic_spawner_1",
+    "inputPorts": [
+      {
+        "index": 0,
+        "isOutput": 0,
+        "isPipe": true,
+        "trans": {
+          "position": {
+            "x": 2,
+            "y": 3,
+            "z": 4
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      }
+    ],
+    "limitType": 0,
+    "liquidEnabled": true,
+    "markInfoId": "mark_bd_magic_spawner_1",
+    "modelHeight": 5.099999904632568,
+    "name": {
+      "id": 2265489188653974336,
+      "text": ""
+    },
+    "needPower": false,
+    "onlyShowOnMain": false,
+    "outputPorts": [],
+    "placeDomainLimitCnt": [],
+    "placeDomains": [
+      "domain_2"
+    ],
+    "placeLevels": [],
+    "powerConsume": 0,
+    "quickBarFacRegionTypeFlags": 3,
+    "quickBarType": "basic_machine",
+    "range": {
+      "depth": 5,
+      "height": 5,
+      "width": 5,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "recommendDomains": [
+      "domain_2"
+    ],
+    "rendererTemplateMap": {
+      "gas__0": {
+        "logisticBaseUnit": "pedestal+1_001_05x05_03",
+        "machineId": "magic_spawner_1",
+        "machineLevel": 0,
+        "machineModeType": "gas",
+        "machineRenderId": "magic_spawner_1",
+        "nonLogisticBaseUnit": "pedestal+1_001_05x05_03",
+        "suppressExternalDither": false
+      }
+    },
+    "roadAttachSide": 0,
+    "type": 45
+  },
+  "magic_spawner_2": {
+    "allowPlayerMove": true,
+    "bandwidth": 2,
+    "bgOnPanel": "bg_port_magic_spawner_2",
+    "buildCamState": "Factory/CCS_Fac_Building_Large",
+    "canBatchModeTogglePower": true,
+    "canBatchSelect": true,
+    "canDelete": true,
+    "defaultRendererTemplate": "gas__0",
+    "delConfirmText": {
+      "id": 0,
+      "text": ""
+    },
+    "desc": {
+      "id": -3094831020627991026,
+      "text": ""
+    },
+    "iconOnPanel": "icon_port_magic_spawner_2",
+    "id": "magic_spawner_2",
+    "inputPorts": [
+      {
+        "index": 0,
+        "isOutput": 0,
+        "isPipe": true,
+        "trans": {
+          "position": {
+            "x": 2,
+            "y": 3,
+            "z": 4
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      }
+    ],
+    "limitType": 0,
+    "liquidEnabled": true,
+    "markInfoId": "mark_bd_magic_spawner_2",
+    "modelHeight": 5.099999904632568,
+    "name": {
+      "id": 2472516591559753436,
+      "text": ""
+    },
+    "needPower": false,
+    "onlyShowOnMain": false,
+    "outputPorts": [],
+    "placeDomainLimitCnt": [],
+    "placeDomains": [
+      "domain_2"
+    ],
+    "placeLevels": [],
+    "powerConsume": 0,
+    "quickBarFacRegionTypeFlags": 3,
+    "quickBarType": "basic_machine",
+    "range": {
+      "depth": 5,
+      "height": 5,
+      "width": 5,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "recommendDomains": [
+      "domain_2"
+    ],
+    "rendererTemplateMap": {
+      "gas__0": {
+        "logisticBaseUnit": "pedestal+1_001_05x05_03",
+        "machineId": "magic_spawner_2",
+        "machineLevel": 0,
+        "machineModeType": "gas",
+        "machineRenderId": "magic_spawner_2",
+        "nonLogisticBaseUnit": "pedestal+1_001_05x05_03",
+        "suppressExternalDither": false
+      }
+    },
+    "roadAttachSide": 0,
+    "type": 45
   },
   "marker_1": {
     "allowPlayerMove": true,
@@ -4699,7 +5335,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 3,
@@ -4813,7 +5452,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 5,
     "quickBarFacRegionTypeFlags": 3,
@@ -4925,7 +5567,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 10,
     "quickBarFacRegionTypeFlags": 3,
@@ -5055,7 +5700,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 3,
@@ -5255,7 +5903,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 50,
     "quickBarFacRegionTypeFlags": 3,
@@ -5523,7 +6174,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 100,
     "quickBarFacRegionTypeFlags": 3,
@@ -5552,6 +6206,66 @@
     },
     "roadAttachSide": 0,
     "type": 27
+  },
+  "mushman_1": {
+    "allowPlayerMove": true,
+    "bandwidth": 0,
+    "bgOnPanel": "",
+    "buildCamState": "Factory/CCS_Fac_Building_Small",
+    "canBatchModeTogglePower": false,
+    "canBatchSelect": true,
+    "canDelete": true,
+    "defaultRendererTemplate": "normal__0",
+    "delConfirmText": {
+      "id": 0,
+      "text": ""
+    },
+    "desc": {
+      "id": -4653895125788243730,
+      "text": ""
+    },
+    "iconOnPanel": "icon_port_decorate_1",
+    "id": "mushman_1",
+    "inputPorts": [],
+    "limitType": 0,
+    "liquidEnabled": false,
+    "markInfoId": "mark_bd_decorate_mushman_1",
+    "modelHeight": 3.0,
+    "name": {
+      "id": -5377362345310316519,
+      "text": ""
+    },
+    "needPower": false,
+    "onlyShowOnMain": false,
+    "outputPorts": [],
+    "placeDomainLimitCnt": [],
+    "placeDomains": [],
+    "placeLevels": [],
+    "powerConsume": 0,
+    "quickBarFacRegionTypeFlags": 0,
+    "quickBarType": "",
+    "range": {
+      "depth": 3,
+      "height": 2,
+      "width": 3,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "recommendDomains": [],
+    "rendererTemplateMap": {
+      "normal__0": {
+        "logisticBaseUnit": "",
+        "machineId": "mushman_1",
+        "machineLevel": 0,
+        "machineModeType": "normal",
+        "machineRenderId": "mushman_1",
+        "nonLogisticBaseUnit": "",
+        "suppressExternalDither": true
+      }
+    },
+    "roadAttachSide": 0,
+    "type": 42
   },
   "pear_blossom_bonsai_1": {
     "allowPlayerMove": true,
@@ -5894,7 +6608,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 20,
     "quickBarFacRegionTypeFlags": 3,
@@ -5954,7 +6671,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 7,
@@ -6078,7 +6798,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 7,
@@ -6202,7 +6925,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -6297,7 +7023,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 3,
@@ -6357,7 +7086,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -6435,7 +7167,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 10,
     "quickBarFacRegionTypeFlags": 3,
@@ -6515,7 +7250,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 20,
     "quickBarFacRegionTypeFlags": 3,
@@ -6809,7 +7547,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 10,
     "quickBarFacRegionTypeFlags": 3,
@@ -6990,7 +7731,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 10,
     "quickBarFacRegionTypeFlags": 3,
@@ -7119,7 +7863,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -7179,7 +7926,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -7239,7 +7989,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 4,
@@ -8219,7 +8972,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -8281,7 +9037,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -8343,7 +9102,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 4,
@@ -8403,7 +9165,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 4,
@@ -8463,7 +9228,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 4,
@@ -8523,7 +9291,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 4,
@@ -8583,7 +9354,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 4,
@@ -8771,7 +9545,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -8833,7 +9610,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -9804,7 +10584,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 10,
     "quickBarFacRegionTypeFlags": 7,
@@ -9884,7 +10667,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -9928,7 +10714,7 @@
       "text": ""
     },
     "desc": {
-      "id": -7313508187640255748,
+      "id": -4187956013319464999,
       "text": ""
     },
     "iconOnPanel": "icon_port_decorate_1",
@@ -10110,7 +10896,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 5,
     "quickBarFacRegionTypeFlags": 3,
@@ -10274,7 +11063,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -10540,7 +11332,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 50,
     "quickBarFacRegionTypeFlags": 3,
@@ -10806,7 +11601,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 20,
     "quickBarFacRegionTypeFlags": 3,
@@ -10953,7 +11751,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 50,
     "quickBarFacRegionTypeFlags": 7,
@@ -11179,7 +11980,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 50,
     "quickBarFacRegionTypeFlags": 3,
@@ -11250,7 +12054,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 5,
     "quickBarFacRegionTypeFlags": 3,
@@ -11310,7 +12117,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 5,
     "quickBarFacRegionTypeFlags": 3,
@@ -11370,7 +12180,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -11448,7 +12261,9 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 7,
@@ -11545,7 +12360,9 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 7,
@@ -11625,7 +12442,9 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 7,
@@ -11722,7 +12541,9 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 7,
@@ -11862,7 +12683,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 3,
@@ -11922,7 +12746,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 0,
@@ -11990,7 +12817,10 @@
     "onlyShowOnMain": false,
     "outputPorts": [],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 0,
     "quickBarFacRegionTypeFlags": 7,
@@ -12258,7 +13088,10 @@
       }
     ],
     "placeDomainLimitCnt": [],
-    "placeDomains": [],
+    "placeDomains": [
+      "domain_1",
+      "domain_2"
+    ],
     "placeLevels": [],
     "powerConsume": 10,
     "quickBarFacRegionTypeFlags": 3,
@@ -12285,6 +13118,122 @@
     },
     "roadAttachSide": 0,
     "type": 6
+  },
+  "wonder_supply_port_1": {
+    "allowPlayerMove": true,
+    "bandwidth": 2,
+    "bgOnPanel": "bg_port_wonder_supply_port_1",
+    "buildCamState": "Factory/CCS_Fac_Building_Medium",
+    "canBatchModeTogglePower": false,
+    "canBatchSelect": true,
+    "canDelete": true,
+    "defaultRendererTemplate": "normal__0",
+    "delConfirmText": {
+      "id": 0,
+      "text": ""
+    },
+    "desc": {
+      "id": -4744900748653921973,
+      "text": ""
+    },
+    "iconOnPanel": "icon_port_supplyport_1",
+    "id": "wonder_supply_port_1",
+    "inputPorts": [
+      {
+        "index": 0,
+        "isOutput": 0,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 2
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      },
+      {
+        "index": 1,
+        "isOutput": 0,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 1,
+            "y": 0,
+            "z": 2
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      },
+      {
+        "index": 2,
+        "isOutput": 0,
+        "isPipe": false,
+        "trans": {
+          "position": {
+            "x": 2,
+            "y": 0,
+            "z": 2
+          },
+          "rotation": {
+            "x": 0,
+            "y": 180,
+            "z": 0
+          }
+        }
+      }
+    ],
+    "limitType": 0,
+    "liquidEnabled": true,
+    "markInfoId": "mark_bd_wonder_supply_port_1",
+    "modelHeight": 4.099999904632568,
+    "name": {
+      "id": -1522180657685557042,
+      "text": ""
+    },
+    "needPower": false,
+    "onlyShowOnMain": false,
+    "outputPorts": [],
+    "placeDomainLimitCnt": [],
+    "placeDomains": [
+      "domain_2"
+    ],
+    "placeLevels": [],
+    "powerConsume": 0,
+    "quickBarFacRegionTypeFlags": 3,
+    "quickBarType": "storage",
+    "range": {
+      "depth": 3,
+      "height": 4,
+      "width": 3,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "recommendDomains": [
+      "domain_2"
+    ],
+    "rendererTemplateMap": {
+      "normal__0": {
+        "logisticBaseUnit": "pedestal+1_001_03x03_09",
+        "machineId": "wonder_supply_port_1",
+        "machineLevel": 0,
+        "machineModeType": "normal",
+        "machineRenderId": "wonder_supply_port_1",
+        "nonLogisticBaseUnit": "pedestal+1_001_03x03_03",
+        "suppressExternalDither": false
+      }
+    },
+    "roadAttachSide": 0,
+    "type": 44
   },
   "xiranite_oven_1": {
     "allowPlayerMove": true,

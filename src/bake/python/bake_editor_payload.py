@@ -154,9 +154,12 @@ def bake():
     # Direct equipment-manufacturing costs. The manual table is the equipment-only
     # subset of the same 1.5 game snapshot as the other packaged tables.
     construction_recipes = {}
+    alternate_recipes = {}
     material_ids = set()
     for table_name in ('FactoryHubCraftTable', 'FactoryManualCraftTable'):
-        for recipe_id, recipe in baker.table(table_name).items():
+        # Sorted so that the same inputs always produce the same payload, and so that an alternate
+        # handcraft (`_ap`) can never shadow the base recipe it duplicates.
+        for recipe_id, recipe in sorted(baker.table(table_name).items()):
             outcomes = recipe.get('outcomes', [])
             if len(outcomes) != 1:
                 continue
@@ -165,10 +168,15 @@ def bake():
             if not iid.startswith(('item_port_', 'item_log_')):
                 continue
             ingredients = recipe.get('ingredients')
-            cost = {'id': recipe_id, 'outputCount': outcome.get('count', 0),
-                    'ingredients': ingredients}
-            # Do not arbitrarily choose a variant if future tables add alternatives.
-            construction_recipes[iid] = None if iid in construction_recipes else cost
+            # 1.7.2 added alternate handcrafts (`*_ap`) for plants the base table already covers.
+            # Equipment cost must stay computable, so the first recipe by id wins and the duplicate
+            # is recorded instead of blanking the cost.
+            if iid in construction_recipes:
+                if construction_recipes[iid] is not None and construction_recipes[iid]['id'] != recipe_id:
+                    alternate_recipes[iid] = sorted({construction_recipes[iid]['id'], recipe_id})
+                continue
+            construction_recipes[iid] = {'id': recipe_id, 'outputCount': outcome.get('count', 0),
+                                         'ingredients': ingredients}
             if ingredients:
                 material_ids.update(ingredient['id'] for ingredient in ingredients)
 
@@ -371,6 +379,7 @@ def bake():
         'availableBadges': sum(bool(p['badge']) for p in products.values()),
         'missingBadges': [iid for iid, p in products.items() if not p['badge']],
         'factoryRowsWithoutItemMetadata': [iid for iid in factory_items if iid not in items],
+        'alternateConstructionRecipes': alternate_recipes,
         'gameEditableBuildings': [b['id'] for b in output if b['canModify']],
         'imagesEmitted': len(_emitted),
         'encodedBytes': sum(entry[3] for entry in _emitted.values()),

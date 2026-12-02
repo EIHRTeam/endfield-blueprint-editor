@@ -132,8 +132,12 @@ checks.check('real furnace, grinder, planter and soil recipes produce their dire
   const recipes = {};
   for (const row of Object.values({ ...load('FactoryHubCraftTable'), ...load('FactoryManualCraftTable') })) {
     assert.equal(row.outcomes.length, 1);
-    assert.ok(!recipes[row.outcomes[0].id], 'source recipes must be unambiguous');
-    recipes[row.outcomes[0].id] = recipe(row.ingredients, row.outcomes[0].count);
+    const outcome = row.outcomes[0];
+    // Only equipment (item_port_/item_log_) feeds the material summary. 1.7.2 added alternate
+    // handcrafts (`*_ap`) for plants, which are not equipment and must not be required to be unique.
+    if (!outcome.id.startsWith('item_port_')) continue;
+    assert.ok(!recipes[outcome.id], 'equipment recipes must be unambiguous');
+    recipes[outcome.id] = recipe(row.ingredients, outcome.count);
   }
   const reverse = load('FactoryBuildingItemReverseTable');
   const ids = ['furnance_1', 'grinder_1', 'planter_1', 'soil_moss_1'];

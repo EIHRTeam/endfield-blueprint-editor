@@ -4422,5 +4422,187 @@
     ],
     "pixelsPerUnit": 100.0,
     "objectId": "CAB-0ace63cbd625e90d18bcc258d1756266__-891282521971086335"
+  },
+  "machine_big/icon_port_decorate_1": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpaneliconbig/icon_port_decorate_1.png",
+    "file": "machine_big/icon_port_decorate_1.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
+  },
+  "machine_big/icon_port_liquid_clean_gate_1": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpaneliconbig/icon_port_liquid_clean_gate_1.png",
+    "file": "machine_big/icon_port_liquid_clean_gate_1.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
+  },
+  "machine_big/icon_port_liquid_recycle_gate_1": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpaneliconbig/icon_port_liquid_recycle_gate_1.png",
+    "file": "machine_big/icon_port_liquid_recycle_gate_1.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
+  },
+  "machine_icon/icon_port_magic_balancer_1": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpanelicon/icon_port_magic_balancer_1.png",
+    "file": "machine_icon/icon_port_magic_balancer_1.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
+  },
+  "machine_big/icon_port_magic_balancer_1": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpaneliconbig/icon_port_magic_balancer_1.png",
+    "file": "machine_big/icon_port_magic_balancer_1.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
+  },
+  "machine_icon/icon_port_magic_spawner_1": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpanelicon/icon_port_magic_spawner_1.png",
+    "file": "machine_icon/icon_port_magic_spawner_1.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
+  },
+  "machine_big/icon_port_magic_spawner_1": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpaneliconbig/icon_port_magic_spawner_1.png",
+    "file": "machine_big/icon_port_magic_spawner_1.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
+  },
+  "machine_icon/icon_port_magic_spawner_2": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpanelicon/icon_port_magic_spawner_2.png",
+    "file": "machine_icon/icon_port_magic_spawner_2.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
+  },
+  "machine_big/icon_port_magic_spawner_2": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpaneliconbig/icon_port_magic_spawner_2.png",
+    "file": "machine_big/icon_port_magic_spawner_2.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
+  },
+  "machine_big/icon_power_port_1": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpaneliconbig/icon_power_port_1.png",
+    "file": "machine_big/icon_power_port_1.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
+  },
+  "machine_big/icon_port_soil_1": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpaneliconbig/icon_port_soil_1.png",
+    "file": "machine_big/icon_port_soil_1.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
+  },
+  "machine_icon/icon_port_supplyport_1": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpanelicon/icon_port_supplyport_1.png",
+    "file": "machine_icon/icon_port_supplyport_1.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
+  },
+  "machine_big/icon_port_supplyport_1": {
+    "path": "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingpaneliconbig/icon_port_supplyport_1.png",
+    "file": "machine_big/icon_port_supplyport_1.png",
+    "width": 76,
+    "height": 76,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pixelsPerUnit": 100,
+    "objectId": ""
   }
 }

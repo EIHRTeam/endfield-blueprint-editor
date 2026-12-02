@@ -1,0 +1,790 @@
+{
+  "gameVersion": "1.7.2",
+  "sourceVersion": "1.7.2_12026241-3",
+  "source": "/home/cloudstack/sda/endfieldgamedata",
+  "tables": {
+    "FullBottleTable": {
+      "old": 67,
+      "source": 67,
+      "added": [],
+      "removed": [],
+      "changed": 0
+    },
+    "FactoryManualCraftTable": {
+      "old": 113,
+      "source": 115,
+      "added": [
+        "hdwk_jzmonk_1_mushbug_spmushroom1_1",
+        "hdwk_wgthorns_1_mushbug_spmushroom1_1"
+      ],
+      "removed": [],
+      "changed": 62
+    },
+    "FactoryBlueprintIconBGColorTable": {
+      "old": 7,
+      "source": 7,
+      "added": [],
+      "removed": [],
+      "changed": 0
+    },
+    "FactoryMachineCraftTable": {
+      "old": 342,
+      "source": 388,
+      "added": [
+        "component_copper_bright_cmpt_1",
+        "component_copper_hui_cmpt_1",
+        "component_copper_ming_cmpt_1",
+        "dismantler_copperjar_gas_copper_bright_clear_1",
+        "dismantler_copperjar_gas_copper_bright_turbid_1",
+        "dismantler_copperjar_gas_copper_enr_heng_1",
+        "dismantler_copperjar_xiranite_enr_heng_1",
+        "filling_copperjar_gas_copper_bright_clear_1",
+        "filling_copperjar_gas_copper_bright_turbid_1",
+        "filling_copperjar_gas_copper_enr_heng_1",
+        "filling_copperjar_gas_xiranite_enr_heng_1",
+        "formation_magic_heng_item_copper_enr_heng_1",
+        "formation_magic_heng_item_copper_enr_heng_2",
+        "formation_magic_heng_item_xiranite_enr_heng_1",
+        "formation_magic_heng_item_xiranite_enr_heng_2",
+        "formation_magic_hui_item_copper_hui_1",
+        "formation_magic_hui_item_copper_hui_2",
+        "formation_magic_hui_item_copper_hui_3",
+        "formation_magic_hui_item_copper_hui_4",
+        "formation_magic_hui_item_xiranite_hui_1",
+        "formation_magic_hui_item_xiranite_hui_2",
+        "formation_magic_hui_item_xiranite_hui_3",
+        "formation_magic_hui_item_xiranite_hui_4",
+        "formation_magic_ming_item_copper_ming_1",
+        "formation_magic_ming_item_copper_ming_2",
+        "formation_magic_ming_item_copper_ming_3",
+        "formation_magic_ming_item_copper_ming_4",
+        "formation_magic_ming_item_xiranite_ming_1",
+        "formation_magic_ming_item_xiranite_ming_2",
+        "formation_magic_ming_item_xiranite_ming_3",
+        "formation_magic_ming_item_xiranite_ming_4",
+        "gas_reactor_gas_copper_bright_clear_1",
+        "liquid_purifier_gas_copper_bright_clear_1",
+        "liquid_transmuter_2_copper_bright_1",
+        "liquid_transmuter_2_copper_enr_heng_1",
+        "liquid_transmuter_2_gas_copper_bright_clear_1",
+        "liquid_transmuter_2_gas_copper_enr_heng_1",
+        "liquid_transmuter_2_gas_xiranite_enr_heng_1",
+        "liquid_transmuter_2_xiranite_enr_heng_1",
+        "magic_balancer_1_copper_bright_1",
+        "magic_balancer_1_copper_enr",
+        "magic_balancer_1_xiranite_enr",
+        "tools_proc_battery_6_1",
+        "tools_proc_copper_bright_cube",
+        "tools_proc_copper_xiranite_hui",
+        "tools_proc_copper_xiranite_ming"
+      ],
+      "removed": [],
+      "changed": 342
+    },
+    "FactoryItemTable": {
+      "old": 645,
+      "source": 683,
+      "added": [
+        "item_copper_bright",
+        "item_copper_bright_cmpt",
+        "item_copper_bright_cube",
+        "item_copper_enr_heng",
+        "item_copper_hui",
+        "item_copper_hui_cmpt",
+        "item_copper_ming",
+        "item_copper_ming_cmpt",
+        "item_copper_xiranite_hui",
+        "item_copper_xiranite_ming",
+        "item_device_buff_mushroom_1",
+        "item_device_buff_mushroom_2",
+        "item_device_buff_mushroom_3",
+        "item_drop_mushbug_1",
+        "item_drop_mushro_1",
+        "item_gas_copper_bright_clear",
+        "item_gas_copper_bright_turbid",
+        "item_gas_copper_enr_heng",
+        "item_gas_xiranite_enr_heng",
+        "item_gasjar_copper_gas_copper_bright_clear",
+        "item_gasjar_copper_gas_copper_bright_turbid",
+        "item_gasjar_copper_gas_copper_enr_heng",
+        "item_gasjar_copper_gas_xiranite_enr_heng",
+        "item_jzmonk_1_mushbug_spmushroom1_1",
+        "item_plant_grass_spmushroom_1",
+        "item_port_biscuitmountain_1",
+        "item_port_dg017oven_1",
+        "item_port_horse_1",
+        "item_port_magic_balancer_1",
+        "item_port_magic_spawner_1",
+        "item_port_magic_spawner_2",
+        "item_port_mushman_1",
+        "item_port_wonder_supply_port_1",
+        "item_proc_battery_6",
+        "item_wgthorns_1_mushbug_spmushroom1_1",
+        "item_xiranite_enr_heng",
+        "item_xiranite_hui",
+        "item_xiranite_ming"
+      ],
+      "removed": [],
+      "changed": 9
+    },
+    "FactoryBuildingTable": {
+      "old": 128,
+      "source": 136,
+      "added": [
+        "biscuitmountain_1",
+        "dg017oven_1",
+        "horse_1",
+        "magic_balancer_1",
+        "magic_spawner_1",
+        "magic_spawner_2",
+        "mushman_1",
+        "wonder_supply_port_1"
+      ],
+      "removed": [],
+      "changed": 68
+    },
+    "FactoryMinerTable": {
+      "old": 4,
+      "source": 4,
+      "added": [],
+      "removed": [],
+      "changed": 0
+    },
+    "FactoryBlueprintMachineIconTable": {
+      "old": 65,
+      "source": 69,
+      "added": [
+        "magic_balancer_1",
+        "magic_spawner_1",
+        "magic_spawner_2",
+        "wonder_supply_port_1"
+      ],
+      "removed": [],
+      "changed": 0
+    },
+    "FullGasJarTable": {
+      "old": 8,
+      "source": 12,
+      "added": [
+        "item_gasjar_copper_gas_copper_bright_clear",
+        "item_gasjar_copper_gas_copper_bright_turbid",
+        "item_gasjar_copper_gas_copper_enr_heng",
+        "item_gasjar_copper_gas_xiranite_enr_heng"
+      ],
+      "removed": [],
+      "changed": 0
+    },
+    "ItemTable": {
+      "old": 3141,
+      "source": 3325,
+      "added": [
+        "achv_adv_wuling_box_5_1",
+        "achv_adv_wuling_campfire_5_1",
+        "achv_adv_wuling_ether_5_1",
+        "achv_adv_wuling_sweetpie_1",
+        "achv_bat_hard_9_2",
+        "achv_bat_hard_9_2_plate",
+        "achv_bat_mushro_blowoff_2",
+        "achv_event_blackjack_1_2",
+        "achv_event_blackjack_1_2_plate",
+        "achv_event_contingency_contract_1_3",
+        "achv_event_contingency_contract_1_3_plate",
+        "achv_event_doudizhu_1_2",
+        "achv_event_doudizhu_1_2_plate",
+        "achv_event_takestwo_2_2",
+        "achv_event_takestwo_2_2_plate",
+        "achv_event_wuling_challenge_dung_04_2",
+        "achv_event_wuling_challenge_dung_04_2_plate",
+        "achv_fac_techtree_jinlong_5_1",
+        "achv_fac_wonder_build_2",
+        "achv_fac_wonder_build_2_plate",
+        "achv_hide_mushbug_attract_2",
+        "achv_hide_secretbase_v1d7_1",
+        "achv_quest_minghe_2",
+        "achv_quest_sm2l11m1_2",
+        "achv_quest_sweetpie_2",
+        "business_card_topic_bp_1_7",
+        "business_card_topic_channel_1_7",
+        "business_card_topic_chr_0037_minghe",
+        "business_card_topic_chr_0040_sweetpie",
+        "chr_0037_minghe",
+        "chr_0040_sweetpie",
+        "gem_lance_0017_442",
+        "gem_lance_0017_663",
+        "gem_lance_0018_442",
+        "gem_lance_0018_663",
+        "gem_pistol_0013_442",
+        "gem_pistol_0013_663",
+        "item_activity_contract_gold_1",
+        "item_birthday_ap_supply_2027",
+        "item_bp_magic_balancer_1",
+        "item_bp_magic_spawner_1",
+        "item_bp_magic_spawner_2",
+        "item_bp_magic_spawner_heng",
+        "item_bp_magic_spawner_hui",
+        "item_bp_magic_spawner_ming",
+        "item_bp_wonder_supply_port_1",
+        "item_case_wpn_selfselect_bp_8",
+        "item_case_wpn_selfselect_gahca_1_6_2",
+        "item_case_wpn_selfselect_gahca_1_7_1",
+        "item_case_wpn_selfselect_gahca_aglina",
+        "item_case_wpn_selfselect_gahca_wulfa",
+        "item_char_ap_supply_sweetpie",
+        "item_char_equip_supply_minghe",
+        "item_char_equip_supply_sweetpie",
+        "item_charpotentialup_chr_0037_minghe",
+        "item_charpotentialup_chr_0040_sweetpie",
+        "item_collection_sweetpie_mushroom",
+        "item_copper_bright",
+        "item_copper_bright_cmpt",
+        "item_copper_bright_cube",
+        "item_copper_enr_heng",
+        "item_copper_hui",
+        "item_copper_hui_cmpt",
+        "item_copper_ming",
+        "item_copper_ming_cmpt",
+        "item_copper_xiranite_hui",
+        "item_copper_xiranite_ming",
+        "item_device_buff_mushroom_1",
+        "item_device_buff_mushroom_2",
+        "item_device_buff_mushroom_3",
+        "item_drop_mushbug_1",
+        "item_drop_mushro_1",
+        "item_equip_prime_enhance_wuling",
+        "item_equip_t4_parts_wuling00_body_07",
+        "item_equip_t4_parts_wuling00_body_07_preset_333",
+        "item_equip_t4_parts_wuling00_edc_07",
+        "item_equip_t4_parts_wuling00_edc_07_preset_333",
+        "item_equip_t4_parts_wuling00_hand_07",
+        "item_equip_t4_parts_wuling00_hand_07_preset_333",
+        "item_equip_t4_parts_wuling02_body_05",
+        "item_equip_t4_parts_wuling02_body_06",
+        "item_equip_t4_parts_wuling02_edc_03",
+        "item_equip_t4_parts_wuling02_hand_05",
+        "item_equip_t4_parts_wuling02_hand_06",
+        "item_equip_t4_suit_atb01_body_06",
+        "item_equip_t4_suit_atb01_body_07",
+        "item_equip_t4_suit_atb01_edc_07",
+        "item_equip_t4_suit_atb01_edc_08",
+        "item_equip_t4_suit_atb01_hand_04",
+        "item_equip_t4_suit_atb01_hand_05",
+        "item_equip_t4_suit_usp02_hand_06",
+        "item_factech_wuling_oven_amount_5",
+        "item_formu_t4_parts_wuling00_body_07",
+        "item_formu_t4_parts_wuling00_edc_07",
+        "item_formu_t4_parts_wuling00_hand_07",
+        "item_formu_t4_parts_wuling02_body_05",
+        "item_formu_t4_parts_wuling02_body_06",
+        "item_formu_t4_parts_wuling02_edc_03",
+        "item_formu_t4_parts_wuling02_hand_05",
+        "item_formu_t4_parts_wuling02_hand_06",
+        "item_formu_t4_suit_atb01_body_06",
+        "item_formu_t4_suit_atb01_body_07",
+        "item_formu_t4_suit_atb01_edc_07",
+        "item_formu_t4_suit_atb01_edc_08",
+        "item_formu_t4_suit_atb01_hand_04",
+        "item_formu_t4_suit_atb01_hand_05",
+        "item_formu_t4_suit_usp02_hand_06",
+        "item_formula_jzmonk_1_mushbug_spmushroom1_1",
+        "item_formula_wgthorns_1_mushbug_spmushroom1_1",
+        "item_gacha_introletter_1_6_2",
+        "item_gacha_introletter_1_7_1",
+        "item_gas_copper_bright_clear",
+        "item_gas_copper_bright_turbid",
+        "item_gas_copper_enr_heng",
+        "item_gas_xiranite_enr_heng",
+        "item_gasjar_copper_gas_copper_bright_clear",
+        "item_gasjar_copper_gas_copper_bright_turbid",
+        "item_gasjar_copper_gas_copper_enr_heng",
+        "item_gasjar_copper_gas_xiranite_enr_heng",
+        "item_gift_jinlong_14",
+        "item_gift_jinlong_15",
+        "item_jzmonk_1_mushbug_spmushroom1_1",
+        "item_mission_c37m1_foragel",
+        "item_mission_c37m3_branch",
+        "item_mission_c37m3_tools",
+        "item_mission_c37m3_woodenboard",
+        "item_mission_gm02m28_sample",
+        "item_music_exp_wuling_10",
+        "item_music_exp_wuling_11",
+        "item_pic_1_chr_0037_minghe",
+        "item_pic_1_chr_0040_sweetpie",
+        "item_pic_3_chr_0037_minghe",
+        "item_pic_3_chr_0040_sweetpie",
+        "item_pic_5_chr_0037_minghe",
+        "item_pic_5_chr_0040_sweetpie",
+        "item_plant_grass_spmushroom_1",
+        "item_plantpoint_chalk_1",
+        "item_port_biscuitmountain_1",
+        "item_port_dg017oven_1",
+        "item_port_horse_1",
+        "item_port_magic_balancer_1",
+        "item_port_magic_spawner_1",
+        "item_port_magic_spawner_2",
+        "item_port_mushman_1",
+        "item_port_wonder_supply_port_1",
+        "item_proc_battery_6",
+        "item_shot_anim_minghe_m_1",
+        "item_shot_anim_sweetpie_m_1",
+        "item_shot_anim_whiten_s_1",
+        "item_shot_anim_wulfa_m_1",
+        "item_shot_anim_zhuangfy_m_1",
+        "item_shot_filter_sp_8",
+        "item_shot_sticker_birthday_2027",
+        "item_shot_sticker_bp_8",
+        "item_shot_sticker_channel_v1d7_1",
+        "item_shot_sticker_channel_v1d7_2",
+        "item_shot_sticker_channel_v1d7_3",
+        "item_shot_sticker_channel_v1d7_4",
+        "item_shot_sticker_channel_v1d7_5",
+        "item_spaceship_exhibits_mushroom",
+        "item_ticketgacha_special_single_lt_1_6_2",
+        "item_ticketgacha_special_single_lt_1_7_1",
+        "item_user_avatar_bp_1_7",
+        "item_user_avatar_chr_0037_minghe",
+        "item_user_avatar_chr_0040_sweetpie",
+        "item_user_avatar_frame_activity_takestwo_2",
+        "item_user_avatar_frame_bp_1_7",
+        "item_user_avatar_frame_channel_v1d7_1",
+        "item_wgthorns_1_mushbug_spmushroom1_1",
+        "item_xiranite_enr_heng",
+        "item_xiranite_hui",
+        "item_xiranite_ming",
+        "sysbp_wuling_copper_bright_cube_01",
+        "sysbp_wuling_copper_bright_cube_02",
+        "sysbp_wuling_copper_xiranite_hui_01",
+        "sysbp_wuling_copper_xiranite_ming_01",
+        "sysbp_wuling_magic_spawner_1_heng_01",
+        "sysbp_wuling_xiranite_enr_easy_01",
+        "sysbp_wuling_xiranite_enr_easy_02",
+        "ticketgacha_special_single_lt_1_6_2",
+        "ticketgacha_special_single_lt_1_7_1",
+        "wpn_lance_0017",
+        "wpn_lance_0018",
+        "wpn_sword_0025"
+      ],
+      "removed": [],
+      "changed": 750
+    },
+    "FactorySewageTreatExportTable": {
+      "old": 1,
+      "source": 1,
+      "added": [],
+      "removed": [],
+      "changed": 0
+    },
+    "FactoryItem2LogisticIdTable": {
+      "old": 10,
+      "source": 10,
+      "added": [],
+      "removed": [],
+      "changed": 0
+    },
+    "RarityColorTable": {
+      "old": 6,
+      "source": 6,
+      "added": [],
+      "removed": [],
+      "changed": 0
+    },
+    "FactoryBlueprintTagTable": {
+      "old": 23,
+      "source": 24,
+      "added": [
+        "319"
+      ],
+      "removed": [],
+      "changed": 0
+    },
+    "FactoryHubCraftTable": {
+      "old": 67,
+      "source": 71,
+      "added": [
+        "magic_balancer_1",
+        "magic_spawner_1",
+        "magic_spawner_2",
+        "wonder_supply_port_1"
+      ],
+      "removed": [],
+      "changed": 0
+    },
+    "FactoryBlueprintTagTypeTable": {
+      "old": 3,
+      "source": 3,
+      "added": [],
+      "removed": [],
+      "changed": 0
+    },
+    "FactoryBuildingItemReverseTable": {
+      "old": 122,
+      "source": 130,
+      "added": [
+        "biscuitmountain_1",
+        "dg017oven_1",
+        "horse_1",
+        "magic_balancer_1",
+        "magic_spawner_1",
+        "magic_spawner_2",
+        "mushman_1",
+        "wonder_supply_port_1"
+      ],
+      "removed": [],
+      "changed": 0
+    },
+    "FactoryGasMinerTable": {
+      "old": 1,
+      "source": 1,
+      "added": [],
+      "removed": [],
+      "changed": 0
+    },
+    "FactoryFluidPumpInTable": {
+      "old": 2,
+      "source": 2,
+      "added": [],
+      "removed": [],
+      "changed": 0
+    },
+    "I18nTextTable_CN": {
+      "old": 9452,
+      "source": 175562,
+      "changed": 0,
+      "addedCount": 166115,
+      "removedCount": 5,
+      "packaged": 10020
+    }
+  },
+  "localizedStrings": 10020,
+  "refreshedSprites": [],
+  "addedSprites": [
+    "machine_big/icon_port_decorate_1",
+    "machine_big/icon_port_liquid_clean_gate_1",
+    "machine_big/icon_port_liquid_recycle_gate_1",
+    "machine_icon/icon_port_magic_balancer_1",
+    "machine_big/icon_port_magic_balancer_1",
+    "machine_icon/icon_port_magic_spawner_1",
+    "machine_big/icon_port_magic_spawner_1",
+    "machine_icon/icon_port_magic_spawner_2",
+    "machine_big/icon_port_magic_spawner_2",
+    "machine_big/icon_power_port_1",
+    "machine_big/icon_port_soil_1",
+    "machine_icon/icon_port_supplyport_1",
+    "machine_big/icon_port_supplyport_1"
+  ],
+  "substitutedSprites": [
+    {
+      "key": "machine_big/icon_port_decorate_1",
+      "file": "images/icon/icon_port_decorate_1.png"
+    },
+    {
+      "key": "machine_big/icon_port_liquid_clean_gate_1",
+      "file": "images/icon/icon_port_liquid_clean_gate_1.png"
+    },
+    {
+      "key": "machine_big/icon_port_liquid_recycle_gate_1",
+      "file": "images/icon/icon_port_liquid_recycle_gate_1.png"
+    },
+    {
+      "key": "machine_icon/icon_port_magic_balancer_1",
+      "file": "images/icon/icon_port_magic_balancer_1.png"
+    },
+    {
+      "key": "machine_big/icon_port_magic_balancer_1",
+      "file": "images/icon/icon_port_magic_balancer_1.png"
+    },
+    {
+      "key": "machine_icon/icon_port_magic_spawner_1",
+      "file": "images/icon/icon_port_magic_spawner_1.png"
+    },
+    {
+      "key": "machine_big/icon_port_magic_spawner_1",
+      "file": "images/icon/icon_port_magic_spawner_1.png"
+    },
+    {
+      "key": "machine_icon/icon_port_magic_spawner_2",
+      "file": "images/icon/icon_port_magic_spawner_2.png"
+    },
+    {
+      "key": "machine_big/icon_port_magic_spawner_2",
+      "file": "images/icon/icon_port_magic_spawner_2.png"
+    },
+    {
+      "key": "machine_big/icon_power_port_1",
+      "file": "images/icon/icon_power_port_1.png"
+    },
+    {
+      "key": "machine_big/icon_port_soil_1",
+      "file": "images/icon/icon_port_soil_1.png"
+    },
+    {
+      "key": "machine_icon/icon_port_supplyport_1",
+      "file": "images/icon/icon_port_supplyport_1.png"
+    },
+    {
+      "key": "machine_big/icon_port_supplyport_1",
+      "file": "images/icon/icon_port_supplyport_1.png"
+    }
+  ],
+  "optionalMissingSprites": [],
+  "updatedItemIcons": [
+    "item_activity_copper_xiranite_tool",
+    "item_activity_xiranite_enr_lung",
+    "item_agrange_1_erhound_1_sp_1_1",
+    "item_ap",
+    "item_arrow_chip_multiple",
+    "item_bottled_flower1spc_1",
+    "item_bottled_food_2",
+    "item_bottled_insec1_1",
+    "item_bottled_insec2_1",
+    "item_bottled_moss_1_2_1",
+    "item_bottled_rec_hp_2",
+    "item_carbon_powder",
+    "item_copper_bottle",
+    "item_copper_bottle_liquid",
+    "item_copper_bright",
+    "item_copper_bright_cmpt",
+    "item_copper_bright_cube",
+    "item_copper_enr_bottle_liquid",
+    "item_copper_enr_heng",
+    "item_copper_hui",
+    "item_copper_hui_cmpt",
+    "item_copper_ming",
+    "item_copper_ming_cmpt",
+    "item_copper_xiranite_hui",
+    "item_copper_xiranite_ming",
+    "item_corp3_animal_1",
+    "item_corp4_spc",
+    "item_corp_bean_seed_1",
+    "item_corp_potato_seed_1",
+    "item_corp_strawberry_1",
+    "item_corp_strawberry_seed_2",
+    "item_crystal_enr",
+    "item_device_buff_ink_2",
+    "item_device_buff_mushroom_1",
+    "item_device_buff_mushroom_2",
+    "item_device_buff_mushroom_3",
+    "item_device_xiranite_nexus_3",
+    "item_drop_dog_1",
+    "item_drop_hsmino_1",
+    "item_drop_hstiger_1",
+    "item_drop_mushbug_1",
+    "item_drop_mushro_1",
+    "item_drop_wgthorns_1",
+    "item_equip_script_3",
+    "item_gas_copper_bright_clear",
+    "item_gas_copper_bright_turbid",
+    "item_gas_copper_enr_heng",
+    "item_gas_xiranite_enr_heng",
+    "item_glass_enr_cmpt",
+    "item_hshog_1_hsmob_1_slimeml_1_1",
+    "item_inn_drink_1",
+    "item_inn_drink_4",
+    "item_inn_drink_5",
+    "item_inn_drink_7",
+    "item_iron_enr",
+    "item_iron_enr_bottle",
+    "item_iron_nugget",
+    "item_jzmonk_1_mushbug_spmushroom1_1",
+    "item_liquid_copper",
+    "item_liquid_copper_enr",
+    "item_liquid_sewage",
+    "item_log_conditioner",
+    "item_mimicw_1_moss_1_moss_2_1",
+    "item_mission_gm01m16_mushroom",
+    "item_plant_crylplant_seed_1_1",
+    "item_plant_crylplant_seed_1_3",
+    "item_plant_grass_powder_2",
+    "item_plant_grass_spmushroom_1",
+    "item_plant_mushroom_2_2",
+    "item_plant_mushroom_seed_2_1",
+    "item_plant_sp_seed_3",
+    "item_plant_spcstone_seed_2_2",
+    "item_plant_tundra_insect_1",
+    "item_plant_tundra_insect_2",
+    "item_plant_tundra_wood",
+    "item_port_air_dancer_1",
+    "item_port_battle_laser_2",
+    "item_port_biscuitmountain_1",
+    "item_port_burger_1",
+    "item_port_cat_tree_1",
+    "item_port_cmpt_mc_1",
+    "item_port_crystal_ball_1",
+    "item_port_dg017oven_1",
+    "item_port_horse_1",
+    "item_port_liquid_storager_1",
+    "item_port_magic_balancer_1",
+    "item_port_magic_spawner_1",
+    "item_port_magic_spawner_2",
+    "item_port_mushman_1",
+    "item_port_phase_trans_2",
+    "item_port_power_pole_3",
+    "item_port_power_sta_1",
+    "item_port_pump_2",
+    "item_port_rainbow_1",
+    "item_port_soil_corp_bean_1",
+    "item_port_soil_corp_cabbage_1",
+    "item_port_travel_pole_2",
+    "item_port_wonder_supply_port_1",
+    "item_proc_battery_5",
+    "item_proc_battery_6",
+    "item_ranch_egg_2",
+    "item_spaceship_cmpt_1",
+    "item_weekraid_collection_3_3",
+    "item_weekraid_key_3",
+    "item_weekraid_ore_1_2",
+    "item_weekraid_ore_1_4",
+    "item_weekraid_ore_3_1",
+    "item_weekraid_ore_6_3",
+    "item_wgthorns_1_mushbug_spmushroom1_1",
+    "item_xiranite_enr_heng",
+    "item_xiranite_hui",
+    "item_xiranite_ming"
+  ],
+  "missingItemIcons": [
+    {
+      "id": "item_fertilize_1",
+      "iconId": "item_fertilize_1",
+      "status": "missing"
+    },
+    {
+      "id": "item_fertilize_2",
+      "iconId": "item_fertilize_2",
+      "status": "missing"
+    },
+    {
+      "id": "item_port_soil_2",
+      "iconId": "item_port_soil_2",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_1_10",
+      "iconId": "item_weekraid_collection_1_10",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_1_12",
+      "iconId": "item_weekraid_collection_1_12",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_1_2",
+      "iconId": "item_weekraid_collection_1_2",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_1_4",
+      "iconId": "item_weekraid_collection_1_4",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_1_6",
+      "iconId": "item_weekraid_collection_1_6",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_1_8",
+      "iconId": "item_weekraid_collection_1_8",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_2_2",
+      "iconId": "item_weekraid_collection_2_2",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_2_4",
+      "iconId": "item_weekraid_collection_2_4",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_2_6",
+      "iconId": "item_weekraid_collection_2_6",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_3_2",
+      "iconId": "item_weekraid_collection_3_2",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_3_4",
+      "iconId": "item_weekraid_collection_3_4",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_3_6",
+      "iconId": "item_weekraid_collection_3_6",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_4_2",
+      "iconId": "item_weekraid_collection_4_2",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_4_4",
+      "iconId": "item_weekraid_collection_4_4",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_4_6",
+      "iconId": "item_weekraid_collection_4_6",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_5_2",
+      "iconId": "item_weekraid_collection_5_2",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_5_4",
+      "iconId": "item_weekraid_collection_5_4",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_5_6",
+      "iconId": "item_weekraid_collection_5_6",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_6_2",
+      "iconId": "item_weekraid_collection_6_2",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_6_4",
+      "iconId": "item_weekraid_collection_6_4",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_collection_6_6",
+      "iconId": "item_weekraid_collection_6_6",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_enemy_drop_10",
+      "iconId": "item_weekraid_enemy_drop_10",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_enemy_drop_2",
+      "iconId": "item_weekraid_enemy_drop_2",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_enemy_drop_4",
+      "iconId": "item_weekraid_enemy_drop_4",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_enemy_drop_6",
+      "iconId": "item_weekraid_enemy_drop_6",
+      "status": "missing"
+    },
+    {
+      "id": "item_weekraid_enemy_drop_8",
+      "iconId": "item_weekraid_enemy_drop_8",
+      "status": "missing"
+    }
+  ]
+}

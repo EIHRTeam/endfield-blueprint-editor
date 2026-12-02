@@ -4,6 +4,11 @@
       "item_activity_copper_poly": 0,
       "item_activity_copper_poly_cmpt": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 3214005722498831626,
       "text": ""
@@ -41,6 +46,11 @@
     "buffers": {
       "item_activity_xiranite_cmpt": 0,
       "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 4068038882540146990,
@@ -80,6 +90,11 @@
       "item_activity_xiranite_enr_cmpt": 0,
       "item_xiranite_enr_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 5469575352186042562,
       "text": ""
@@ -113,10 +128,58 @@
     "sortId": 7,
     "totalProgress": 120000
   },
+  "component_copper_bright_cmpt_1": {
+    "buffers": {
+      "item_copper_bright": 0,
+      "item_copper_bright_cmpt": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -6933751399270853512,
+      "text": ""
+    },
+    "formulaGroupId": "group_component_normal",
+    "gasEnv": 0,
+    "id": "component_copper_bright_cmpt_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_bright"
+          }
+        ]
+      }
+    ],
+    "machineId": "component_mc_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_bright_cmpt"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 12,
+    "totalProgress": 12000
+  },
   "component_copper_cmpt_1": {
     "buffers": {
       "item_copper_cmpt": 0,
       "item_copper_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 6520325602702911492,
@@ -156,6 +219,11 @@
       "item_copper_enr2": 0,
       "item_copper_enr2_cmpt": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6330339754631171428,
       "text": ""
@@ -194,6 +262,11 @@
       "item_copper_enr": 0,
       "item_copper_enr_cmpt": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -3538652182997709450,
       "text": ""
@@ -227,10 +300,101 @@
     "sortId": 5,
     "totalProgress": 60000
   },
+  "component_copper_hui_cmpt_1": {
+    "buffers": {
+      "item_copper_hui": 0,
+      "item_copper_hui_cmpt": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 8588633633529153715,
+      "text": ""
+    },
+    "formulaGroupId": "group_component_normal",
+    "gasEnv": 0,
+    "id": "component_copper_hui_cmpt_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_hui"
+          }
+        ]
+      }
+    ],
+    "machineId": "component_mc_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_hui_cmpt"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 11,
+    "totalProgress": 12000
+  },
+  "component_copper_ming_cmpt_1": {
+    "buffers": {
+      "item_copper_ming": 0,
+      "item_copper_ming_cmpt": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 5106753489598082812,
+      "text": ""
+    },
+    "formulaGroupId": "group_component_normal",
+    "gasEnv": 0,
+    "id": "component_copper_ming_cmpt_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_ming"
+          }
+        ]
+      }
+    ],
+    "machineId": "component_mc_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_ming_cmpt"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 10,
+    "totalProgress": 12000
+  },
   "component_glass_cmpt_1": {
     "buffers": {
       "item_glass_cmpt": 0,
       "item_quartz_glass": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -5054102511121865723,
@@ -270,6 +434,11 @@
       "item_glass_enr_cmpt": 0,
       "item_quartz_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8061219526174336688,
       "text": ""
@@ -307,6 +476,11 @@
     "buffers": {
       "item_iron_cmpt": 0,
       "item_iron_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 2618382692978143977,
@@ -346,6 +520,11 @@
       "item_iron_enr": 0,
       "item_iron_enr_cmpt": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -4218922303145737694,
       "text": ""
@@ -384,6 +563,11 @@
       "item_copper_bottle": 0,
       "item_fbottle_copper_acid": 0,
       "item_liquid_acid": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -6958425342538457643,
@@ -428,6 +612,11 @@
       "item_fbottle_copper_copper": 0,
       "item_liquid_copper": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -7120709798362297494,
       "text": ""
@@ -470,6 +659,11 @@
       "item_copper_bottle": 0,
       "item_fbottle_copper_copper_enr": 0,
       "item_liquid_copper_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 6069763354878996209,
@@ -514,6 +708,11 @@
       "item_fbottle_copper_grass_1": 0,
       "item_liquid_plant_grass_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 8998655314717181158,
       "text": ""
@@ -556,6 +755,11 @@
       "item_copper_bottle": 0,
       "item_fbottle_copper_grass_2": 0,
       "item_liquid_plant_grass_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -1632017158292691822,
@@ -600,6 +804,11 @@
       "item_fbottle_copper_sewage": 0,
       "item_liquid_sewage": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -2273816459122976712,
       "text": ""
@@ -642,6 +851,11 @@
       "item_copper_bottle": 0,
       "item_fbottle_copper_water": 0,
       "item_liquid_water": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -8914354386246657498,
@@ -686,6 +900,11 @@
       "item_fbottle_copper_xiranite": 0,
       "item_liquid_xiranite": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -5481658416358426575,
       "text": ""
@@ -728,6 +947,11 @@
       "item_copper_bottle": 0,
       "item_fbottle_copper_xiranite_enr": 0,
       "item_liquid_xiranite_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8292844696254400068,
@@ -772,6 +996,11 @@
       "item_fbottle_copper_xiranite_lowpoly": 0,
       "item_liquid_xiranite_lowpoly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6278562775460874440,
       "text": ""
@@ -814,6 +1043,11 @@
       "item_copper_bottle": 0,
       "item_fbottle_copper_xiranite_poly": 0,
       "item_liquid_xiranite_poly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -189145893310705656,
@@ -858,6 +1092,11 @@
       "item_fbottle_copperenr_acid": 0,
       "item_liquid_acid": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 4357040579237303831,
       "text": ""
@@ -900,6 +1139,11 @@
       "item_copper_enr_bottle": 0,
       "item_fbottle_copperenr_copper": 0,
       "item_liquid_copper": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -2112244219166932511,
@@ -944,6 +1188,11 @@
       "item_fbottle_copperenr_copper_enr": 0,
       "item_liquid_copper_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -253739716730871727,
       "text": ""
@@ -986,6 +1235,11 @@
       "item_copper_enr_bottle": 0,
       "item_fbottle_copperenr_grass_1": 0,
       "item_liquid_plant_grass_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -6036252175725209943,
@@ -1030,6 +1284,11 @@
       "item_fbottle_copperenr_grass_2": 0,
       "item_liquid_plant_grass_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 2716386952943296871,
       "text": ""
@@ -1072,6 +1331,11 @@
       "item_copper_enr_bottle": 0,
       "item_fbottle_copperenr_sewage": 0,
       "item_liquid_sewage": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 6757776862157779370,
@@ -1116,6 +1380,11 @@
       "item_fbottle_copperenr_water": 0,
       "item_liquid_water": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 1387289650970232429,
       "text": ""
@@ -1158,6 +1427,11 @@
       "item_copper_enr_bottle": 0,
       "item_fbottle_copperenr_xiranite": 0,
       "item_liquid_xiranite": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 4004102937506129444,
@@ -1202,6 +1476,11 @@
       "item_fbottle_copperenr_xiranite_enr": 0,
       "item_liquid_xiranite_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 4262876227172232075,
       "text": ""
@@ -1244,6 +1523,11 @@
       "item_copper_enr_bottle": 0,
       "item_fbottle_copperenr_xiranite_lowpoly": 0,
       "item_liquid_xiranite_lowpoly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -2855397750063378840,
@@ -1288,6 +1572,11 @@
       "item_fbottle_copperenr_xiranite_poly": 0,
       "item_liquid_xiranite_poly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8876288825584603310,
       "text": ""
@@ -1330,6 +1619,11 @@
       "item_copper_jar": 0,
       "item_gas_acid": 0,
       "item_gasjar_copper_gas_acid": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -5356137757320588487,
@@ -1374,6 +1668,11 @@
       "item_gas_copper": 0,
       "item_gasjar_copper_gas_copper": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -4687184482522364513,
       "text": ""
@@ -1411,11 +1710,112 @@
     "sortId": 16,
     "totalProgress": 12000
   },
+  "dismantler_copperjar_gas_copper_bright_clear_1": {
+    "buffers": {
+      "item_copper_jar": 0,
+      "item_gas_copper_bright_clear": 0,
+      "item_gasjar_copper_gas_copper_bright_clear": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -3437809963189650760,
+      "text": ""
+    },
+    "formulaGroupId": "group_dismantler_gasliquid",
+    "gasEnv": 0,
+    "id": "dismantler_copperjar_gas_copper_bright_clear_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gasjar_copper_gas_copper_bright_clear"
+          }
+        ]
+      }
+    ],
+    "machineId": "dismantler_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_jar"
+          },
+          {
+            "count": 1,
+            "id": "item_gas_copper_bright_clear"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 22,
+    "totalProgress": 12000
+  },
+  "dismantler_copperjar_gas_copper_bright_turbid_1": {
+    "buffers": {
+      "item_copper_jar": 0,
+      "item_gas_copper_bright_turbid": 0,
+      "item_gasjar_copper_gas_copper_bright_turbid": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -8130235905917186626,
+      "text": ""
+    },
+    "formulaGroupId": "group_dismantler_gasliquid",
+    "gasEnv": 0,
+    "id": "dismantler_copperjar_gas_copper_bright_turbid_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gasjar_copper_gas_copper_bright_turbid"
+          }
+        ]
+      }
+    ],
+    "machineId": "dismantler_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_jar"
+          },
+          {
+            "count": 1,
+            "id": "item_gas_copper_bright_turbid"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 21,
+    "totalProgress": 12000
+  },
   "dismantler_copperjar_gas_copper_enr2_1": {
     "buffers": {
       "item_copper_jar": 0,
       "item_gas_copper_enr2": 0,
       "item_gasjar_copper_gas_copper_enr2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -666900585101822707,
@@ -1460,6 +1860,11 @@
       "item_gas_copper_enr": 0,
       "item_gasjar_copper_gas_copper_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -2309533228827639492,
       "text": ""
@@ -1497,11 +1902,64 @@
     "sortId": 17,
     "totalProgress": 12000
   },
+  "dismantler_copperjar_gas_copper_enr_heng_1": {
+    "buffers": {
+      "item_copper_jar": 0,
+      "item_gas_copper_enr_heng": 0,
+      "item_gasjar_copper_gas_copper_enr_heng": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 4691993436591073367,
+      "text": ""
+    },
+    "formulaGroupId": "group_dismantler_gasliquid",
+    "gasEnv": 0,
+    "id": "dismantler_copperjar_gas_copper_enr_heng_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gasjar_copper_gas_copper_enr_heng"
+          }
+        ]
+      }
+    ],
+    "machineId": "dismantler_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_jar"
+          },
+          {
+            "count": 1,
+            "id": "item_gas_copper_enr_heng"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 24,
+    "totalProgress": 12000
+  },
   "dismantler_copperjar_gas_inert_1": {
     "buffers": {
       "item_copper_jar": 0,
       "item_gas_inert": 0,
       "item_gasjar_copper_gas_inert": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -1840815609014420623,
@@ -1546,6 +2004,11 @@
       "item_gas_water": 0,
       "item_gasjar_copper_gas_water": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6859726611753415434,
       "text": ""
@@ -1588,6 +2051,11 @@
       "item_copper_jar": 0,
       "item_gas_xiranite": 0,
       "item_gasjar_copper_gas_xiranite": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 3025394784243981959,
@@ -1632,6 +2100,11 @@
       "item_gas_xiranite_enr": 0,
       "item_gasjar_copper_gas_xiranite_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6405726380657263704,
       "text": ""
@@ -1669,11 +2142,64 @@
     "sortId": 14,
     "totalProgress": 12000
   },
+  "dismantler_copperjar_xiranite_enr_heng_1": {
+    "buffers": {
+      "item_copper_jar": 0,
+      "item_gas_xiranite_enr_heng": 0,
+      "item_gasjar_copper_gas_xiranite_enr_heng": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 8363095139969840174,
+      "text": ""
+    },
+    "formulaGroupId": "group_dismantler_gasliquid",
+    "gasEnv": 0,
+    "id": "dismantler_copperjar_xiranite_enr_heng_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gasjar_copper_gas_xiranite_enr_heng"
+          }
+        ]
+      }
+    ],
+    "machineId": "dismantler_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_jar"
+          },
+          {
+            "count": 1,
+            "id": "item_gas_xiranite_enr_heng"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 23,
+    "totalProgress": 12000
+  },
   "dismantler_glass_acid_1": {
     "buffers": {
       "item_fbottle_glass_acid": 0,
       "item_glass_bottle": 0,
       "item_liquid_acid": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -6161019402707445876,
@@ -1718,6 +2244,11 @@
       "item_glass_bottle": 0,
       "item_liquid_copper": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 8755037715881157138,
       "text": ""
@@ -1760,6 +2291,11 @@
       "item_fbottle_glass_copper_enr": 0,
       "item_glass_bottle": 0,
       "item_liquid_copper_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 4848151637015201502,
@@ -1804,6 +2340,11 @@
       "item_glass_bottle": 0,
       "item_liquid_plant_grass_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6629273654923796547,
       "text": ""
@@ -1846,6 +2387,11 @@
       "item_fbottle_glass_grass_2": 0,
       "item_glass_bottle": 0,
       "item_liquid_plant_grass_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 4704287506723306973,
@@ -1890,6 +2436,11 @@
       "item_glass_bottle": 0,
       "item_liquid_sewage": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 1728797937845876329,
       "text": ""
@@ -1932,6 +2483,11 @@
       "item_fbottle_glass_water": 0,
       "item_glass_bottle": 0,
       "item_liquid_water": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -4903163556604030048,
@@ -1976,6 +2532,11 @@
       "item_glass_bottle": 0,
       "item_liquid_xiranite": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 7298005004144578204,
       "text": ""
@@ -2018,6 +2579,11 @@
       "item_fbottle_glass_xiranite_enr": 0,
       "item_glass_bottle": 0,
       "item_liquid_xiranite_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 7548344468735122655,
@@ -2062,6 +2628,11 @@
       "item_glass_bottle": 0,
       "item_liquid_xiranite_lowpoly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 5275839495376356914,
       "text": ""
@@ -2104,6 +2675,11 @@
       "item_fbottle_glass_xiranite_poly": 0,
       "item_glass_bottle": 0,
       "item_liquid_xiranite_poly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 3780464415876915328,
@@ -2148,6 +2724,11 @@
       "item_glass_enr_bottle": 0,
       "item_liquid_acid": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 3406371863138340796,
       "text": ""
@@ -2190,6 +2771,11 @@
       "item_fbottle_glassenr_copper": 0,
       "item_glass_enr_bottle": 0,
       "item_liquid_copper": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8527863161855799566,
@@ -2234,6 +2820,11 @@
       "item_glass_enr_bottle": 0,
       "item_liquid_copper_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6450010541718986310,
       "text": ""
@@ -2276,6 +2867,11 @@
       "item_fbottle_glassenr_grass_1": 0,
       "item_glass_enr_bottle": 0,
       "item_liquid_plant_grass_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -5751361464974690600,
@@ -2320,6 +2916,11 @@
       "item_glass_enr_bottle": 0,
       "item_liquid_plant_grass_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 676938340809886798,
       "text": ""
@@ -2362,6 +2963,11 @@
       "item_fbottle_glassenr_sewage": 0,
       "item_glass_enr_bottle": 0,
       "item_liquid_sewage": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -1859615220086761054,
@@ -2406,6 +3012,11 @@
       "item_glass_enr_bottle": 0,
       "item_liquid_water": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8770878181818867734,
       "text": ""
@@ -2448,6 +3059,11 @@
       "item_fbottle_glassenr_xiranite": 0,
       "item_glass_enr_bottle": 0,
       "item_liquid_xiranite": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 2457819075931334046,
@@ -2492,6 +3108,11 @@
       "item_glass_enr_bottle": 0,
       "item_liquid_xiranite_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 3672821260268255033,
       "text": ""
@@ -2534,6 +3155,11 @@
       "item_fbottle_glassenr_xiranite_lowpoly": 0,
       "item_glass_enr_bottle": 0,
       "item_liquid_xiranite_lowpoly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8385420546724891970,
@@ -2578,6 +3204,11 @@
       "item_glass_enr_bottle": 0,
       "item_liquid_xiranite_poly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -758577813833721457,
       "text": ""
@@ -2620,6 +3251,11 @@
       "item_fbottle_iron_acid": 0,
       "item_iron_bottle": 0,
       "item_liquid_acid": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 997897694280561122,
@@ -2664,6 +3300,11 @@
       "item_iron_bottle": 0,
       "item_liquid_copper": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -1914543398311251583,
       "text": ""
@@ -2706,6 +3347,11 @@
       "item_fbottle_iron_copper_enr": 0,
       "item_iron_bottle": 0,
       "item_liquid_copper_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 3788099170733366514,
@@ -2750,6 +3396,11 @@
       "item_iron_bottle": 0,
       "item_liquid_plant_grass_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -1162843549995070629,
       "text": ""
@@ -2792,6 +3443,11 @@
       "item_fbottle_iron_grass_2": 0,
       "item_iron_bottle": 0,
       "item_liquid_plant_grass_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -3781216618978167143,
@@ -2836,6 +3492,11 @@
       "item_iron_bottle": 0,
       "item_liquid_sewage": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 4005434444236428271,
       "text": ""
@@ -2878,6 +3539,11 @@
       "item_fbottle_iron_water": 0,
       "item_iron_bottle": 0,
       "item_liquid_water": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 3486252360461857588,
@@ -2922,6 +3588,11 @@
       "item_iron_bottle": 0,
       "item_liquid_xiranite": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8830409364494948152,
       "text": ""
@@ -2964,6 +3635,11 @@
       "item_fbottle_iron_xiranite_enr": 0,
       "item_iron_bottle": 0,
       "item_liquid_xiranite_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 1595021393998559621,
@@ -3008,6 +3684,11 @@
       "item_iron_bottle": 0,
       "item_liquid_xiranite_lowpoly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6057304939526317771,
       "text": ""
@@ -3050,6 +3731,11 @@
       "item_fbottle_iron_xiranite_poly": 0,
       "item_iron_bottle": 0,
       "item_liquid_xiranite_poly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -8970461512617886400,
@@ -3094,6 +3780,11 @@
       "item_iron_enr_bottle": 0,
       "item_liquid_acid": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 8146448702537831545,
       "text": ""
@@ -3136,6 +3827,11 @@
       "item_fbottle_ironenr_copper": 0,
       "item_iron_enr_bottle": 0,
       "item_liquid_copper": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 5226204286936837365,
@@ -3180,6 +3876,11 @@
       "item_iron_enr_bottle": 0,
       "item_liquid_copper_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 4650857151056402440,
       "text": ""
@@ -3222,6 +3923,11 @@
       "item_fbottle_ironenr_grass_1": 0,
       "item_iron_enr_bottle": 0,
       "item_liquid_plant_grass_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -4055623978409021087,
@@ -3266,6 +3972,11 @@
       "item_iron_enr_bottle": 0,
       "item_liquid_plant_grass_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 3562028693698554506,
       "text": ""
@@ -3308,6 +4019,11 @@
       "item_fbottle_ironenr_sewage": 0,
       "item_iron_enr_bottle": 0,
       "item_liquid_sewage": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 3662113899255900701,
@@ -3352,6 +4068,11 @@
       "item_iron_enr_bottle": 0,
       "item_liquid_water": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8578640479813303034,
       "text": ""
@@ -3394,6 +4115,11 @@
       "item_fbottle_ironenr_xiranite": 0,
       "item_iron_enr_bottle": 0,
       "item_liquid_xiranite": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -365416579665210979,
@@ -3438,6 +4164,11 @@
       "item_iron_enr_bottle": 0,
       "item_liquid_xiranite_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -112447845597170346,
       "text": ""
@@ -3480,6 +4211,11 @@
       "item_fbottle_ironenr_xiranite_lowpoly": 0,
       "item_iron_enr_bottle": 0,
       "item_liquid_xiranite_lowpoly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 1890823333343599830,
@@ -3524,6 +4260,11 @@
       "item_iron_enr_bottle": 0,
       "item_liquid_xiranite_poly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -2821724587365201083,
       "text": ""
@@ -3566,6 +4307,11 @@
       "item_activity_xiranite_enr_bottle": 0,
       "item_fbottle_xiranenr_grass_2": 0,
       "item_liquid_plant_grass_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -1703446062821374304,
@@ -3610,6 +4356,11 @@
       "item_fbottle_copper_acid": 0,
       "item_liquid_acid": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8785230533135661324,
       "text": ""
@@ -3652,6 +4403,11 @@
       "item_copper_bottle": 0,
       "item_fbottle_copper_copper": 0,
       "item_liquid_copper": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 2967230430582510614,
@@ -3696,6 +4452,11 @@
       "item_fbottle_copper_copper_enr": 0,
       "item_liquid_copper_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6964938502190161397,
       "text": ""
@@ -3738,6 +4499,11 @@
       "item_copper_bottle": 0,
       "item_fbottle_copper_grass_1": 0,
       "item_liquid_plant_grass_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -4396907595488965131,
@@ -3782,6 +4548,11 @@
       "item_fbottle_copper_grass_2": 0,
       "item_liquid_plant_grass_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 4819052914705809870,
       "text": ""
@@ -3824,6 +4595,11 @@
       "item_copper_bottle": 0,
       "item_fbottle_copper_sewage": 0,
       "item_liquid_sewage": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 4718018630711299528,
@@ -3868,6 +4644,11 @@
       "item_fbottle_copper_water": 0,
       "item_liquid_water": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -3330118287341637918,
       "text": ""
@@ -3910,6 +4691,11 @@
       "item_copper_bottle": 0,
       "item_fbottle_copper_xiranite": 0,
       "item_liquid_xiranite": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -9033180934386172529,
@@ -3954,6 +4740,11 @@
       "item_fbottle_copper_xiranite_enr": 0,
       "item_liquid_xiranite_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -7651976806812937225,
       "text": ""
@@ -3996,6 +4787,11 @@
       "item_copper_bottle": 0,
       "item_fbottle_copper_xiranite_lowpoly": 0,
       "item_liquid_xiranite_lowpoly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -8346636998844885331,
@@ -4040,6 +4836,11 @@
       "item_fbottle_copper_xiranite_poly": 0,
       "item_liquid_xiranite_poly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -2852827785961242968,
       "text": ""
@@ -4082,6 +4883,11 @@
       "item_copper_enr_bottle": 0,
       "item_fbottle_copperenr_acid": 0,
       "item_liquid_acid": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -5562903250728453940,
@@ -4126,6 +4932,11 @@
       "item_fbottle_copperenr_copper": 0,
       "item_liquid_copper": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -1270601935061828229,
       "text": ""
@@ -4168,6 +4979,11 @@
       "item_copper_enr_bottle": 0,
       "item_fbottle_copperenr_copper_enr": 0,
       "item_liquid_copper_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -2999905443469312002,
@@ -4212,6 +5028,11 @@
       "item_fbottle_copperenr_grass_1": 0,
       "item_liquid_plant_grass_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 257304546031112777,
       "text": ""
@@ -4254,6 +5075,11 @@
       "item_copper_enr_bottle": 0,
       "item_fbottle_copperenr_grass_2": 0,
       "item_liquid_plant_grass_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -3840276228786873363,
@@ -4298,6 +5124,11 @@
       "item_fbottle_copperenr_sewage": 0,
       "item_liquid_sewage": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 8212792130535549099,
       "text": ""
@@ -4340,6 +5171,11 @@
       "item_copper_enr_bottle": 0,
       "item_fbottle_copperenr_water": 0,
       "item_liquid_water": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -8868420807289813303,
@@ -4384,6 +5220,11 @@
       "item_fbottle_copperenr_xiranite": 0,
       "item_liquid_xiranite": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 4186983125249064261,
       "text": ""
@@ -4426,6 +5267,11 @@
       "item_copper_enr_bottle": 0,
       "item_fbottle_copperenr_xiranite_enr": 0,
       "item_liquid_xiranite_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8759309578295935447,
@@ -4470,6 +5316,11 @@
       "item_fbottle_copperenr_xiranite_lowpoly": 0,
       "item_liquid_xiranite_lowpoly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 2372444140156829809,
       "text": ""
@@ -4512,6 +5363,11 @@
       "item_copper_enr_bottle": 0,
       "item_fbottle_copperenr_xiranite_poly": 0,
       "item_liquid_xiranite_poly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -6122938374764543569,
@@ -4556,6 +5412,11 @@
       "item_inn_drink_10": 0,
       "item_iron_bottle": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6071225633306431434,
       "text": ""
@@ -4598,6 +5459,11 @@
       "item_inn_drink_2": 0,
       "item_iron_bottle": 0,
       "item_ranch_milk_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -9010007678478277380,
@@ -4642,6 +5508,11 @@
       "item_inn_drink_4": 0,
       "item_iron_bottle": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 7629478580496989320,
       "text": ""
@@ -4684,6 +5555,11 @@
       "item_inn_drink_7": 0,
       "item_iron_bottle": 0,
       "item_ranch_milk_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 6535099676940362596,
@@ -4728,6 +5604,11 @@
       "item_glass_bottle": 0,
       "item_plant_moss_powder_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6393447061999668876,
       "text": ""
@@ -4770,6 +5651,11 @@
       "item_bottled_food_2": 0,
       "item_iron_bottle": 0,
       "item_plant_moss_powder_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -3377225687818256065,
@@ -4814,6 +5700,11 @@
       "item_iron_enr_bottle": 0,
       "item_plant_moss_enr_powder_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -2647502482877399815,
       "text": ""
@@ -4856,6 +5747,11 @@
       "item_fbottle_glass_acid": 0,
       "item_glass_bottle": 0,
       "item_liquid_acid": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 3508604653433924352,
@@ -4900,6 +5796,11 @@
       "item_glass_bottle": 0,
       "item_liquid_copper": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 7216160408512214655,
       "text": ""
@@ -4942,6 +5843,11 @@
       "item_fbottle_glass_copper_enr": 0,
       "item_glass_bottle": 0,
       "item_liquid_copper_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8074470609037561805,
@@ -4986,6 +5892,11 @@
       "item_glass_bottle": 0,
       "item_liquid_plant_grass_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8786941531181729378,
       "text": ""
@@ -5028,6 +5939,11 @@
       "item_fbottle_glass_grass_2": 0,
       "item_glass_bottle": 0,
       "item_liquid_plant_grass_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -3631848771756565611,
@@ -5072,6 +5988,11 @@
       "item_glass_bottle": 0,
       "item_liquid_sewage": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 7725435356232909425,
       "text": ""
@@ -5114,6 +6035,11 @@
       "item_fbottle_glass_water": 0,
       "item_glass_bottle": 0,
       "item_liquid_water": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -4907507479665306201,
@@ -5158,6 +6084,11 @@
       "item_glass_bottle": 0,
       "item_liquid_xiranite": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8118442390109915472,
       "text": ""
@@ -5200,6 +6131,11 @@
       "item_fbottle_glass_xiranite_enr": 0,
       "item_glass_bottle": 0,
       "item_liquid_xiranite_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 5878823862097962823,
@@ -5244,6 +6180,11 @@
       "item_glass_bottle": 0,
       "item_liquid_xiranite_lowpoly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 4579513265924395389,
       "text": ""
@@ -5286,6 +6227,11 @@
       "item_fbottle_glass_xiranite_poly": 0,
       "item_glass_bottle": 0,
       "item_liquid_xiranite_poly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -3279448434147324091,
@@ -5330,6 +6276,11 @@
       "item_glass_enr_bottle": 0,
       "item_liquid_acid": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -5965232482736543527,
       "text": ""
@@ -5372,6 +6323,11 @@
       "item_fbottle_glassenr_copper": 0,
       "item_glass_enr_bottle": 0,
       "item_liquid_copper": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 2176284434288509508,
@@ -5416,6 +6372,11 @@
       "item_glass_enr_bottle": 0,
       "item_liquid_copper_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -3951280565306495185,
       "text": ""
@@ -5458,6 +6419,11 @@
       "item_fbottle_glassenr_grass_1": 0,
       "item_glass_enr_bottle": 0,
       "item_liquid_plant_grass_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 5666971707797255907,
@@ -5502,6 +6468,11 @@
       "item_glass_enr_bottle": 0,
       "item_liquid_plant_grass_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -3640508799402547157,
       "text": ""
@@ -5544,6 +6515,11 @@
       "item_fbottle_glassenr_sewage": 0,
       "item_glass_enr_bottle": 0,
       "item_liquid_sewage": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 7584322272231039712,
@@ -5588,6 +6564,11 @@
       "item_glass_enr_bottle": 0,
       "item_liquid_water": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 4629141755482629741,
       "text": ""
@@ -5630,6 +6611,11 @@
       "item_fbottle_glassenr_xiranite": 0,
       "item_glass_enr_bottle": 0,
       "item_liquid_xiranite": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 7011510804703964678,
@@ -5674,6 +6660,11 @@
       "item_glass_enr_bottle": 0,
       "item_liquid_xiranite_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -1769750394061288664,
       "text": ""
@@ -5716,6 +6707,11 @@
       "item_fbottle_glassenr_xiranite_lowpoly": 0,
       "item_glass_enr_bottle": 0,
       "item_liquid_xiranite_lowpoly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 6848614123689186828,
@@ -5760,6 +6756,11 @@
       "item_glass_enr_bottle": 0,
       "item_liquid_xiranite_poly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 960335419511117471,
       "text": ""
@@ -5802,6 +6803,11 @@
       "item_fbottle_iron_acid": 0,
       "item_iron_bottle": 0,
       "item_liquid_acid": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -8107577316868313751,
@@ -5846,6 +6852,11 @@
       "item_iron_bottle": 0,
       "item_liquid_copper": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 2065707275776393580,
       "text": ""
@@ -5888,6 +6899,11 @@
       "item_fbottle_iron_copper_enr": 0,
       "item_iron_bottle": 0,
       "item_liquid_copper_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 377872432900921384,
@@ -5932,6 +6948,11 @@
       "item_iron_bottle": 0,
       "item_liquid_plant_grass_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -4711829373460527892,
       "text": ""
@@ -5974,6 +6995,11 @@
       "item_fbottle_iron_grass_2": 0,
       "item_iron_bottle": 0,
       "item_liquid_plant_grass_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -3968333108979673646,
@@ -6018,6 +7044,11 @@
       "item_iron_bottle": 0,
       "item_liquid_sewage": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -7149929949539685770,
       "text": ""
@@ -6060,6 +7091,11 @@
       "item_fbottle_iron_water": 0,
       "item_iron_bottle": 0,
       "item_liquid_water": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -2369714915568213317,
@@ -6104,6 +7140,11 @@
       "item_iron_bottle": 0,
       "item_liquid_xiranite": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -4061810340278136722,
       "text": ""
@@ -6146,6 +7187,11 @@
       "item_fbottle_iron_xiranite_enr": 0,
       "item_iron_bottle": 0,
       "item_liquid_xiranite_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -734477189307537196,
@@ -6190,6 +7236,11 @@
       "item_iron_bottle": 0,
       "item_liquid_xiranite_lowpoly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -7405633724759151205,
       "text": ""
@@ -6232,6 +7283,11 @@
       "item_fbottle_iron_xiranite_poly": 0,
       "item_iron_bottle": 0,
       "item_liquid_xiranite_poly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 414806921864235889,
@@ -6276,6 +7332,11 @@
       "item_iron_enr_bottle": 0,
       "item_liquid_acid": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -1302784359412406669,
       "text": ""
@@ -6318,6 +7379,11 @@
       "item_fbottle_ironenr_copper": 0,
       "item_iron_enr_bottle": 0,
       "item_liquid_copper": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 3237116818964903809,
@@ -6362,6 +7428,11 @@
       "item_iron_enr_bottle": 0,
       "item_liquid_copper_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 3231579185186705988,
       "text": ""
@@ -6404,6 +7475,11 @@
       "item_fbottle_ironenr_grass_1": 0,
       "item_iron_enr_bottle": 0,
       "item_liquid_plant_grass_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 4331497610483087234,
@@ -6448,6 +7524,11 @@
       "item_iron_enr_bottle": 0,
       "item_liquid_plant_grass_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6331336115023259623,
       "text": ""
@@ -6490,6 +7571,11 @@
       "item_fbottle_ironenr_sewage": 0,
       "item_iron_enr_bottle": 0,
       "item_liquid_sewage": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -6054707244847972987,
@@ -6534,6 +7620,11 @@
       "item_iron_enr_bottle": 0,
       "item_liquid_water": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6925328249776143378,
       "text": ""
@@ -6576,6 +7667,11 @@
       "item_fbottle_ironenr_xiranite": 0,
       "item_iron_enr_bottle": 0,
       "item_liquid_xiranite": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8795096809386958078,
@@ -6620,6 +7716,11 @@
       "item_iron_enr_bottle": 0,
       "item_liquid_xiranite_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -1378983814648944322,
       "text": ""
@@ -6662,6 +7763,11 @@
       "item_fbottle_ironenr_xiranite_lowpoly": 0,
       "item_iron_enr_bottle": 0,
       "item_liquid_xiranite_lowpoly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 7309736014370060672,
@@ -6706,6 +7812,11 @@
       "item_iron_enr_bottle": 0,
       "item_liquid_xiranite_poly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 5207804631283763494,
       "text": ""
@@ -6748,6 +7859,11 @@
       "item_bottled_rec_hp_1": 0,
       "item_glass_bottle": 0,
       "item_plant_moss_powder_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 4869857365144934808,
@@ -6792,6 +7908,11 @@
       "item_iron_bottle": 0,
       "item_plant_moss_powder_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -1968902527994762826,
       "text": ""
@@ -6834,6 +7955,11 @@
       "item_bottled_rec_hp_3": 0,
       "item_iron_enr_bottle": 0,
       "item_plant_moss_enr_powder_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -8157045346264877081,
@@ -6878,6 +8004,11 @@
       "item_fbottle_xiranenr_grass_2": 0,
       "item_liquid_plant_grass_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -3546263214643412732,
       "text": ""
@@ -6920,6 +8051,11 @@
       "item_copper_jar": 0,
       "item_gas_copper_enr2": 0,
       "item_gasjar_copper_gas_copper_enr2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -1728093071141688626,
@@ -6964,6 +8100,11 @@
       "item_gas_acid": 0,
       "item_gasjar_copper_gas_acid": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8999865466703431962,
       "text": ""
@@ -7007,6 +8148,11 @@
       "item_gas_copper": 0,
       "item_gasjar_copper_gas_copper": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 2424230054061066451,
       "text": ""
@@ -7044,11 +8190,112 @@
     "sortId": 16,
     "totalProgress": 12000
   },
+  "filling_copperjar_gas_copper_bright_clear_1": {
+    "buffers": {
+      "item_copper_jar": 0,
+      "item_gas_copper_bright_clear": 0,
+      "item_gasjar_copper_gas_copper_bright_clear": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 2448746928738045034,
+      "text": ""
+    },
+    "formulaGroupId": "group_filling_gasliquid",
+    "gasEnv": 0,
+    "id": "filling_copperjar_gas_copper_bright_clear_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_jar"
+          },
+          {
+            "count": 1,
+            "id": "item_gas_copper_bright_clear"
+          }
+        ]
+      }
+    ],
+    "machineId": "filling_powder_mc_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gasjar_copper_gas_copper_bright_clear"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 20,
+    "totalProgress": 12000
+  },
+  "filling_copperjar_gas_copper_bright_turbid_1": {
+    "buffers": {
+      "item_copper_jar": 0,
+      "item_gas_copper_bright_turbid": 0,
+      "item_gasjar_copper_gas_copper_bright_turbid": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 2885148981150644988,
+      "text": ""
+    },
+    "formulaGroupId": "group_filling_gasliquid",
+    "gasEnv": 0,
+    "id": "filling_copperjar_gas_copper_bright_turbid_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_jar"
+          },
+          {
+            "count": 1,
+            "id": "item_gas_copper_bright_turbid"
+          }
+        ]
+      }
+    ],
+    "machineId": "filling_powder_mc_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gasjar_copper_gas_copper_bright_turbid"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 17,
+    "totalProgress": 12000
+  },
   "filling_copperjar_gas_copper_enr_1": {
     "buffers": {
       "item_copper_jar": 0,
       "item_gas_copper_enr": 0,
       "item_gasjar_copper_gas_copper_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 190044146929546081,
@@ -7087,11 +8334,64 @@
     "sortId": 17,
     "totalProgress": 12000
   },
+  "filling_copperjar_gas_copper_enr_heng_1": {
+    "buffers": {
+      "item_copper_jar": 0,
+      "item_gas_copper_enr_heng": 0,
+      "item_gasjar_copper_gas_copper_enr_heng": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -1220008611743934186,
+      "text": ""
+    },
+    "formulaGroupId": "group_filling_gasliquid",
+    "gasEnv": 0,
+    "id": "filling_copperjar_gas_copper_enr_heng_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_jar"
+          },
+          {
+            "count": 1,
+            "id": "item_gas_copper_enr_heng"
+          }
+        ]
+      }
+    ],
+    "machineId": "filling_powder_mc_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gasjar_copper_gas_copper_enr_heng"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 15,
+    "totalProgress": 12000
+  },
   "filling_copperjar_gas_inert_1": {
     "buffers": {
       "item_copper_jar": 0,
       "item_gas_inert": 0,
       "item_gasjar_copper_gas_inert": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 1629942068400086270,
@@ -7136,6 +8436,11 @@
       "item_gas_water": 0,
       "item_gasjar_copper_gas_water": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 3053683741500638140,
       "text": ""
@@ -7178,6 +8483,11 @@
       "item_copper_jar": 0,
       "item_gas_xiranite": 0,
       "item_gasjar_copper_gas_xiranite": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -8735075323317055122,
@@ -7222,6 +8532,11 @@
       "item_gas_xiranite_enr": 0,
       "item_gasjar_copper_gas_xiranite_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -4175904166263240711,
       "text": ""
@@ -7259,10 +8574,923 @@
     "sortId": 14,
     "totalProgress": 12000
   },
+  "filling_copperjar_gas_xiranite_enr_heng_1": {
+    "buffers": {
+      "item_copper_jar": 0,
+      "item_gas_xiranite_enr_heng": 0,
+      "item_gasjar_copper_gas_xiranite_enr_heng": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 6880185151507020102,
+      "text": ""
+    },
+    "formulaGroupId": "group_filling_gasliquid",
+    "gasEnv": 0,
+    "id": "filling_copperjar_gas_xiranite_enr_heng_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_jar"
+          },
+          {
+            "count": 1,
+            "id": "item_gas_xiranite_enr_heng"
+          }
+        ]
+      }
+    ],
+    "machineId": "filling_powder_mc_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gasjar_copper_gas_xiranite_enr_heng"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 16,
+    "totalProgress": 12000
+  },
+  "formation_magic_heng_item_copper_enr_heng_1": {
+    "buffers": {
+      "item_copper_enr_heng": 0,
+      "item_copper_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -2468963335718197148,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_heng_item_copper_enr_heng_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_nugget"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_enr_heng"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_heng_item_copper_enr_heng_2": {
+    "buffers": {
+      "item_copper_enr_heng": 0,
+      "item_copper_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -3612914411574191166,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_heng_item_copper_enr_heng_2",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_nugget"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_enr_heng"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_heng_item_xiranite_enr_heng_1": {
+    "buffers": {
+      "item_xiranite_enr_heng": 0,
+      "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -6315628432323623145,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_heng_item_xiranite_enr_heng_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_enr_heng"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_heng_item_xiranite_enr_heng_2": {
+    "buffers": {
+      "item_xiranite_enr_heng": 0,
+      "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -5219649525922812359,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_heng_item_xiranite_enr_heng_2",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_enr_heng"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_hui_item_copper_hui_1": {
+    "buffers": {
+      "item_copper_hui": 0,
+      "item_copper_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -2037891193922710212,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_hui_item_copper_hui_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_nugget"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_hui"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_hui_item_copper_hui_2": {
+    "buffers": {
+      "item_copper_hui": 0,
+      "item_copper_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -3106535944880222377,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_hui_item_copper_hui_2",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_nugget"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_hui"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_hui_item_copper_hui_3": {
+    "buffers": {
+      "item_copper_hui": 0,
+      "item_copper_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 8339562662630564457,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_hui_item_copper_hui_3",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_nugget"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_hui"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_hui_item_copper_hui_4": {
+    "buffers": {
+      "item_copper_hui": 0,
+      "item_copper_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 9016637623869748837,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_hui_item_copper_hui_4",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_nugget"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_hui"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_hui_item_xiranite_hui_1": {
+    "buffers": {
+      "item_xiranite_hui": 0,
+      "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 4074887398239098399,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_hui_item_xiranite_hui_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_hui"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_hui_item_xiranite_hui_2": {
+    "buffers": {
+      "item_xiranite_hui": 0,
+      "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 5886037043712165484,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_hui_item_xiranite_hui_2",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_hui"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_hui_item_xiranite_hui_3": {
+    "buffers": {
+      "item_xiranite_hui": 0,
+      "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -1323851193110738270,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_hui_item_xiranite_hui_3",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_hui"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_hui_item_xiranite_hui_4": {
+    "buffers": {
+      "item_xiranite_hui": 0,
+      "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 7735198227834358490,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_hui_item_xiranite_hui_4",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_hui"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_ming_item_copper_ming_1": {
+    "buffers": {
+      "item_copper_ming": 0,
+      "item_copper_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -1387787936815305676,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_ming_item_copper_ming_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_nugget"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_ming"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_ming_item_copper_ming_2": {
+    "buffers": {
+      "item_copper_ming": 0,
+      "item_copper_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -2739119488874202722,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_ming_item_copper_ming_2",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_nugget"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_ming"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_ming_item_copper_ming_3": {
+    "buffers": {
+      "item_copper_ming": 0,
+      "item_copper_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -5912986341613204530,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_ming_item_copper_ming_3",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_nugget"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_ming"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_ming_item_copper_ming_4": {
+    "buffers": {
+      "item_copper_ming": 0,
+      "item_copper_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 295820040737645610,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_ming_item_copper_ming_4",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_nugget"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_copper_ming"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_ming_item_xiranite_ming_1": {
+    "buffers": {
+      "item_xiranite_ming": 0,
+      "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 1978821357211072310,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_ming_item_xiranite_ming_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_ming"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_ming_item_xiranite_ming_2": {
+    "buffers": {
+      "item_xiranite_ming": 0,
+      "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 614175115899754160,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_ming_item_xiranite_ming_2",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_ming"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_ming_item_xiranite_ming_3": {
+    "buffers": {
+      "item_xiranite_ming": 0,
+      "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -6309804189759346757,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_ming_item_xiranite_ming_3",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_ming"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
+  "formation_magic_ming_item_xiranite_ming_4": {
+    "buffers": {
+      "item_xiranite_ming": 0,
+      "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 8816183598690997475,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "formation_magic_ming_item_xiranite_ming_4",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_xiranite_ming"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
   "furnance_activity_xiranite_enr_nugget_1": {
     "buffers": {
       "item_activity_xiranite_enr_nugget": 0,
       "item_xiranite_enr_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 232468165703957418,
@@ -7302,6 +9530,11 @@
       "item_activity_xiranite_nugget": 0,
       "item_xiranite_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -1199542531214030831,
       "text": ""
@@ -7339,6 +9572,11 @@
     "buffers": {
       "item_carbon_enr": 0,
       "item_carbon_enr_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -6444532239697186421,
@@ -7378,6 +9616,11 @@
       "item_carbon_enr_powder": 0,
       "item_plant_moss_enr_powder_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 7850169093237112579,
       "text": ""
@@ -7415,6 +9658,11 @@
     "buffers": {
       "item_carbon_enr_powder": 0,
       "item_plant_moss_enr_powder_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 836653825394013844,
@@ -7454,6 +9702,11 @@
       "item_carbon_mtl": 0,
       "item_plant_moss_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 1937721528613333292,
       "text": ""
@@ -7491,6 +9744,11 @@
     "buffers": {
       "item_carbon_mtl": 0,
       "item_plant_moss_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -9146112551842751807,
@@ -7530,6 +9788,11 @@
       "item_carbon_mtl": 0,
       "item_plant_moss_3": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -3218973183086799084,
       "text": ""
@@ -7567,6 +9830,11 @@
     "buffers": {
       "item_carbon_mtl": 0,
       "item_plant_tundra_wood": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -6378296247963224645,
@@ -7606,6 +9874,11 @@
       "item_carbon_mtl": 0,
       "item_plant_grass_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -7891941667880237434,
       "text": ""
@@ -7643,6 +9916,11 @@
     "buffers": {
       "item_carbon_mtl": 0,
       "item_plant_grass_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -854688812998790494,
@@ -7682,6 +9960,11 @@
       "item_carbon_powder": 0,
       "item_plant_moss_powder_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 2709183522280239436,
       "text": ""
@@ -7719,6 +10002,11 @@
     "buffers": {
       "item_carbon_powder": 0,
       "item_plant_moss_powder_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -4854803760347768097,
@@ -7758,6 +10046,11 @@
       "item_carbon_powder": 0,
       "item_plant_moss_powder_3": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6531078392454835044,
       "text": ""
@@ -7796,6 +10089,11 @@
       "item_carbon_powder": 0,
       "item_plant_grass_powder_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 8033377586822369070,
       "text": ""
@@ -7833,6 +10131,11 @@
     "buffers": {
       "item_carbon_powder": 0,
       "item_plant_grass_powder_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -477403827809841715,
@@ -7873,6 +10176,11 @@
       "item_copper_ore": 0,
       "item_liquid_sewage": 0,
       "item_liquid_water": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 4482810268196029193,
@@ -7920,6 +10228,11 @@
       "item_crystal_enr": 0,
       "item_crystal_enr_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6483555563388810025,
       "text": ""
@@ -7957,6 +10270,11 @@
     "buffers": {
       "item_crystal_enr_powder": 0,
       "item_originium_enr_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -1251687389036294660,
@@ -7996,6 +10314,11 @@
       "item_crystal_powder": 0,
       "item_originium_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6200842979285062874,
       "text": ""
@@ -8033,6 +10356,11 @@
     "buffers": {
       "item_crystal_shell": 0,
       "item_originium_ore": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -7645905936814222602,
@@ -8072,6 +10400,11 @@
       "item_crystal_powder": 0,
       "item_crystal_shell": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 5833669800287838075,
       "text": ""
@@ -8109,6 +10442,11 @@
     "buffers": {
       "item_iron_enr": 0,
       "item_iron_enr_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 2854522040551592777,
@@ -8148,6 +10486,11 @@
       "item_iron_nugget": 0,
       "item_iron_ore": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 8235063256586092725,
       "text": ""
@@ -8185,6 +10528,11 @@
     "buffers": {
       "item_iron_nugget": 0,
       "item_iron_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -4123837923461348495,
@@ -8224,6 +10572,11 @@
       "item_quartz_enr": 0,
       "item_quartz_enr_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -7268376418250185317,
       "text": ""
@@ -8262,6 +10615,11 @@
       "item_quartz_glass": 0,
       "item_quartz_sand": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -3701089528120228771,
       "text": ""
@@ -8299,6 +10657,11 @@
     "buffers": {
       "item_quartz_glass": 0,
       "item_quartz_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 7317385417227650858,
@@ -8339,6 +10702,11 @@
       "item_gas_copper": 0,
       "item_gas_xiranite": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 8215248945306548563,
       "text": ""
@@ -8376,11 +10744,64 @@
     "sortId": 2,
     "totalProgress": 12000
   },
+  "gas_reactor_gas_copper_bright_clear_1": {
+    "buffers": {
+      "item_gas_copper_bright_clear": 0,
+      "item_gas_copper_enr_heng": 0,
+      "item_gas_xiranite_enr_heng": 0
+    },
+    "byproduct": {
+      "count": 2,
+      "id": "item_gas_copper_bright_turbid",
+      "prob": 50
+    },
+    "formulaDesc": {
+      "id": -3701939723524715217,
+      "text": ""
+    },
+    "formulaGroupId": "group_gas_reactor_gas",
+    "gasEnv": 0,
+    "id": "gas_reactor_gas_copper_bright_clear_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gas_copper_enr_heng"
+          },
+          {
+            "count": 1,
+            "id": "item_gas_xiranite_enr_heng"
+          }
+        ]
+      }
+    ],
+    "machineId": "gas_reactor_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 2,
+            "id": "item_gas_copper_bright_clear"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 3,
+    "totalProgress": 12000
+  },
   "gas_reactor_gas_copper_enr2_1": {
     "buffers": {
       "item_gas_copper_enr": 0,
       "item_gas_copper_enr2": 0,
       "item_gas_xiranite": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -4814035071946540356,
@@ -8424,6 +10845,11 @@
       "item_Ingredient_flour_1": 0,
       "item_plant_sp_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -4316946611310449897,
       "text": ""
@@ -8461,6 +10887,11 @@
     "buffers": {
       "item_Ingredient_paprika_1": 0,
       "item_plant_sp_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -2557008975347398882,
@@ -8500,6 +10931,11 @@
       "item_Ingredient_starch_1": 0,
       "item_corp_potato_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 319822205241072469,
       "text": ""
@@ -8537,6 +10973,11 @@
     "buffers": {
       "item_Ingredient_sugar_1": 0,
       "item_corp_sugarcane_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 1973421230394280183,
@@ -8576,6 +11017,11 @@
       "item_byproduct_bean_1": 0,
       "item_byproduct_bean_moss_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6460388960583508013,
       "text": ""
@@ -8613,6 +11059,11 @@
     "buffers": {
       "item_byproduct_potato_1": 0,
       "item_byproduct_potato_moss_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -3527064194379585949,
@@ -8652,6 +11103,11 @@
       "item_carbon_mtl": 0,
       "item_carbon_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 2983132411953202740,
       "text": ""
@@ -8689,6 +11145,11 @@
     "buffers": {
       "item_copper_nugget": 0,
       "item_copper_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -4329011668873595030,
@@ -8728,6 +11189,11 @@
       "item_crystal_powder": 0,
       "item_crystal_shell": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -7330802777120433084,
       "text": ""
@@ -8765,6 +11231,11 @@
     "buffers": {
       "item_iron_nugget": 0,
       "item_iron_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 7994666027002896980,
@@ -8804,6 +11275,11 @@
       "item_originium_ore": 0,
       "item_originium_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -2532777449329259049,
       "text": ""
@@ -8841,6 +11317,11 @@
     "buffers": {
       "item_plant_bbflower_1": 0,
       "item_plant_bbflower_powder_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8233444842744664669,
@@ -8880,6 +11361,11 @@
       "item_plant_grass_1": 0,
       "item_plant_grass_powder_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -2812888679187180683,
       "text": ""
@@ -8917,6 +11403,11 @@
     "buffers": {
       "item_plant_grass_2": 0,
       "item_plant_grass_powder_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 6601154121109259680,
@@ -8956,6 +11447,11 @@
       "item_plant_moss_1": 0,
       "item_plant_moss_powder_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 2840478769687860264,
       "text": ""
@@ -8993,6 +11489,11 @@
     "buffers": {
       "item_plant_moss_2": 0,
       "item_plant_moss_powder_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 6289253339183780333,
@@ -9032,6 +11533,11 @@
       "item_plant_moss_3": 0,
       "item_plant_moss_powder_3": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6805389201068614623,
       "text": ""
@@ -9069,6 +11575,11 @@
     "buffers": {
       "item_quartz_glass": 0,
       "item_quartz_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 784264155142609523,
@@ -9108,6 +11619,11 @@
       "item_liquid_acid": 1,
       "item_liquid_copper": 0,
       "item_liquid_copper_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8902004615773492845,
@@ -9150,11 +11666,64 @@
     "sortId": 2,
     "totalProgress": 12000
   },
+  "liquid_purifier_gas_copper_bright_clear_1": {
+    "buffers": {
+      "item_filter_core": 0,
+      "item_gas_copper_bright_clear": 0,
+      "item_gas_copper_bright_turbid": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 4786672785826347139,
+      "text": ""
+    },
+    "formulaGroupId": "group_liquid_purifier_gas",
+    "gasEnv": 0,
+    "id": "liquid_purifier_gas_copper_bright_clear_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 2,
+            "id": "item_gas_copper_bright_turbid"
+          },
+          {
+            "count": 2,
+            "id": "item_filter_core"
+          }
+        ]
+      }
+    ],
+    "machineId": "liquid_purifier_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 2,
+            "id": "item_gas_copper_bright_clear"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 6,
+    "totalProgress": 12000
+  },
   "liquid_purifier_gas_copper_enr_1": {
     "buffers": {
       "item_filter_core": 0,
       "item_gas_copper": 0,
       "item_gas_copper_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -1850106851093683815,
@@ -9199,6 +11768,11 @@
       "item_gas_copper": 0,
       "item_gas_copper_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 3128792586475224474,
       "text": ""
@@ -9241,6 +11815,11 @@
       "item_filter_core": 0,
       "item_gas_xiranite": 0,
       "item_gas_xiranite_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 9155174300912364137,
@@ -9285,6 +11864,11 @@
       "item_gas_xiranite": 0,
       "item_gas_xiranite_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6173920213344699624,
       "text": ""
@@ -9327,6 +11911,11 @@
       "item_liquid_water": 1,
       "item_liquid_xiranite_lowpoly": 0,
       "item_liquid_xiranite_poly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -8189133542767678289,
@@ -9374,6 +11963,11 @@
       "item_gas_acid": 0,
       "item_liquid_acid": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 9012809919266554909,
       "text": ""
@@ -9411,6 +12005,11 @@
     "buffers": {
       "item_gas_copper": 0,
       "item_liquid_copper": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 903223596077132225,
@@ -9450,6 +12049,11 @@
       "item_gas_copper_enr": 0,
       "item_liquid_copper_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 626132329959893444,
       "text": ""
@@ -9487,6 +12091,11 @@
     "buffers": {
       "item_gas_water": 0,
       "item_liquid_water": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 423406366511564909,
@@ -9526,6 +12135,11 @@
       "item_gas_xiranite": 0,
       "item_liquid_xiranite": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -2516911656038994359,
       "text": ""
@@ -9563,6 +12177,11 @@
     "buffers": {
       "item_gas_xiranite_enr": 0,
       "item_liquid_xiranite_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -4857468809222363981,
@@ -9602,6 +12221,11 @@
       "item_gas_acid": 0,
       "item_liquid_acid": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -593367618772023015,
       "text": ""
@@ -9639,6 +12263,11 @@
     "buffers": {
       "item_gas_copper": 0,
       "item_liquid_copper": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -5253782385794248133,
@@ -9678,6 +12307,11 @@
       "item_gas_copper_enr": 0,
       "item_liquid_copper_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8151878126810074247,
       "text": ""
@@ -9715,6 +12349,11 @@
     "buffers": {
       "item_gas_water": 0,
       "item_liquid_water": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 1228774258852692749,
@@ -9754,6 +12393,11 @@
       "item_gas_xiranite": 0,
       "item_liquid_xiranite": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -7052881893609814099,
       "text": ""
@@ -9791,6 +12435,11 @@
     "buffers": {
       "item_gas_xiranite_enr": 0,
       "item_liquid_xiranite_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -1823276565627743688,
@@ -9830,6 +12479,11 @@
       "item_activity_copper_poly": 0,
       "item_activity_copper_poly_gas": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -961086708403366521,
       "text": ""
@@ -9868,6 +12522,11 @@
       "item_activity_copper_poly": 0,
       "item_activity_copper_poly_gas": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8846851585668747000,
       "text": ""
@@ -9901,10 +12560,187 @@
     "sortId": 8,
     "totalProgress": 12000
   },
+  "liquid_transmuter_2_copper_bright_1": {
+    "buffers": {
+      "item_copper_bright": 0,
+      "item_gas_copper_bright_clear": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -8717575567577499449,
+      "text": ""
+    },
+    "formulaGroupId": "group_transmuter_2_solidtrans",
+    "gasEnv": 0,
+    "id": "liquid_transmuter_2_copper_bright_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 2,
+            "id": "item_gas_copper_bright_clear"
+          }
+        ]
+      }
+    ],
+    "machineId": "transmuter_2",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 2,
+            "id": "item_copper_bright"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 11,
+    "totalProgress": 12000
+  },
+  "liquid_transmuter_2_copper_enr_heng_1": {
+    "buffers": {
+      "item_copper_enr_heng": 0,
+      "item_gas_copper_enr_heng": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -1898435198822899640,
+      "text": ""
+    },
+    "formulaGroupId": "group_transmuter_2_solidtrans",
+    "gasEnv": 0,
+    "id": "liquid_transmuter_2_copper_enr_heng_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gas_copper_enr_heng"
+          }
+        ]
+      }
+    ],
+    "machineId": "transmuter_2",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 2,
+            "id": "item_copper_enr_heng"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 9,
+    "totalProgress": 12000
+  },
+  "liquid_transmuter_2_gas_copper_bright_clear_1": {
+    "buffers": {
+      "item_copper_bright": 0,
+      "item_gas_copper_bright_clear": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -6508220062861327964,
+      "text": ""
+    },
+    "formulaGroupId": "group_transmuter_2_gastrans",
+    "gasEnv": 0,
+    "id": "liquid_transmuter_2_gas_copper_bright_clear_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 2,
+            "id": "item_copper_bright"
+          }
+        ]
+      }
+    ],
+    "machineId": "transmuter_2",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 2,
+            "id": "item_gas_copper_bright_clear"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 11,
+    "totalProgress": 12000
+  },
+  "liquid_transmuter_2_gas_copper_enr_heng_1": {
+    "buffers": {
+      "item_copper_enr_heng": 0,
+      "item_gas_copper_enr_heng": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -8856199240665309981,
+      "text": ""
+    },
+    "formulaGroupId": "group_transmuter_2_gastrans",
+    "gasEnv": 0,
+    "id": "liquid_transmuter_2_gas_copper_enr_heng_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 2,
+            "id": "item_copper_enr_heng"
+          }
+        ]
+      }
+    ],
+    "machineId": "transmuter_2",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gas_copper_enr_heng"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 9,
+    "totalProgress": 12000
+  },
   "liquid_transmuter_2_gas_gas_copper_1": {
     "buffers": {
       "item_copper_nugget": 0,
       "item_gas_copper": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 5482536932522530001,
@@ -9944,6 +12780,11 @@
       "item_copper_enr2": 0,
       "item_gas_copper_enr2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 8174234141740757543,
       "text": ""
@@ -9981,6 +12822,11 @@
     "buffers": {
       "item_copper_enr": 0,
       "item_gas_copper_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 428307287987117397,
@@ -10020,6 +12866,11 @@
       "item_gas_xiranite": 0,
       "item_xiranite_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 1629340153579082255,
       "text": ""
@@ -10058,6 +12909,11 @@
       "item_gas_xiranite_enr": 0,
       "item_xiranite_enr_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 788342553363767381,
       "text": ""
@@ -10091,10 +12947,58 @@
     "sortId": 2,
     "totalProgress": 60000
   },
+  "liquid_transmuter_2_gas_xiranite_enr_heng_1": {
+    "buffers": {
+      "item_gas_xiranite_enr_heng": 0,
+      "item_xiranite_enr_heng": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 6261271512664488898,
+      "text": ""
+    },
+    "formulaGroupId": "group_transmuter_2_gastrans",
+    "gasEnv": 0,
+    "id": "liquid_transmuter_2_gas_xiranite_enr_heng_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 2,
+            "id": "item_xiranite_enr_heng"
+          }
+        ]
+      }
+    ],
+    "machineId": "transmuter_2",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gas_xiranite_enr_heng"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 10,
+    "totalProgress": 12000
+  },
   "liquid_transmuter_2_solid_copper_enr2_1": {
     "buffers": {
       "item_copper_enr2": 0,
       "item_gas_copper_enr2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 7147485766441408236,
@@ -10134,6 +13038,11 @@
       "item_copper_enr": 0,
       "item_gas_copper_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6265056259341147133,
       "text": ""
@@ -10171,6 +13080,11 @@
     "buffers": {
       "item_copper_nugget": 0,
       "item_gas_copper": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 1989696402800393723,
@@ -10210,6 +13124,11 @@
       "item_gas_xiranite_enr": 0,
       "item_xiranite_enr_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6490851776417098436,
       "text": ""
@@ -10248,6 +13167,11 @@
       "item_gas_xiranite": 0,
       "item_xiranite_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6902652459530473497,
       "text": ""
@@ -10281,10 +13205,202 @@
     "sortId": 1,
     "totalProgress": 12000
   },
+  "liquid_transmuter_2_xiranite_enr_heng_1": {
+    "buffers": {
+      "item_gas_xiranite_enr_heng": 0,
+      "item_xiranite_enr_heng": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 3334271068282622338,
+      "text": ""
+    },
+    "formulaGroupId": "group_transmuter_2_solidtrans",
+    "gasEnv": 0,
+    "id": "liquid_transmuter_2_xiranite_enr_heng_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_gas_xiranite_enr_heng"
+          }
+        ]
+      }
+    ],
+    "machineId": "transmuter_2",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 2,
+            "id": "item_xiranite_enr_heng"
+          }
+        ]
+      }
+    ],
+    "progressRound": 2,
+    "signal": 0,
+    "sortId": 10,
+    "totalProgress": 12000
+  },
+  "magic_balancer_1_copper_bright_1": {
+    "buffers": {
+      "item_copper_bright": 0,
+      "item_copper_enr_heng": 0,
+      "item_xiranite_enr_heng": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 3702257987822364746,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "magic_balancer_1_copper_bright_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 10,
+            "id": "item_xiranite_enr_heng"
+          },
+          {
+            "count": 10,
+            "id": "item_copper_enr_heng"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 5,
+            "id": "item_copper_bright"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 3,
+    "totalProgress": 60000
+  },
+  "magic_balancer_1_copper_enr": {
+    "buffers": {
+      "item_copper_enr": 0,
+      "item_copper_hui": 0,
+      "item_copper_ming": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 4176186427447012201,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "magic_balancer_1_copper_enr",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 10,
+            "id": "item_copper_ming"
+          },
+          {
+            "count": 10,
+            "id": "item_copper_hui"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 5,
+            "id": "item_copper_enr"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 2,
+    "totalProgress": 60000
+  },
+  "magic_balancer_1_xiranite_enr": {
+    "buffers": {
+      "item_xiranite_enr_powder": 0,
+      "item_xiranite_hui": 0,
+      "item_xiranite_ming": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -4712512683795014133,
+      "text": ""
+    },
+    "formulaGroupId": "group_magic_balancer_1_normal",
+    "gasEnv": 0,
+    "id": "magic_balancer_1_xiranite_enr",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 5,
+            "id": "item_xiranite_ming"
+          },
+          {
+            "count": 5,
+            "id": "item_xiranite_hui"
+          }
+        ]
+      }
+    ],
+    "machineId": "magic_balancer_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 2,
+            "id": "item_xiranite_enr_powder"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 1,
+    "totalProgress": 60000
+  },
   "planter_plant_bbflower_1": {
     "buffers": {
       "item_plant_bbflower_1": 0,
       "item_plant_bbflower_seed_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 6914184128778461395,
@@ -10324,6 +13440,11 @@
       "item_liquid_water": 0,
       "item_plant_grass_1": 0,
       "item_plant_grass_seed_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -6975880351810014121,
@@ -10368,6 +13489,11 @@
       "item_plant_grass_2": 0,
       "item_plant_grass_seed_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6468154506312538572,
       "text": ""
@@ -10410,6 +13536,11 @@
       "item_plant_moss_1": 0,
       "item_plant_moss_seed_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 8383978493891942843,
       "text": ""
@@ -10447,6 +13578,11 @@
     "buffers": {
       "item_plant_moss_2": 0,
       "item_plant_moss_seed_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 6325354230290508467,
@@ -10486,6 +13622,11 @@
       "item_plant_moss_3": 0,
       "item_plant_moss_seed_3": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -3380415205485806667,
       "text": ""
@@ -10524,6 +13665,11 @@
       "item_Ingredient_oil_1": 0,
       "item_corp_canolaflower_1": 0,
       "item_liquid_water": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 935077527652869794,
@@ -10568,6 +13714,11 @@
       "item_corp_canolaflower_1": 0,
       "item_liquid_water": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -4899759335708136301,
       "text": ""
@@ -10611,6 +13762,11 @@
       "item_iron_powder": 0,
       "item_liquid_copper_enr": 0,
       "item_liquid_sewage": 1
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -7447020128027903499,
@@ -10664,6 +13820,11 @@
       "item_liquid_copper_enr": 0,
       "item_liquid_sewage": 1
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6666315665687544118,
       "text": ""
@@ -10715,6 +13876,11 @@
       "item_liquid_acid": 0,
       "item_liquid_copper": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -203186608233745214,
       "text": ""
@@ -10757,6 +13923,11 @@
       "item_copper_powder": 0,
       "item_liquid_acid": 0,
       "item_liquid_copper": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -3372290008890870565,
@@ -10801,6 +13972,11 @@
       "item_liquid_xiranite": 0,
       "item_xiranite_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8368220795793324030,
       "text": ""
@@ -10843,6 +14019,11 @@
       "item_liquid_water": 0,
       "item_liquid_xiranite": 0,
       "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -7748335406129900905,
@@ -10887,6 +14068,11 @@
       "item_liquid_water": 0,
       "item_plant_grass_powder_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 2594268960270218206,
       "text": ""
@@ -10929,6 +14115,11 @@
       "item_liquid_plant_grass_1": 0,
       "item_liquid_water": 0,
       "item_plant_grass_powder_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 5117302652549564927,
@@ -10973,6 +14164,11 @@
       "item_liquid_water": 0,
       "item_plant_grass_powder_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 3026186950092294417,
       "text": ""
@@ -11015,6 +14211,11 @@
       "item_liquid_plant_grass_2": 0,
       "item_liquid_water": 0,
       "item_plant_grass_powder_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 6510119617170840207,
@@ -11059,6 +14260,11 @@
       "item_liquid_xiranite_enr": 0,
       "item_xiranite_enr_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8052896028382176433,
       "text": ""
@@ -11101,6 +14307,11 @@
       "item_liquid_acid": 0,
       "item_liquid_xiranite_enr": 0,
       "item_xiranite_enr_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8002020756794200201,
@@ -11145,6 +14356,11 @@
       "item_liquid_xiranite": 0,
       "item_liquid_xiranite_lowpoly": 1,
       "item_liquid_xiranite_poly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 5633914019186444273,
@@ -11198,6 +14414,11 @@
       "item_liquid_xiranite_lowpoly": 1,
       "item_liquid_xiranite_poly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6056435542886949542,
       "text": ""
@@ -11249,6 +14470,11 @@
       "item_liquid_water": 0,
       "item_ranch_fodder_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6354454240205810813,
       "text": ""
@@ -11291,6 +14517,11 @@
       "item_byproduct_potato_moss_1": 0,
       "item_liquid_water": 0,
       "item_ranch_fodder_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 5440151187135008574,
@@ -11335,6 +14566,11 @@
       "item_liquid_water": 0,
       "item_ranch_fodder_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 891901911578011276,
       "text": ""
@@ -11377,6 +14613,11 @@
       "item_byproduct_bean_moss_1": 0,
       "item_liquid_water": 0,
       "item_ranch_fodder_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 6002224161287966659,
@@ -11421,6 +14662,11 @@
       "item_liquid_sewage": 1,
       "item_liquid_xiranite_poly": 0,
       "item_xiranite_poly": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 3188753830719100612,
@@ -11474,6 +14720,11 @@
       "item_liquid_xiranite_poly": 0,
       "item_xiranite_poly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -3572761570866148807,
       "text": ""
@@ -11524,6 +14775,11 @@
       "item_plant_bbflower_1": 0,
       "item_plant_bbflower_seed_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -5175096992577081611,
       "text": ""
@@ -11561,6 +14817,11 @@
     "buffers": {
       "item_corp_bean_1": 0,
       "item_corp_bean_seed_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -3002504359593881714,
@@ -11600,6 +14861,11 @@
       "item_corp_cabbage_1": 0,
       "item_corp_cabbage_seed_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 75040709605366140,
       "text": ""
@@ -11637,6 +14903,11 @@
     "buffers": {
       "item_corp_canolaflower_1": 0,
       "item_corp_canolaflower_seed_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -1577452778127022023,
@@ -11676,6 +14947,11 @@
       "item_plant_grass_1": 0,
       "item_plant_grass_seed_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -4927976757936988919,
       "text": ""
@@ -11713,6 +14989,11 @@
     "buffers": {
       "item_plant_grass_2": 0,
       "item_plant_grass_seed_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -8065328893913377590,
@@ -11752,6 +15033,11 @@
       "item_plant_moss_1": 0,
       "item_plant_moss_seed_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -6094053716970876926,
       "text": ""
@@ -11789,6 +15075,11 @@
     "buffers": {
       "item_plant_moss_2": 0,
       "item_plant_moss_seed_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 2747879653769284641,
@@ -11828,6 +15119,11 @@
       "item_plant_moss_3": 0,
       "item_plant_moss_seed_3": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 8129236952843911606,
       "text": ""
@@ -11865,6 +15161,11 @@
     "buffers": {
       "item_corp_mushroom_1": 0,
       "item_corp_mushroom_seed_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 619869020229697986,
@@ -11904,6 +15205,11 @@
       "item_corp_potato_1": 0,
       "item_corp_potato_seed_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 7547830550316000228,
       "text": ""
@@ -11941,6 +15247,11 @@
     "buffers": {
       "item_plant_sp_1": 0,
       "item_plant_sp_seed_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -3040686573266581590,
@@ -11980,6 +15291,11 @@
       "item_plant_sp_2": 0,
       "item_plant_sp_seed_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -8554964094274901840,
       "text": ""
@@ -12017,6 +15333,11 @@
     "buffers": {
       "item_plant_sp_3": 0,
       "item_plant_sp_seed_3": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -1114617043818606640,
@@ -12056,6 +15377,11 @@
       "item_plant_sp_4": 0,
       "item_plant_sp_seed_4": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -890018064790368767,
       "text": ""
@@ -12093,6 +15419,11 @@
     "buffers": {
       "item_corp_strawberry_1": 0,
       "item_corp_strawberry_seed_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 3147738349750233703,
@@ -12132,6 +15463,11 @@
       "item_corp_sugarcane_1": 0,
       "item_corp_sugarcane_seed_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -7147806923007499932,
       "text": ""
@@ -12169,6 +15505,11 @@
     "buffers": {
       "item_corp_tomato_1": 0,
       "item_corp_tomato_seed_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 2018025554985808302,
@@ -12208,6 +15549,11 @@
       "item_corp_whitegourd_1": 0,
       "item_corp_whitegourd_seed_1": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 4708610029965389748,
       "text": ""
@@ -12245,6 +15591,11 @@
     "buffers": {
       "item_activity_xiranite_bottle": 0,
       "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 4315753380707608647,
@@ -12284,6 +15635,11 @@
       "item_activity_xiranite_box": 0,
       "item_activity_xiranite_nugget": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -1894494147679478030,
       "text": ""
@@ -12321,6 +15677,11 @@
     "buffers": {
       "item_activity_xiranite_enr_bottle": 0,
       "item_xiranite_enr_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 688103918101714259,
@@ -12360,6 +15721,11 @@
       "item_copper_bottle": 0,
       "item_copper_nugget": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -1711247284941414361,
       "text": ""
@@ -12397,6 +15763,11 @@
     "buffers": {
       "item_copper_enr": 0,
       "item_copper_enr_bottle": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8043175862120978938,
@@ -12436,6 +15807,11 @@
       "item_activity_xiranite_enr_box": 0,
       "item_activity_xiranite_enr_nugget": 0,
       "item_gas_inert": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -7441404395093050882,
@@ -12480,6 +15856,11 @@
       "item_copper_nugget": 0,
       "item_gas_inert": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 5988914478077266124,
       "text": ""
@@ -12522,6 +15903,11 @@
       "item_glass_bottle": 0,
       "item_quartz_glass": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -2357219515440770277,
       "text": ""
@@ -12559,6 +15945,11 @@
     "buffers": {
       "item_glass_enr_bottle": 0,
       "item_quartz_enr": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8668868729325542332,
@@ -12598,6 +15989,11 @@
       "item_iron_bottle": 0,
       "item_iron_nugget": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 2221909410485353539,
       "text": ""
@@ -12635,6 +16031,11 @@
     "buffers": {
       "item_iron_enr": 0,
       "item_iron_enr_bottle": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 5097487252900239440,
@@ -12674,6 +16075,11 @@
       "item_carbon_enr_powder": 0,
       "item_carbon_powder": 0,
       "item_plant_moss_powder_3": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8025579877352738662,
@@ -12718,6 +16124,11 @@
       "item_crystal_powder": 0,
       "item_plant_moss_powder_3": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 2689511542277840545,
       "text": ""
@@ -12760,6 +16171,11 @@
       "item_iron_enr_powder": 0,
       "item_iron_powder": 0,
       "item_plant_moss_powder_3": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 8752302489659395488,
@@ -12804,6 +16220,11 @@
       "item_originium_powder": 0,
       "item_plant_moss_powder_3": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -5597257830956341932,
       "text": ""
@@ -12846,6 +16267,11 @@
       "item_plant_moss_enr_powder_1": 0,
       "item_plant_moss_powder_1": 0,
       "item_plant_moss_powder_3": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -6117824432471575425,
@@ -12890,6 +16316,11 @@
       "item_plant_moss_powder_2": 0,
       "item_plant_moss_powder_3": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 8913433706280816906,
       "text": ""
@@ -12932,6 +16363,11 @@
       "item_plant_moss_powder_3": 0,
       "item_quartz_enr_powder": 0,
       "item_quartz_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -8797568689025955804,
@@ -12976,6 +16412,11 @@
       "item_activity_copper_poly_tool": 0,
       "item_xiranite_enr_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 6575761515361910100,
       "text": ""
@@ -13018,6 +16459,11 @@
       "item_activity_copper_xiranite_tool": 0,
       "item_copper_cmpt": 0,
       "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 3936536698227549805,
@@ -13062,6 +16508,11 @@
       "item_activity_xiranite_enr_tool": 0,
       "item_fbottle_xiranenr_grass_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 7741565105954590062,
       "text": ""
@@ -13104,6 +16555,11 @@
       "item_activity_copper_poly_tool": 0,
       "item_activity_xiranite_enr_box": 0,
       "item_activity_xiranite_enr_lung": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 2468353412599802459,
@@ -13148,6 +16604,11 @@
       "item_activity_xiranite_enr_tool": 0,
       "item_copper_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 375113983383772775,
       "text": ""
@@ -13190,6 +16651,11 @@
       "item_activity_xiranite_bottle": 0,
       "item_activity_xiranite_cmpt": 0,
       "item_activity_xiranite_hulu": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -5363453075183127253,
@@ -13234,6 +16700,11 @@
       "item_activity_xiranite_box": 0,
       "item_activity_xiranite_lung": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -1577894504991014763,
       "text": ""
@@ -13276,6 +16747,11 @@
       "item_glass_cmpt": 0,
       "item_originium_powder": 0,
       "item_proc_battery_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 5062165150611664263,
@@ -13320,6 +16796,11 @@
       "item_originium_powder": 0,
       "item_proc_battery_2": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 7031578729620814408,
       "text": ""
@@ -13362,6 +16843,11 @@
       "item_iron_enr_cmpt": 0,
       "item_originium_enr_powder": 0,
       "item_proc_battery_3": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 1426280597685836118,
@@ -13406,6 +16892,11 @@
       "item_proc_battery_4": 0,
       "item_xiranite_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -4611393641223996804,
       "text": ""
@@ -13449,6 +16940,11 @@
       "item_proc_battery_5": 0,
       "item_xiranite_poly": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 3386330729968890257,
       "text": ""
@@ -13486,11 +16982,64 @@
     "sortId": 10,
     "totalProgress": 60000
   },
+  "tools_proc_battery_6_1": {
+    "buffers": {
+      "item_originium_enr_powder": 0,
+      "item_proc_battery_6": 0,
+      "item_xiranite_enr_heng": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": 7446632288163471043,
+      "text": ""
+    },
+    "formulaGroupId": "group_tools_normal",
+    "gasEnv": 0,
+    "id": "tools_proc_battery_6_1",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 5,
+            "id": "item_xiranite_enr_heng"
+          },
+          {
+            "count": 20,
+            "id": "item_originium_enr_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "tools_assebling_mc_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 1,
+            "id": "item_proc_battery_6"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 22,
+    "totalProgress": 60000
+  },
   "tools_proc_bomb_1_1": {
     "buffers": {
       "item_glass_cmpt": 0,
       "item_plant_bbflower_powder_1": 0,
       "item_proc_bomb_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 4976328227328476445,
@@ -13529,11 +17078,160 @@
     "sortId": 1,
     "totalProgress": 60000
   },
+  "tools_proc_copper_bright_cube": {
+    "buffers": {
+      "item_copper_bright_cmpt": 0,
+      "item_copper_bright_cube": 0,
+      "item_originium_enr_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -1976380841964216343,
+      "text": ""
+    },
+    "formulaGroupId": "group_tools_normal",
+    "gasEnv": 0,
+    "id": "tools_proc_copper_bright_cube",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 5,
+            "id": "item_copper_bright_cmpt"
+          },
+          {
+            "count": 5,
+            "id": "item_originium_enr_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "tools_assebling_mc_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 5,
+            "id": "item_copper_bright_cube"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 21,
+    "totalProgress": 60000
+  },
+  "tools_proc_copper_xiranite_hui": {
+    "buffers": {
+      "item_copper_hui_cmpt": 0,
+      "item_copper_xiranite_hui": 0,
+      "item_xiranite_enr_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -7117358701723302989,
+      "text": ""
+    },
+    "formulaGroupId": "group_tools_normal",
+    "gasEnv": 0,
+    "id": "tools_proc_copper_xiranite_hui",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 15,
+            "id": "item_copper_hui_cmpt"
+          },
+          {
+            "count": 2,
+            "id": "item_xiranite_enr_powder"
+          }
+        ]
+      }
+    ],
+    "machineId": "tools_assebling_mc_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 5,
+            "id": "item_copper_xiranite_hui"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 20,
+    "totalProgress": 60000
+  },
+  "tools_proc_copper_xiranite_ming": {
+    "buffers": {
+      "item_copper_ming_cmpt": 0,
+      "item_copper_xiranite_ming": 0,
+      "item_xiranite_ming": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
+    "formulaDesc": {
+      "id": -1600798259067388253,
+      "text": ""
+    },
+    "formulaGroupId": "group_tools_normal",
+    "gasEnv": 0,
+    "id": "tools_proc_copper_xiranite_ming",
+    "ingredients": [
+      {
+        "group": [
+          {
+            "count": 10,
+            "id": "item_copper_ming_cmpt"
+          },
+          {
+            "count": 5,
+            "id": "item_xiranite_ming"
+          }
+        ]
+      }
+    ],
+    "machineId": "tools_assebling_mc_1",
+    "outcomes": [
+      {
+        "group": [
+          {
+            "count": 5,
+            "id": "item_copper_xiranite_ming"
+          }
+        ]
+      }
+    ],
+    "progressRound": 10,
+    "signal": 0,
+    "sortId": 19,
+    "totalProgress": 60000
+  },
   "tools_proc_filter_core_2": {
     "buffers": {
       "item_copper_jar": 0,
       "item_filter_core": 0,
       "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 6180227569510504803,
@@ -13578,6 +17276,11 @@
       "item_fbottle_iron_grass_1": 0,
       "item_iron_cmpt": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 1455218013789649718,
       "text": ""
@@ -13620,6 +17323,11 @@
       "item_bottled_food_5": 0,
       "item_copper_cmpt": 0,
       "item_fbottle_copper_grass_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 7048799318542544368,
@@ -13664,6 +17372,11 @@
       "item_fbottle_iron_grass_2": 0,
       "item_iron_cmpt": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 4244074000135417027,
       "text": ""
@@ -13706,6 +17419,11 @@
       "item_bottled_rec_hp_5": 0,
       "item_copper_cmpt": 0,
       "item_fbottle_copper_grass_2": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -1041492937506209909,
@@ -13750,6 +17468,11 @@
       "item_equip_script_1": 0,
       "item_quartz_glass": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -3036369574386669343,
       "text": ""
@@ -13792,6 +17515,11 @@
       "item_crystal_shell": 0,
       "item_equip_script_2": 0,
       "item_iron_nugget": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 233521103434986929,
@@ -13836,6 +17564,11 @@
       "item_equip_script_3": 0,
       "item_quartz_enr": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 3475483206280584227,
       "text": ""
@@ -13878,6 +17611,11 @@
       "item_crystal_enr": 0,
       "item_equip_script_4": 0,
       "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 4676043456243895250,
@@ -13922,6 +17660,11 @@
       "item_equip_script_4_1": 0,
       "item_xiranite_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -684376861956136730,
       "text": ""
@@ -13964,6 +17707,11 @@
       "item_copper_enr_cmpt": 0,
       "item_equip_script_4_2": 0,
       "item_xiranite_enr_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 827569121207576726,
@@ -14008,6 +17756,11 @@
       "item_equip_script_4_3": 0,
       "item_xiranite_enr_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 1982253409277949720,
       "text": ""
@@ -14050,6 +17803,11 @@
       "item_liquid_xiranite": 0,
       "item_muck_feces_1": 0,
       "item_muck_xiranite_1": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": 2669167257329514539,
@@ -14094,6 +17852,11 @@
       "item_xiranite_enr_powder": 0,
       "item_xiranite_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": 5758932355044645597,
       "text": ""
@@ -14137,6 +17900,11 @@
       "item_liquid_water": 0,
       "item_xiranite_powder": 0
     },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
+    },
     "formulaDesc": {
       "id": -1813447225701266220,
       "text": ""
@@ -14179,6 +17947,11 @@
       "item_carbon_mtl": 0,
       "item_liquid_water": 0,
       "item_xiranite_powder": 0
+    },
+    "byproduct": {
+      "count": 0,
+      "id": "",
+      "prob": 0
     },
     "formulaDesc": {
       "id": -6065118143908913188,

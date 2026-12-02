@@ -76,6 +76,7 @@ def main():
         if destination.read_bytes() != data:
             stage(destination, data)
             refreshed_sprites.append(key)
+    substituted_sprites = []
     for building in tables['FactoryBuildingTable'].values():
         name = building['iconOnPanel']
         for bucket, folder in [('machine_icon', 'buildingpanelicon'), ('machine_big', 'buildingpaneliconbig')]:
@@ -84,8 +85,15 @@ def main():
             asset_path = f'assets/beyond/dynamicassets/gameplay/ui/sprites/factory/{folder}/{name}.png'
             src = original_texture(asset_path)
             if src is None:
-                missing_sprites.append(key)
-                continue
+                # 1.7.x ships some device icons only in the rendered image export (images/icon), because
+                # their Unity sprite bundles are not part of the original-asset extract.
+                fallback = source / 'images/icon' / (name + '.png')
+                if fallback.is_file():
+                    src = fallback
+                    substituted_sprites.append({'key': key, 'file': f'images/icon/{name}.png'})
+                else:
+                    missing_sprites.append(key)
+                    continue
             with Image.open(src) as image:
                 width, height = image.size
             record = {'path': asset_path, 'file': f'{bucket}/{name}.png', 'width': width, 'height': height,
@@ -143,13 +151,14 @@ def main():
     report = {'gameVersion': source_manifest['game_version'], 'sourceVersion': args.version,
               'source': str(source), 'tables': changes, 'localizedStrings': len(tables['I18nTextTable_CN']),
               'refreshedSprites': refreshed_sprites, 'addedSprites': added_sprites,
+              'substitutedSprites': substituted_sprites,
               'optionalMissingSprites': missing_sprites, 'updatedItemIcons': sorted(set(copied_items)),
               'missingItemIcons': missing_items}
     stage(ROOT / 'data/game_data_version.json', encoded({'gameVersion': source_manifest['game_version'],
           'sourceVersion': args.version, 'tableCount': len(tables)}))
     print(json.dumps({'version': args.version, 'tables': {k: [v['old'],v['source']] for k,v in changes.items()},
           'localizedStrings': report['localizedStrings'], 'refreshedSprites': len(refreshed_sprites),
-          'addedSprites': added_sprites, 'missingSprites': missing_sprites,
+          'addedSprites': added_sprites, 'substitutedSprites': substituted_sprites, 'missingSprites': missing_sprites,
           'updatedItemIcons': len(set(copied_items)), 'missingItemIcons': missing_items,
           'filesToWrite': len(writes), 'apply': args.apply}, ensure_ascii=False, indent=2), flush=True)
     if args.apply:
@@ -165,7 +174,7 @@ def main():
         checksums = {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
                      for name in sorted(paths) if (ROOT / name).is_file()}
         checksum_path.write_bytes(encoded(checksums))
-        report_path = ROOT / 'docs/game-data-update-1.6.3.json'
+        report_path = ROOT / f'docs/game-data-update-{source_manifest["game_version"]}.json'
         report_path.write_bytes(encoded(report))
         print(f'Updated {len(writes)} files; verified input manifest now has {len(checksums)} entries.', flush=True)
 
