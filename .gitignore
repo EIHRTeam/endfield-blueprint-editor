@@ -20,6 +20,13 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
+# Local toolchains used by the Linux build and the browser tests
+.venv-linux/
+.pnpm-home/
+.pw-browsers/
+.wine-prefix/
+.run/
+
 # Local configuration and credentials
 .env
 .env.*

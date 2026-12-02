@@ -48,7 +48,31 @@ powershell -ExecutionPolicy Bypass -File desktop\build_windows.ps1
 
 免安装 ZIP 约 150 MB，解压后约 350 MB。体积主要来自 OpenCV、文字识别模型和识别用的素材。
 
-### 3. 发布新版本
+### 3. 在 Linux 上打包 Windows 版
+
+PyInstaller 不能交叉编译，所以只有最后一步必须跑 Windows 代码；其余步骤都能在 Linux 上原生完成。
+[build_windows_on_linux.sh](build_windows_on_linux.sh) 用**便携 Wine + Windows 嵌入式 CPython** 跑这一步：
+
+```bash
+./desktop/build_windows_on_linux.sh            # 完整打包，产物在 release/
+./desktop/build_windows_on_linux.sh --check    # 只检查工具链
+./desktop/build_windows_on_linux.sh --skip-web # 复用已有的 dist-desktop/
+```
+
+需要：Node 22.12+ / pnpm、带 Pillow 12.2.0 的 python3（脚本会优先用项目里的 `.venv-linux`）、curl、unzip。
+首次运行会下载便携 Wine（约 96 MB）、Windows 嵌入式 CPython（约 11 MB）和依赖轮子，之后都会缓存在 `build/desktop/`。
+
+要点与坑：
+
+- **Wine 必须 ≥ 10**。Ubuntu 自带的 Wine 9 能安装 Python，但 `numpy 2.5` 一 import 就崩在 `ucrtbase.dll.crealf`，这条路线只能作废。
+- 脚本用 **embeddable CPython** 而不是安装器：免 32 位 wine32、免 GUI/Xvfb，静默安装那套坑都没有。
+- pip 必须先装 `setuptools wheel`，再用 `--no-build-isolation` 装 [requirements.txt](requirements.txt)，否则 `proxy_tools` 之类会报 `No module named 'setuptools'`。
+- 嵌入式解释器的 `python312._pth` 必须把 `#import site` 取消注释，否则 pip 装的包全都不可见（该文件是 CRLF 换行，`sed` 不能锚 `$`）。
+- 如果 `wineserver` 报 `/run/user/<uid>` 只读（容器/sandbox 里常见），脚本会自动用 `unshare -rm` 加一个临时 tmpfs 重跑；普通桌面不需要。
+- 自检只能跑 `--serve` 和 `--self-test`：Wine 没有 WebView2，**窗口、文件对话框、pythonnet 必须在真机 Windows 10/11 上验收**。
+- Wine 构建会排除自带的 `vcruntime140.dll` / `msvcp140.dll`，干净的真机若缺少 VC++ 运行库可能导致 `cv2`/`onnxruntime` 加载失败，必要时让用户装 VC++ 2019/2022 运行库。
+
+### 4. 发布新版本
 
 修改 [app.py](app.py) 中的 `VERSION`，再重新打包。新版本解压覆盖旧文件夹时，请保留其中的 `data\` 子文件夹，编辑内容就不会丢。
 
