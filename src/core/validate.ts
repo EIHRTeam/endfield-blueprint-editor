@@ -18,8 +18,8 @@ const ITEM_STATUSES: ReadonlySet<string> = new Set(['normal', 'locked', 'limited
 const COVER_COLORS: ReadonlySet<string> = new Set(['blue', 'cyan', 'yellow', 'green', 'purple', 'orange', 'gray']);
 const LINE_KINDS: ReadonlySet<string> = new Set(['item', 'fluid']);
 
-/** Maximum number of devices in one blueprint. */
-export const MAX_NODES = 160;
+/** Maximum number of devices in one blueprint (no in-game cap enforced by the editor). */
+export const MAX_NODES = Number.POSITIVE_INFINITY;
 /** Maximum blueprint edge length, in cells. */
 export const MAX_SIZE = 50;
 
@@ -54,7 +54,6 @@ export function validate(input: unknown, buildings: BuildingIndex): Layout {
   if (data.nodes === undefined) data.nodes = [];
   if (data.conveyors === undefined) data.conveyors = [];
   if (!Array.isArray(data.nodes) || !Array.isArray(data.conveyors)) throw Error('nodes / conveyors 必须为数组');
-  if (data.nodes.length > MAX_NODES) throw Error('设备数量不能超过 160');
   if (data.conveyors.length > data.size.x * data.size.z * 2) throw Error('线路数量超过网格容量');
 
   data.nodes.forEach((node, i) => validateNode(data, buildings, node, i));

@@ -35,20 +35,9 @@ function openDatabase(): Promise<IDBDatabase> {
 }
 
 /** Computes the cache key from the run inputs and the asset manifest. */
-export async function bakeCacheKey(parts: {
-  pyodideVersion: string;
-  pythonDigest: string;
-  manifestCount: number;
-  manifestBytes: number;
-}): Promise<string> {
-  const text = [
-    'v1',
-    import.meta.env.DEV ? 'dev' : 'prod',
-    parts.pyodideVersion,
-    parts.pythonDigest,
-    parts.manifestCount,
-    parts.manifestBytes,
-  ].join('|');
+export async function bakeCacheKey(parts: { pyodideVersion: string; contentDigest: string }): Promise<string> {
+  if (!/^[a-f0-9]{64}$/.test(parts.contentDigest)) throw Error('资源清单缺少有效内容摘要');
+  const text = ['v2', import.meta.env?.DEV ? 'dev' : 'prod', parts.pyodideVersion, parts.contentDigest].join('|');
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
   return [...new Uint8Array(digest)]
     .map(byte => byte.toString(16).padStart(2, '0'))

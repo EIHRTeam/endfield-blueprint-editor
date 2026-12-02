@@ -88,7 +88,7 @@ def bake(out):
 
     png_only_encode(bake_editor_payload)
     started = time.time()
-    payload = bake_editor_payload.bake()
+    payload = bake_covers(bake_editor_payload, bake_editor_payload.bake())
     target = Path(out) / "baked"
     target.mkdir(parents=True, exist_ok=True)
     index, offset = [], 0
@@ -103,6 +103,30 @@ def bake(out):
     (target / "prebaked.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")), "utf-8")
     print(f"prebaked {len(index)} images, {offset / 2**20:.1f} MiB, Pillow {PIL.__version__}, "
           f"{time.time() - started:.1f}s -> {target}")
+
+
+def bake_covers(module, payload_json):
+    """Compose every cover image now.
+
+    The bake leaves covers without an ``asset`` and expects the Pyodide worker to call
+    ``bake_cover`` on demand. The desktop package has no worker, so any non-default cover
+    (presentation thumbnail, picker, sheet header) would render an empty ``<img src="">``.
+    """
+    payload = json.loads(payload_json)
+    covers = payload["presentation"]["covers"]
+    baked = dropped = 0
+    for item_id, row in list(covers.items()):
+        if row.get("asset"):
+            continue
+        key = module.bake_cover(item_id)
+        if key:
+            row["asset"] = key
+            baked += 1
+        else:
+            del covers[item_id]
+            dropped += 1
+    print(f"  covers: composed {baked}, dropped {dropped} without artwork", flush=True)
+    return json.dumps(payload, ensure_ascii=False)
 
 
 def verify_decodes(target, images):

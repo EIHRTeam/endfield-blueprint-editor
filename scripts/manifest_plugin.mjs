@@ -8,7 +8,8 @@
  * It also runs as a Vite dev-server middleware, so `vite dev` and `vite build` describe exactly the
  * same tree (modulo the font CSS, which is generated on the fly in dev).
  */
-import { readdir, stat, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 
@@ -88,10 +89,14 @@ export async function buildManifest(root) {
 
   let total = 0;
   const files = [];
+  const contentHash = createHash('sha256');
   for (const name of names) {
-    const info = await stat(path.join(root, name));
-    total += info.size;
-    files.push({ path: name, bytes: info.size });
+    const content = await readFile(path.join(root, name));
+    const sha256 = createHash('sha256').update(content).digest('hex');
+    total += content.length;
+    files.push({ path: name, bytes: content.length });
+    // Include paths as well as bytes so renames and swapped assets also invalidate the bake.
+    contentHash.update(JSON.stringify([name, sha256]) + '\n');
   }
 
   // The kernel tree is mounted at /kernel preserving its historical relative layout, while the `.py`
@@ -102,6 +107,7 @@ export async function buildManifest(root) {
     root: '/kernel',
     count: files.length,
     bytes: total,
+    contentDigest: contentHash.digest('hex'),
     files: files.map(entry => ({
       path: entry.path,
       bytes: entry.bytes,

@@ -20,6 +20,8 @@ export interface AssetsManifest {
   root: string;
   count: number;
   bytes: number;
+  /** SHA-256 of the sorted paths and their content hashes. */
+  contentDigest: string;
   files: ManifestEntry[];
 }
 

@@ -11,6 +11,7 @@ import cv2
 import numpy as np
 
 from .assets import RecognitionAssets, composite
+from .devices import FLOOR_DEVICES
 
 CORNER = {0: {3: (1, 180), 1: (2, 270)}, 1: {0: (1, 90), 2: (2, 180)},
           2: {1: (1, 0), 3: (2, 90)}, 3: {2: (1, 270), 0: (2, 0)}}
@@ -222,9 +223,14 @@ def recognize_lines(mosaic, grid, nodes, assets=None, coverage=None):
         if node["direction"] % 2:
             nw, nh = nh, nw
         x, y = node["position"]["x"], node["position"]["z"]
-        occupied.update((x + dx, y + dy) for dx in range(nw) for dy in range(nh))
+        cells = [(x + dx, y + dy) for dx in range(nw) for dy in range(nh)]
+        if node["templateId"] in FLOOR_DEVICES:
+            # The warehouse bus floor is background: belts and pipes run visibly on top of it.
+            overlay_cells.update(cells)
+            continue
+        occupied.update(cells)
         if node["templateId"] in assets.logistics or node["templateId"] in {"loader_1", "unloader_1"}:
-            overlay_cells.update((x + dx, y + dy) for dx in range(nw) for dy in range(nh))
+            overlay_cells.update(cells)
     templates = {kind: tile_templates(assets, kind) for kind in ("item", "fluid")}
     lines, evidence, uncertain, choices = [], [], [], {}
     visible = None

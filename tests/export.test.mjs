@@ -68,7 +68,7 @@ globalThis.document = {
     return { width: 0, height: 0, getContext: () => context };
   },
 };
-const assets = { get: () => null, preload: async () => {} };
+const assets = { get: () => null, has: () => false, preload: async () => {} };
 const paint = { assets, buildings, products: {}, sprites: {}, spriteBorders: {}, statusLayers: {} };
 const editor = {
   data: layout(),
@@ -243,7 +243,7 @@ await checks.checkAsync('zero-margin PNG retains the whole visible environment b
       const environmentPaint = {
         ...paint,
         buildings: smallBuildings,
-        assets: { get: key => (loaded && key === 'acid' ? banner : null) },
+        assets: { get: key => (loaded && key === 'acid' ? banner : null), has: key => key === 'acid' },
         sprites: { env_effect_acid: 'acid' },
       };
       const environmentEditor = {
@@ -287,7 +287,7 @@ checks.check('content preview fits visible banners while retaining the original 
   source.nodes[0].environmentEffect = 'acid';
   const environmentEditor = {
     ...editor,
-    assets: { get: key => (key === 'acid' ? banner : null) },
+    assets: { get: key => (key === 'acid' ? banner : null), has: key => key === 'acid' },
     payload: { ...editor.payload, buildings: [smallBuilding], sprites: { env_effect_acid: 'acid' } },
   };
   const m = P.metrics(environmentEditor, source, { fitToContent: true, cell: 64, margin: 0 });

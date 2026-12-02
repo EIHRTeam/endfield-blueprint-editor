@@ -18,11 +18,14 @@ import numpy as np
 
 try:
     from .assets import RecognitionAssets, PROJECT_ROOT, composite
-    from . import imageio, progress
+    from . import imageio, progress, admission
+    from .stacking import DeviceOccupancy, FLOOR_DEVICES, node_cells, rectangle_cells
 except ImportError:
     from assets import RecognitionAssets, PROJECT_ROOT, composite
     import imageio
     import progress
+    import admission
+    from stacking import DeviceOccupancy, FLOOR_DEVICES, node_cells, rectangle_cells
 
 
 def worker_count():
@@ -711,32 +714,65 @@ def recognize_devices(mosaic, grid, project_root=PROJECT_ROOT, inventory=None,
     # prior only breaks near-ties; strong missing-from-inventory visual matches win.
     candidates.sort(key=lambda row: row["score"] + .003 * inventory_prior.get(row["templateId"], 0.),
                     reverse=True)
-    occupied = np.zeros((rows, cols), np.uint8)
+    occupied = DeviceOccupancy(getattr(assets.baker, "logistics", {}) or ())
     selected = []
+    admission_cells = set()
+    rejected_admissions = {}
+    plain_admissions = {}
+    for row in candidates:
+        if row["templateId"] in admission.ADMISSION_PORTS and not row.get("productOccluded"):
+            plain_admissions.setdefault((row["x"], row["y"]), row)
     for candidate in candidates:
         if candidate["score"] < minimum_score:
             continue
         x, y, w, h = (candidate[k] for k in ("x", "y", "width", "height"))
-        region = occupied[y:y+h, x:x+w]
-        if np.any(region):
+        bid = candidate["templateId"]
+        cells = rectangle_cells(x, y, w, h)
+        if bid in admission.ADMISSION_PORTS:
+            # Both transport variants use the same glyph. Permissive editor
+            # overlays must not turn one photographed symbol into two nodes.
+            if (x, y) in admission_cells:
+                continue
+            plain = plain_admissions.get((x, y))
+            if (candidate.get("productOccluded") and plain is not None
+                    and plain["score"] >= max(minimum_score, candidate["score"] - .03)):
+                plain_support = admission.ink_support(
+                    gray, sprites[plain["templateId"]][plain["direction"], plain["formulaMode"]],
+                    x, y, detection_cell, coverage)
+                if plain_support >= .65:
+                    # Explaining the whole glyph is stronger than explaining
+                    # only its frame. Belt color is not an occluding badge.
+                    continue
+            support = admission.ink_support(gray, sprites[bid][candidate["direction"], candidate["formulaMode"]],
+                                            x, y, detection_cell, coverage,
+                                            candidate.get("productOccluded", False))
+            if support < .65:
+                rejected_admissions.setdefault((x, y), {**candidate, "admissionInkSupport": round(support, 5),
+                                                       "reason": "missing_dark_admission_strokes"})
+                continue
+            candidate["admissionInkSupport"] = round(support, 5)
+        if not occupied.can_place(bid, cells):
             continue
-        region[:] = 1
+        occupied.add(bid, cells)
         selected.append(candidate)
+        if bid in admission.ADMISSION_PORTS:
+            admission_cells.add((x, y))
     selected.sort(key=lambda r: (r["y"], r["x"]))
     product_evidence = (_product_evidence(mosaic, selected, origin, cell_size, assets, source_coverage)
                         if match_products else None)
     nodes, diagnostics = [], []
+    inventory_admission = admission.inventory_layer(inventory)
     for index, hit in enumerate(selected):
-        if hit["templateId"] in ("log_conditioner", "log_pipe_conditioner"):
-            layer = _logistic_layer(normalized, hit["x"], hit["y"], detection_cell)
-            if layer:
-                hit["templateId"] = "log_conditioner" if layer == "belt" else "log_pipe_conditioner"
-                hit["layerEvidence"] = "adjacent_" + layer + "_pixels"
+        if hit["templateId"] in admission.ADMISSION_PORTS:
+            hit["ambiguousAdmissionPort"] = inventory_admission is None
+            if inventory_admission:
+                hit["templateId"] = admission.template_id(inventory_admission["kind"])
+                hit["layerEvidence"] = inventory_admission["source"]
         node = {"templateId": hit["templateId"], "position": {"x": hit["x"], "z": hit["y"]},
                 "direction": hit["direction"]}
         if hit["formulaMode"] == "normal":
             node["formulaMode"] = "normal"
-        evidence = {**hit, "nodeIndex": index}
+        evidence = {**hit, "nodeIndex": len(nodes)}
         evidence["inventorySupported"] = hit["templateId"] in inventory_prior
         evidence["inventoryPrior"] = round(.003 * inventory_prior.get(hit["templateId"], 0.), 5)
         if coverage is not None:
@@ -783,13 +819,16 @@ def recognize_devices(mosaic, grid, project_root=PROJECT_ROOT, inventory=None,
                 if item_status:
                     node["itemStatus"] = item_status["status"]
                     evidence["itemStatusEvidence"] = item_status
-                if node["templateId"] in ("log_conditioner", "log_pipe_conditioner"):
-                    phase = assets.factory_items.get(node["productIcon"], {}).get("phaseType")
-                    if phase in (1, 2) and choices[0][0] > .8:
-                        node["templateId"] = "log_conditioner" if phase == 1 else "log_pipe_conditioner"
-                        evidence["templateId"] = node["templateId"]
-                        evidence["layerEvidence"] = "recognized_product_factory_phase"
-                        evidence["productPhaseType"] = phase
+            if node["templateId"] in admission.ADMISSION_PORTS:
+                if hit.get("productOccluded") and (not choices or choices[0][0] <= .65):
+                    rejected_admissions.setdefault((hit["x"], hit["y"]),
+                                                    {**hit, "reason": "missing_occluding_product_badge"})
+                    continue
+                layer = admission.product_layer(choices, assets.factory_items)
+                if layer:
+                    node["templateId"] = admission.template_id(layer["kind"])
+                    evidence.update(templateId=node["templateId"], ambiguousAdmissionPort=False,
+                                    layerEvidence=layer["source"], productLayerEvidence=layer)
         nodes.append(node)
         diagnostics.append(evidence)
     producing = {row.get("machineId") for row in assets.baker.table("FactoryMachineCraftTable").values()}
@@ -807,6 +846,7 @@ def recognize_devices(mosaic, grid, project_root=PROJECT_ROOT, inventory=None,
                              "score": evidence["score"], "message": "Check overlapping tracks and device edges."})
     return {"nodes": nodes, "diagnostics": diagnostics, "warnings": warnings,
             "counts": dict(Counter(node["templateId"] for node in nodes)),
+            "rejectedAdmissionCandidates": list(rejected_admissions.values()),
             "candidates": candidates, "inventory": inventory or [],
             "catalog": {"searchedTypes": len(set(template_ids)), "distinctPictures": len(score_cache),
                         "inventoryIsSoftPrior": True}}
@@ -828,14 +868,9 @@ def recover_translucent_logistics(images, registration, nodes, diagnostics, asse
     assets = assets or RecognitionAssets()
     cell_size, origin, (cols, rows) = _grid(registration["grid"])
     sample_cell = 48
-    occupied = set()
+    occupied = DeviceOccupancy(getattr(assets.baker, "logistics", {}) or ())
     for node in nodes:
-        entity = assets.baker.entities[node["templateId"]]
-        w, h = entity["range"]["width"], entity["range"]["depth"]
-        if node.get("direction", 0) % 2:
-            w, h = h, w
-        occupied.update((node["position"]["x"] + dx, node["position"]["z"] + dz)
-                        for dx in range(w) for dz in range(h))
+        occupied.add(node["templateId"], node_cells(node, assets.baker.entities))
     templates = []
     for bid in assets.logistics:
         for direction in range(4):
@@ -868,7 +903,8 @@ def recover_translucent_logistics(images, registration, nodes, diagnostics, asse
                             interpolation=cv2.INTER_AREA) > 250
         for z in range(rows):
             for x in range(cols):
-                if (x, z) in occupied:
+                cells = {(x, z)}
+                if not any(occupied.can_place(bid, cells) for bid in assets.logistics):
                     continue
                 sx, sy = x * sample_cell, z * sample_cell
                 observed = valid[sy:sy+sample_cell, sx:sx+sample_cell]
@@ -904,9 +940,10 @@ def recover_translucent_logistics(images, registration, nodes, diagnostics, asse
     recovered = []
     for candidate in sorted(candidates, key=lambda r: r["score"], reverse=True):
         key = candidate["x"], candidate["y"]
-        if key in occupied:
+        cells = {key}
+        if not occupied.can_place(candidate["templateId"], cells):
             continue
-        occupied.add(key)
+        occupied.add(candidate["templateId"], cells)
         candidate["nodeIndex"] = len(nodes)
         nodes.append({"templateId": candidate["templateId"],
                       "position": {"x": key[0], "z": key[1]}, "direction": candidate["direction"]})

@@ -7,7 +7,7 @@
  *
  * Ported from the previous `editor_core.js` with identical behaviour, including error messages.
  */
-import { DV, beltKey, buildingCells, footprint, hit, key, route } from './geometry';
+import { DV, beltKey, buildingCells, footprint, hit, isFloor, key, route } from './geometry';
 import type { BuildingIndex, Conveyor, Direction, Layout, PortKind, RouteResult, WorldPort } from './types';
 
 /**
@@ -70,8 +70,12 @@ export function routeEndpoint(
   kind: PortKind,
   start: boolean,
 ): { x: number; z: number; port?: WorldPort } {
-  const index = hit(layout.nodes, buildings, point.x, point.z);
-  const inside = index >= 0 && !buildings[layout.nodes[index]!.templateId]!.logistic;
+  // Editing selects the admission overlay; routing still needs the warehouse interface beneath it.
+  const devices = layout.nodes.filter(node => !buildings[node.templateId]!.logistic);
+  const deviceIndex = hit(devices, buildings, point.x, point.z);
+  const index = deviceIndex < 0 ? -1 : layout.nodes.indexOf(devices[deviceIndex]!);
+  const inside =
+    index >= 0 && !buildings[layout.nodes[index]!.templateId]!.logistic && !isFloor(layout.nodes[index]!.templateId);
 
   const candidates: Array<WorldPort & { score: number; nodeIndex: number }> = [];
   layout.nodes.forEach((node, i) => {

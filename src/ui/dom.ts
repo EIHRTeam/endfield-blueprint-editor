@@ -53,7 +53,7 @@ export function refreshSummary(editor: Editor): void {
   refreshMaterials(editor);
   const list = el('summaryList');
   if (!list) return;
-  setText('nodeCount', `${editor.data.nodes.length} / 160`);
+  setText('nodeCount', `${editor.data.nodes.length} 个`);
   list.replaceChildren();
 
   const counts = new Map<string, { buildingId: string; indices: number[] }>();

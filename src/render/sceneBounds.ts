@@ -26,7 +26,7 @@ export function sceneBounds(
     b.z1 = Math.max(b.z1, z + h);
   };
   const stamp = (asset: string | null | undefined, x: number, z: number, w: number, h: number) => {
-    if (assets.get(asset)) include(x, z, w, h);
+    if (assets.has(asset)) include(x, z, w, h);
   };
 
   for (const belt of layout.conveyors) include(belt.x, belt.z, 1, 1);
@@ -59,7 +59,7 @@ export function sceneBounds(
     }
   }
 
-  if (options.hints && options.activePair && assets.get(sprites.udpipe_line) && paint.spriteBorders.udpipe_line) {
+  if (options.hints && options.activePair && assets.has(sprites.udpipe_line) && paint.spriteBorders.udpipe_line) {
     const pair = layout.nodes.filter(node => node.undergroundPair === options.activePair);
     const from = pair.find(node => undergroundRole(node) === 'in');
     const to = pair.find(node => undergroundRole(node) === 'out');

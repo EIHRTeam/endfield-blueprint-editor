@@ -240,7 +240,115 @@ def _photometric_error(a, b, ma, mb, displacement):
     return float(np.minimum(residual,100).mean()),int(valid.sum())
 
 
-def register(images, masks, geometries, pitch, comparison_images=None):
+def _scroll_calibration(priors, edges, scroll_scale, pitch):
+    """Bound scroll scale using independently pixel-verified feature matches.
+
+    Thumb endpoints are integer pixels. Their relative error, plus a small SIFT
+    tolerance, bounds each calibration observation; extrapolation carries that
+    interval forward rather than trusting the raw viewport/thumb ratio.
+    """
+    calibration = []
+    for axis in range(2):
+        movement = float(np.ptp(priors[:, axis]))
+        if movement < 1e-6:
+            calibration.append((1., 0.))
+            continue
+        observations = []
+        anchors = set()
+        tolerance = 2 * scroll_scale[axis] * 1.15 + 2.
+        for edge in edges:
+            delta = priors[edge["j"], axis] - priors[edge["i"], axis]
+            if edge.get("inliers", 0) < 20 or abs(delta) < pitch * 2:
+                continue
+            observations.append((delta, edge["shift"][axis]))
+            anchors.update((edge["i"], edge["j"]))
+        if len(observations) < 2 or len(anchors) < 3:
+            return None
+        a, b = np.asarray(observations).T
+        ratios = b / a
+        low = max(.85, float(np.max(ratios - tolerance / abs(a))))
+        high = min(1.15, float(np.min(ratios + tolerance / abs(a))))
+        if low > high:
+            return None
+        scale = float(np.clip(np.dot(a, b) / np.dot(a, a), low, high))
+        calibration.append((scale, max(scale-low, high-scale)))
+    return calibration
+
+
+def _grid_overlap(a, b, ma, mb, shift):
+    """Validate faint grid pixels, ignoring smooth lighting changes and UI masks."""
+    dx, dy = np.rint(shift).astype(int)
+    xa, ya, xb, yb = max(0, dx), max(0, dy), max(0, -dx), max(0, -dy)
+    h, w = a.shape[:2]
+    ww, hh = min(w-xa, w-xb), min(h-ya, h-yb)
+    if min(ww, hh) < 128:
+        return None
+    aa, bb = a[ya:ya+hh, xa:xa+ww], b[yb:yb+hh, xb:xb+ww]
+    valid = ((ma[ya:ya+hh, xa:xa+ww] > 0) & (mb[yb:yb+hh, xb:xb+ww] > 0)).astype(np.uint8)
+    valid = cv2.erode(valid, np.ones((9, 9), np.uint8))[::3, ::3] > 0
+    if valid.sum() < 1500:
+        return None
+    signals = []
+    for image in (aa, bb):
+        gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY).astype(np.float32)
+        signal = (gray-cv2.GaussianBlur(gray, (0, 0), 2.5))[::3, ::3][valid]
+        signals.append(signal-signal.mean())
+    u, v = signals
+    energy = float(np.sqrt(np.mean(u*u)*np.mean(v*v)))
+    if energy < .15:
+        return None
+    correlation = float(np.mean(u*v)/energy)
+    if correlation < .65:
+        return None
+    return correlation, float(np.abs(u-v).mean())
+
+
+def _connect_grid_views(images, masks, geometries, pitch, grids, priors, scroll_scale, edges):
+    """Join sparse views only when the calibrated prior selects one lattice alias.
+
+    This cannot reconstruct an all-blank input: moving axes need multiple SIFT
+    anchors first. Every added edge also needs matching grid pixels; visible
+    device/route pixels retain the usual photometric rejection threshold.
+    """
+    if not grids:
+        return []
+    calibration = _scroll_calibration(priors, edges, scroll_scale, pitch)
+    if calibration is None:
+        return []
+    added = []
+    existing = {(e["i"], e["j"]) for e in edges}
+    for i in sorted(grids):
+        if abs(grids[i]["cell_size"]/pitch-1) > .005:
+            continue
+        for j in sorted(grids):
+            if j <= i or (i, j) in existing or abs(grids[j]["cell_size"]/pitch-1) > .005:
+                continue
+            delta = priors[j]-priors[i]
+            scale = np.array([c[0] for c in calibration])
+            error = np.array([c[1] for c in calibration])
+            predicted = delta*scale
+            # Two integer thumb endpoints, plus grid fitting/antialiasing error.
+            uncertainty = abs(delta)*error + 2*scroll_scale*scale + 2.
+            phase = np.array(grids[i]["phase_in_reference"])-grids[j]["phase_in_reference"]
+            shift = phase + np.rint((predicted-phase)/pitch)*pitch
+            if np.any(abs(shift-predicted)+uncertainty >= pitch*.5):
+                continue
+            check = _grid_overlap(images[i], images[j], masks[i], masks[j], shift)
+            if check is None:
+                continue
+            photo, samples = _photometric_error(images[i], images[j], masks[i], masks[j], shift)
+            if samples >= 100 and photo > 27:
+                continue
+            correlation, grid_error = check
+            added.append({"i": i, "j": j, "shift": shift.tolist(), "inliers": 8,
+                          "estimated_scale": 1., "photometric_error": photo if samples >= 100 else grid_error,
+                          "overlap_samples": samples, "method": "calibrated-scrollbar-grid",
+                          "grid_correlation": correlation, "scroll_scale_correction": scale.tolist(),
+                          "alias_uncertainty_px": uncertainty.tolist()})
+    return added
+
+
+def register(images, masks, geometries, pitch, comparison_images=None, grids=None):
     n=len(images)
     if n==1:
         return np.zeros((1,2)),[]
@@ -259,8 +367,6 @@ def register(images, masks, geometries, pitch, comparison_images=None):
             detected.append(row);progress.advance(.38+.3*len(detected)/n)
     points=[]; descriptors=[]
     for k,d in detected:
-        if d is None:
-            raise ValueError("Screenshot has no registration features")
         points.append(np.float32([q.pt for q in k]));descriptors.append(d)
     thumbs=np.array([[g["horizontal_thumb"][0],g["vertical_thumb"][1]] for g in geometries],float)
     g=geometries[0];x0,y0,x1,y1=g["bounds"]
@@ -274,6 +380,8 @@ def register(images, masks, geometries, pitch, comparison_images=None):
 
     def knn(pair):
         i,j=pair
+        if descriptors[i] is None or descriptors[j] is None or len(descriptors[j]) < 2:
+            return []
         return cv2.BFMatcher().knnMatch(descriptors[i],descriptors[j],k=2)
 
     # Brute-force kNN holds a full descriptor distance matrix (about 0.8 GB for
@@ -303,6 +411,15 @@ def register(images, masks, geometries, pitch, comparison_images=None):
             if photo>27 or overlap<150:
                 continue
             edges.append({"i":i,"j":j,"shift":shift.tolist(),"inliers":int(inliers.sum()),"estimated_scale":scale,"photometric_error":photo,"overlap_samples":overlap})
+    # Keep the original feature-only result when it is already connected.
+    reached = {0}
+    for _ in range(n):
+        for edge in edges:
+            if edge["i"] in reached or edge["j"] in reached:
+                reached.update((edge["i"], edge["j"]))
+    if len(reached) < n:
+        edges.extend(_connect_grid_views(comparison_images, masks, geometries, pitch,
+                                         grids, priors, scroll_scale, edges))
     if len(edges)<n-1:
         raise ValueError("Insufficient reliable overlap between screenshots")
     A=np.zeros((len(edges),n-1));b=np.zeros((len(edges),2));base=[]
@@ -473,7 +590,7 @@ def stitch(paths, output_dir, size):
     # mismatch threshold. Native-resolution inputs keep their original check.
     resampled=any(scale!=(1.,1.) for scale in resolution_scales)
     comparison_images=[cv2.GaussianBlur(im,(0,0),1.) for im in images] if resampled else None
-    poses,edges=register(images,masks,geometries,pitch,comparison_images)
+    poses,edges=register(images,masks,geometries,pitch,comparison_images,grids)
     progress.advance(.9)
     bounds=np.array([g["bounds"] for g in geometries],float)
     low=np.min(bounds[:,:2]+poses,axis=0)
@@ -527,7 +644,7 @@ def stitch(paths, output_dir, size):
     unknown_bounds=[]
     for label,(x,y,ww,hh,area) in enumerate(unknown_stats[1:],start=1):
         unknown_bounds.append({"grid_bounds":[int(x),int(y),int(x+ww),int(y+hh)],"pixel_bounds":np.rint(np.array([x,y,x+ww,y+hh])*pitch).astype(int).tolist(),"cells":int(area),"minimum_cell_coverage":float(np.array(cells)[labels==label].min())})
-    result={"version":1,"method":"scrollbar-prior SIFT translation / robust pose graph / Fourier grid","grid":{"cell_size":pitch,"origin":[0.,0.],"size":list(size),"origin_in_reference":origin.tolist(),"sample_image":grid_index,"sample_bounds":_source_box(grid["sample_bounds"],resolution_scales[grid_index]),"sample_bounds_space":"source_image","reference_resolution":[images[0].shape[1],images[0].shape[0]],"sample_ink_fraction":grid["sample_ink_fraction"]},"mosaic":"mosaic.png","coverage_mask":"coverage.png","source_map":"source-map.png","images":records,"pairwise_registration":edges,"coverage":{"pixel_fraction":float((coverage>0).mean()),"cell_fractions":cells,"fully_visible_cells":int((np.array(cells)>.98).sum()),"total_cells":int(size[0]*size[1]),"unknown_bounds":unknown_bounds,"bounds_convention":"zero-based [left,top,right,bottom], right/bottom exclusive","count_semantics":"usable supplied screenshots per pixel; repeated captures are not independent evidence"}}
+    result={"version":1,"method":"scrollbar-prior SIFT translation / robust pose graph / Fourier grid" + (" / calibrated scrollbar-grid" if any(e.get("method") == "calibrated-scrollbar-grid" for e in edges) else ""),"grid":{"cell_size":pitch,"origin":[0.,0.],"size":list(size),"origin_in_reference":origin.tolist(),"sample_image":grid_index,"sample_bounds":_source_box(grid["sample_bounds"],resolution_scales[grid_index]),"sample_bounds_space":"source_image","reference_resolution":[images[0].shape[1],images[0].shape[0]],"sample_ink_fraction":grid["sample_ink_fraction"]},"mosaic":"mosaic.png","coverage_mask":"coverage.png","source_map":"source-map.png","images":records,"pairwise_registration":edges,"coverage":{"pixel_fraction":float((coverage>0).mean()),"cell_fractions":cells,"fully_visible_cells":int((np.array(cells)>.98).sum()),"total_cells":int(size[0]*size[1]),"unknown_bounds":unknown_bounds,"bounds_convention":"zero-based [left,top,right,bottom], right/bottom exclusive","count_semantics":"usable supplied screenshots per pixel; repeated captures are not independent evidence"}}
     imageio.imwrite(str(output_dir/"mosaic.png"),mosaic)
     imageio.imwrite(str(output_dir/"coverage.png"),coverage)
     imageio.imwrite(str(output_dir/"source-map.png"),source)

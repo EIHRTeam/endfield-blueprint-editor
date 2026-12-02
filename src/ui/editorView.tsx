@@ -16,6 +16,7 @@ import { createPresentationState, initPresentation } from './presentation';
 import { Shell } from './shell';
 import { wireEditor } from './wiring';
 import { initRecognition } from './recognition';
+import { watchCanvasContext } from './desktopHost';
 
 export interface EditorViewProps {
   payload: BakePayload;
@@ -83,6 +84,18 @@ export function EditorView({ payload, assets, licence, startupMessage, startupEr
     // The original published this at the end of its script; the same names are kept so embedders and the
     // original's browser tests keep working.
     const teardownApi = publishApi(editor, presentation, base);
+    // Sprites decode on first use, so repaint as each one becomes drawable.
+    const teardownAssets = assets.onLoaded(() => editor.requestDraw());
+    // A lost GPU context blanks the canvas and every cached composite without any error; rebuild them.
+    const teardownContext = watchCanvasContext(
+      canvas,
+      '主画布 #cv',
+      () => {
+        assets.resetDecoded();
+        editor.requestDraw();
+      },
+      () => assets.stats(),
+    );
 
     // The original's boot tail: initial paint sizing, first flush, then the loading overlay.
     editor.resize();
@@ -96,6 +109,8 @@ export function EditorView({ payload, assets, licence, startupMessage, startupEr
       teardownPresentation();
       teardownRecognition();
       teardownApi();
+      teardownAssets();
+      teardownContext();
     };
     // Boot runs once; the editor is stable for the life of the component.
     // eslint-disable-next-line react-hooks/exhaustive-deps

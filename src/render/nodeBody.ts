@@ -86,7 +86,14 @@ export function nodeBody(
   const source = !present.has(1) && !present.has(3) ? building.waistFaces : building.bareFaces;
   const base = assets.get(source?.[direction]);
   const decoration = assets.get(building.edgeDecoration);
-  if (!base || !decoration) return null;
+  // Ask for every port sprite up front, so on-demand decoding starts them all in one frame.
+  const portImages = groups.map(group => {
+    const count = group.positions.length;
+    const prefix = (group.pipe ? 'pipe_' : '') + (group.input ? 'port_in_' : 'port_out_');
+    const grouped = count === group.positions.at(-1)! - group.positions[0]! + 1 && sprites[prefix + count];
+    return assets.get(grouped ? sprites[prefix + count] : sprites[`${prefix}1`]);
+  });
+  if (!base || !decoration || portImages.includes(null)) return null;
 
   const out = document.createElement('canvas');
   out.width = base.width;

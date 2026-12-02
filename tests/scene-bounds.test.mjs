@@ -76,7 +76,8 @@ function fixture() {
       buildings: Object.fromEntries([device, small, loader, unloader].map(building => [building.id, building])),
       assets: {
         get: key => (available.has(key) ? image : null),
-        tintedStatus: source => source,
+        has: key => available.has(key),
+        tintedStatus: (_key, source) => source,
       },
       products: { item: { badge: 'product' } },
       sprites,

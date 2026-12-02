@@ -27,7 +27,7 @@ from urllib.parse import parse_qs, unquote, urlparse
 
 APP_ID = "EndfieldBlueprintEditor"
 APP_NAME = "终末地蓝图编辑器"
-VERSION = "1.0.2"
+VERSION = "1.0.10"
 # A fixed port keeps the page origin stable, and with it localStorage/IndexedDB
 # (autosave, preferences, recognition job id) across launches.
 PORT = 47615

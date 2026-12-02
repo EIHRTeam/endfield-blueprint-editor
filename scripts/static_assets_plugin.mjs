@@ -22,6 +22,7 @@ const TREES = [
 /** Individual files: [source, output directory]. */
 const FILES = [
   ['data/icon_audit.json', 'data'],
+  ['data/game_data_version.json', 'data'],
   ['data/building_item_fallbacks.json', 'data'],
   ['examples/demo_blueprint.json', 'examples'],
   ['examples/environment_ports.json', 'examples'],

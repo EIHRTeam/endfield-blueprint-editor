@@ -48,6 +48,7 @@ Desktop.ini
 
 # Source bundle for building the Windows desktop app
 /EndfieldBlueprintEditor-windows-build.zip
+/EndfieldBlueprintEditor.zip
 
 # Local test media
 /*.mp4

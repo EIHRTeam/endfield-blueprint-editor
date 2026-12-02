@@ -565,7 +565,9 @@ async function exportSheet(editor: Editor, state: PresentationState, base: strin
 /** `coverFor(id)` of the original (editor_presentation.js:10). */
 export function coverFor(editor: Editor, id: string): { asset: string; name: string; kind?: string } {
   const covers = editor.payload.presentation.covers;
-  return Object.hasOwn(covers, id) ? covers[id]! : covers['']!;
+  // A cover without composed artwork (web edition bakes them lazily) falls back to the default
+  // rather than leaving the thumbnail as a broken `<img src="">`.
+  return Object.hasOwn(covers, id) && covers[id]!.asset ? covers[id]! : covers['']!;
 }
 
 function inventoryCount(editor: Editor, layout: Layout): number {

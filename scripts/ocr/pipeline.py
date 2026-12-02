@@ -9,6 +9,7 @@ import tempfile
 
 import cv2
 
+from .admission import resolve_route_layers
 from .assets import RecognitionAssets
 from .devices import (recognize_devices, resolve_logistic_directions, recover_translucent_logistics,
                       resolve_warehouse_ports)
@@ -17,26 +18,26 @@ from .occlusion import tooltip_evidence, supplement_lines
 from .stitch import stitch
 from .metadata import collect_panels, deduplicate_images
 from .coverage import coverage_review
+from .stacking import DeviceOccupancy, rectangle_cells
 from . import imageio, progress
 
 
 def validate_reconstruction(layout, assets):
     """Check the editor's geometric limits before writing or offering a result."""
-    if len(layout["nodes"]) > 160:
-        raise ValueError("识别到超过 160 个设备；请核对尺寸和截图是否来自同一蓝图。")
-    occupied = set()
+    occupied = DeviceOccupancy(getattr(assets.baker, "logistics", {}) or ())
     for node in layout["nodes"]:
-        row = assets.baker.entities[node["templateId"]]
+        bid = node["templateId"]
+        row = assets.baker.entities[bid]
         w, h = row["range"]["width"], row["range"]["depth"]
         if node["direction"] % 2:
             w, h = h, w
         x, z = node["position"]["x"], node["position"]["z"]
         if x < 0 or z < 0 or x+w > layout["size"]["x"] or z+h > layout["size"]["z"]:
             raise ValueError("识别的设备超出网格，不能输出有效布局。")
-        cells = {(x+dx, z+dz) for dx in range(w) for dz in range(h)}
-        if occupied & cells:
+        cells = rectangle_cells(x, z, w, h)
+        if not occupied.can_place(bid, cells):
             raise ValueError("识别的设备存在重叠，不能输出有效布局。")
-        occupied.update(cells)
+        occupied.add(bid, cells)
     line_keys = set()
     for line in layout["conveyors"]:
         x, z = line["x"], line["z"]
@@ -96,6 +97,7 @@ def _recognize(images, output, size):
         imageio.imwrite(str(output / "tooltip-underlay.png"), underlay)
         imageio.imwrite(str(output / "tooltip-evidence.png"), weak*255)
     progress.stage("整理结果", *span(.98, 1))
+    admission_inferences = resolve_route_layers(devices["nodes"], devices["diagnostics"], lines["evidence"])
     direction_inferences = resolve_logistic_directions(devices["nodes"], lines["conveyors"], devices["diagnostics"])
     warehouse_inferences = resolve_warehouse_ports(devices["nodes"], lines["conveyors"], devices["diagnostics"],
                                                    assets, lines["evidence"])
@@ -141,6 +143,9 @@ def _recognize(images, output, size):
     ambiguous_ports = sum(bool(row.get("ambiguousWarehousePort")) for row in devices["diagnostics"])
     if ambiguous_ports:
         warnings.append(f"有 {ambiguous_ports} 个仓库口的徽标遮住类型箭头，缺少清晰相邻线路证据，取货/存货类型待核对；候选原始分数见报告。")
+    ambiguous_admissions = sum(bool(row.get("ambiguousAdmissionPort")) for row in devices["diagnostics"])
+    if ambiguous_admissions:
+        warnings.append(f"有 {ambiguous_admissions} 个准入口底图无法区分物品/管道，缺少可靠物态、清单或相邻线路证据，类型待核对。")
     warnings.append("截图无法证明隐藏配方、未显示的端口设置或地下管道配对；结果仅还原可见布局，需核对后导入。")
     report = {"version": 1, "status": "needs_review", "warnings": warnings,
               "summary": {"images": input_count, "uniqueImages": len(images), "nodes": len(layout["nodes"]),
@@ -156,7 +161,9 @@ def _recognize(images, output, size):
               "connectionConflicts": conflicts,
               "reviewRegions": review_regions,
               "directionInferences": direction_inferences,
-              "warehousePortInferences": warehouse_inferences,
+              "admissionTypeInferences": admission_inferences,
+        "rejectedAdmissionCandidates": devices.get("rejectedAdmissionCandidates", []),
+        "warehousePortInferences": warehouse_inferences,
               "translucentRecovery": {"nodes": tooltip_nodes, "lines": tooltip_lines}}
     # Paths in the service's temporary work area are not useful to the browser.
     for record, source in zip(report["registration"]["images"], images):

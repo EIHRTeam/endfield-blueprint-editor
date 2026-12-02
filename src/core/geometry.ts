@@ -53,6 +53,31 @@ export function dims(building: Building, direction: Direction | number = 0): Ext
   return direction % 2 ? { w: building.d, d: building.w } : { w: building.w, d: building.d };
 }
 
+/**
+ * Devices that act as a floor: in game, admission ports (物品/管道准入口) and other 1×1 logistics, as
+ * well as belts and pipes, sit on top of the warehouse bus base segment / source pile.
+ */
+export const FLOOR_DEVICES: ReadonlySet<string> = new Set(['log_hongs_bus', 'log_hongs_bus_source']);
+
+export function isFloor(templateId: string): boolean {
+  return FLOOR_DEVICES.has(templateId);
+}
+
+/** Warehouse deposit/retrieval ports stand on the bus floor and carry admission ports. */
+export const FLOOR_STANDING: ReadonlySet<string> = new Set(['loader_1', 'unloader_1']);
+
+/** Admission ports may overlap every different template, including the other admission kind. */
+export function isAdmission(templateId: string): boolean {
+  return templateId === 'log_conditioner' || templateId === 'log_pipe_conditioner';
+}
+
+/** Coarse floor classification; admission overlays are handled independently during placement. */
+export function stackLayer(templateId: string, logistic?: boolean): 'floor' | 'upper' | 'machine' {
+  if (isFloor(templateId)) return 'floor';
+  if (logistic || FLOOR_STANDING.has(templateId)) return 'upper';
+  return 'machine';
+}
+
 /** Absolute cell rectangle occupied by a node. */
 export function footprint(
   node: { position?: Point; direction?: Direction | number; templateId: string },
@@ -65,10 +90,20 @@ export function footprint(
 
 /** Index of the device covering the given cell, or -1. */
 export function hit(nodes: Layout['nodes'], buildings: BuildingIndex, x: number, z: number): number {
-  return nodes.findIndex(node => {
+  let found = -1;
+  let priority = -1;
+  for (let i = 0; i < nodes.length; i++) {
+    const node = nodes[i]!;
     const f = footprint(node, buildings);
-    return x >= f.x0 && z >= f.z0 && x < f.x0 + f.w && z < f.z0 + f.d;
-  });
+    if (x < f.x0 || z < f.z0 || x >= f.x0 + f.w || z >= f.z0 + f.d) continue;
+    // Admission ports are drawn above other devices; among admissions the last drawn one wins.
+    const rank = isAdmission(node.templateId) ? 2 : isFloor(node.templateId) ? 0 : 1;
+    if (rank > priority || (rank === 2 && priority === 2)) {
+      found = i;
+      priority = rank;
+    }
+  }
+  return found;
 }
 
 /**
@@ -85,9 +120,17 @@ export function placementError(
 ): string {
   const f = footprint(node, buildings);
   if (f.x0 < 0 || f.z0 < 0 || f.x0 + f.w > data.size.x || f.z0 + f.d > data.size.z) return '超出蓝图边界';
+  const layerA = stackLayer(node.templateId, buildings[node.templateId]?.logistic);
   for (let i = 0; i < data.nodes.length; i++) {
     if (i === ignore) continue;
-    const q = footprint(data.nodes[i]!, buildings);
+    const other = data.nodes[i]!;
+    const layerB = stackLayer(other.templateId, buildings[other.templateId]?.logistic);
+    // Admission ports overlay any different device/template. A repeated admission of the same
+    // kind remains a collision, while non-admission pairs retain their normal floor restrictions.
+    if (node.templateId !== other.templateId && (isAdmission(node.templateId) || isAdmission(other.templateId)))
+      continue;
+    if ((layerA === 'floor' && layerB === 'upper') || (layerA === 'upper' && layerB === 'floor')) continue;
+    const q = footprint(other, buildings);
     if (f.x0 < q.x0 + q.w && f.x0 + f.w > q.x0 && f.z0 < q.z0 + q.d && f.z0 + f.d > q.z0) return '与其他设备重叠';
   }
   return '';
@@ -127,7 +170,7 @@ export function bounds(data: Layout, buildings: BuildingIndex, margin = 1): Boun
 export function buildingCells(layout: Layout, buildings: BuildingIndex): Set<string> {
   const occupied = new Set<string>();
   for (const node of layout.nodes) {
-    if (buildings[node.templateId]!.logistic) continue;
+    if (buildings[node.templateId]!.logistic || isFloor(node.templateId)) continue;
     const f = footprint(node, buildings);
     for (let z = f.z0; z < f.z0 + f.d; z++) {
       for (let x = f.x0; x < f.x0 + f.w; x++) occupied.add(key(x, z));

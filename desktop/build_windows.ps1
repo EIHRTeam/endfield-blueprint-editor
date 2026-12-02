@@ -104,7 +104,8 @@ try {
     Fail "打包后的程序没有正常启动。"
   }
   $page = Invoke-WebRequest -UseBasicParsing -Uri "http://127.0.0.1:$port/" -TimeoutSec 5
-  $baked = Invoke-WebRequest -UseBasicParsing -Method Head -Uri "http://127.0.0.1:$port/baked/prebaked.bin" -TimeoutSec 5
+  # The desktop server only answers GET (HEAD returns 501).
+  $baked = Invoke-WebRequest -UseBasicParsing -Uri "http://127.0.0.1:$port/baked/prebaked.bin" -TimeoutSec 30
   if ($page.StatusCode -ne 200 -or $baked.StatusCode -ne 200) { Fail "页面或预合成素材读取失败。" }
   Write-Host "页面服务正常，版本 $($health.version)。"
 } finally {

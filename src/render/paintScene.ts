@@ -13,6 +13,8 @@ import {
   buildingCells,
   conveyorSprites,
   footprint,
+  isFloor,
+  isAdmission,
   key as cellKey,
   undergroundPeer,
   undergroundRole,
@@ -183,7 +185,7 @@ export function drawNode(
     for (const layer of statusLayers[node.itemStatus ?? 'normal'] ?? []) {
       let image: CanvasImageSource | null = assets.get(layer.asset);
       if (!image) continue;
-      if (layer.theme) image = assets.tintedStatus(image as HTMLImageElement, node.itemStatusColor || '#00ffff');
+      if (layer.theme) image = assets.tintedStatus(layer.asset, image as HTMLImageElement, node.itemStatusColor || '#00ffff');
       c.drawImage(
         image,
         x + w / 2 + (layer.x / 128) * s,
@@ -309,15 +311,29 @@ export function paintScene(
     }
   };
 
+  // Floor devices (warehouse bus) go underneath the belts and admission ports that stand on them.
+  const paintNode = (node: BlueprintNode, index: number) => {
+    c.save();
+    if (options.dimIndex === index) c.globalAlpha *= 0.25;
+    drawNode(c, node, paint, transform, options.ports);
+    c.restore();
+  };
+  if (!options.linesOnly) {
+    layout.nodes.forEach((node, index) => {
+      if (isFloor(node.templateId)) paintNode(node, index);
+    });
+  }
+
   layer('item');
 
   if (!options.linesOnly) {
-    layout.nodes.forEach((node, index) => {
-      c.save();
-      if (options.dimIndex === index) c.globalAlpha *= 0.25;
-      drawNode(c, node, paint, transform, options.ports);
-      c.restore();
-    });
+    // Admission ports must remain visible over warehouse ports regardless of document order.
+    for (const admission of [false, true]) {
+      layout.nodes.forEach((node, index) => {
+        if (isFloor(node.templateId) || isAdmission(node.templateId) !== admission) return;
+        paintNode(node, index);
+      });
+    }
   }
 
   layer('fluid');
