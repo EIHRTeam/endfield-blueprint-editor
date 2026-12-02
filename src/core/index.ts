@@ -28,5 +28,6 @@ export {
 } from './geometry';
 export { undergroundRole, undergroundPeer, pairUnderground, unpair, removeNode } from './underground';
 export { validate, MAX_NODES, MAX_SIZE } from './validate';
+export type { ValidateOptions } from './validate';
 export { worldPorts, routeEndpoint, connectedRoute, mergeRoutes } from './routing';
 export * from './selection';

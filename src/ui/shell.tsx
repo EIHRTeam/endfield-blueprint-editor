@@ -353,8 +353,8 @@ export function Shell({ licence, loadingHidden, loadingText }: ShellProps) {
         <span id="saveStatus">本地自动保存</span>
       </footer>
 
-      <input id="fileIn" type="file" accept=".json,application/json" />
-      <input id="mergeFileIn" type="file" accept=".json,application/json" hidden />
+      <input id="fileIn" type="file" accept=".json,application/json,.zip,application/zip" />
+      <input id="mergeFileIn" type="file" accept=".json,application/json,.zip,application/zip" hidden />
     </>
   );
 }

@@ -484,6 +484,32 @@ dialog[open] {
   flex-direction: column;
   gap: 14px;
 }
+
+/* Blueprint picker for archives holding several share codes. */
+.picker-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-y: auto;
+  max-height: 55vh;
+}
+.picker-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 8px 10px;
+  text-align: left;
+  background: #1f2630;
+  border: 1px solid #3a4653;
+  border-radius: 8px;
+  color: inherit;
+  cursor: pointer;
+}
+.picker-row:hover {
+  border-color: #7ec9ff;
+  background: #263140;
+}
 .library-head {
   display: flex;
   justify-content: space-between;

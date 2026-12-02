@@ -8,7 +8,7 @@
  * Ported from the previous `editor_core.js` with byte-identical error strings: they are shown to the
  * user verbatim and are asserted by the regression suite.
  */
-import { beltKey, clone, placementError } from './geometry';
+import { beltKey, clone, footprint, placementError } from './geometry';
 import { undergroundRole } from './underground';
 import { validateReview } from './review';
 import type { BlueprintNode, BuildingIndex, Conveyor, Direction, Layout, PresentationDetails } from './types';
@@ -23,6 +23,18 @@ export const MAX_NODES = Number.POSITIVE_INFINITY;
 /** Maximum blueprint edge length, in cells. */
 export const MAX_SIZE = 50;
 
+/** Options for documents that do not come from this editor's own placement rules. */
+export interface ValidateOptions {
+  /**
+   * Accept devices whose footprints overlap.
+   *
+   * The game stacks devices on purpose — loaders sit on machines, warehouse buses and admission
+   * ports form a floor layer — and its own exported blueprints contain those overlaps. Importing such
+   * a blueprint must not be rejected by this editor's stricter placement rules.
+   */
+  tolerateOverlap?: boolean;
+}
+
 /**
  * Validates a raw document and returns a normalized deep copy.
  *
@@ -30,7 +42,7 @@ export const MAX_SIZE = 50;
  *
  * @throws Error with a user-facing Chinese message when the document is unusable.
  */
-export function validate(input: unknown, buildings: BuildingIndex): Layout {
+export function validate(input: unknown, buildings: BuildingIndex, options: ValidateOptions = {}): Layout {
   if (!input || typeof input !== 'object' || Array.isArray(input)) throw Error('蓝图必须是 JSON 对象');
   const source = input as Record<string, unknown>;
   if (source.schemaVersion != null && source.schemaVersion !== 2) throw Error('不支持此蓝图文件版本');
@@ -56,7 +68,7 @@ export function validate(input: unknown, buildings: BuildingIndex): Layout {
   if (!Array.isArray(data.nodes) || !Array.isArray(data.conveyors)) throw Error('nodes / conveyors 必须为数组');
   if (data.conveyors.length > data.size.x * data.size.z * 2) throw Error('线路数量超过网格容量');
 
-  data.nodes.forEach((node, i) => validateNode(data, buildings, node, i));
+  data.nodes.forEach((node, i) => validateNode(data, buildings, node, i, options));
   validatePairs(data.nodes);
   // Occupied cells grow as conveyors are validated, so a duplicate is reported on the later cell.
   const occupied = new Set<string>();
@@ -118,7 +130,13 @@ function validatePresentation(presentation: unknown): void {
   }
 }
 
-function validateNode(data: Layout, buildings: BuildingIndex, node: BlueprintNode, i: number): void {
+function validateNode(
+  data: Layout,
+  buildings: BuildingIndex,
+  node: BlueprintNode,
+  i: number,
+  options: ValidateOptions,
+): void {
   if (!node || typeof node.templateId !== 'string' || !Object.hasOwn(buildings, node.templateId)) {
     throw Error(`第 ${i + 1} 个设备 ID 未知：${node?.templateId}`);
   }
@@ -154,8 +172,16 @@ function validateNode(data: Layout, buildings: BuildingIndex, node: BlueprintNod
   }
   if (node.closedPorts?.length && building.editablePorts === false) throw Error('该设备不支持逐个隐藏接口');
 
-  const error = placementError(data, buildings, node, i);
-  if (error) throw Error(`第 ${i + 1} 个设备${error}`);
+  if (!options.tolerateOverlap) {
+    const error = placementError(data, buildings, node, i);
+    if (error) throw Error(`第 ${i + 1} 个设备${error}`);
+  } else {
+    // Bounds are still enforced; only the "another device is here" half is relaxed.
+    const f = footprint(node, buildings);
+    if (f.x0 < 0 || f.z0 < 0 || f.x0 + f.w > data.size.x || f.z0 + f.d > data.size.z) {
+      throw Error(`第 ${i + 1} 个设备超出蓝图边界`);
+    }
+  }
 }
 
 function validatePairs(nodes: BlueprintNode[]): void {

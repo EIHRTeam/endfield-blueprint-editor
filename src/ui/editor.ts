@@ -22,6 +22,7 @@ import {
   undergroundPeer,
   validate,
 } from '../core';
+import type { ValidateOptions } from '../core';
 import type {
   BlueprintNode,
   Building,
@@ -784,8 +785,8 @@ export class Editor {
   }
 
   /** `importLayout(input)` of the original's file handler, including its missing-icon notice. */
-  importLayout(input: unknown): void {
-    const next = validate(input, this.buildings);
+  importLayout(input: unknown, options: ValidateOptions = {}): void {
+    const next = validate(input, this.buildings, options);
     this.selected = -1;
     this.selection = null;
     this.gesture = null;

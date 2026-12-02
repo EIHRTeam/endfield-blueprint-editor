@@ -10,6 +10,9 @@
  * Returns a teardown that removes every listener, so a remount cannot double-bind.
  */
 import { mergeRoutes, pairUnderground } from '../core';
+import { isOfficialBlueprint, officialToLayout } from '../core/official';
+import { readZipEntries } from '../app/zip';
+import { pickBlueprint } from './officialPicker';
 import { selectionBounds } from '../core/selection';
 import type { Direction, Layout } from '../core/types';
 import { exportCanvas as renderCanvas } from './canvasExport';
@@ -452,6 +455,20 @@ export function wireEditor(editor: Editor, base: string, hooks: WiringHooks): ()
   bind('btnMerge', 'click', () => el<HTMLInputElement>('mergeFileIn')?.click());
   bind('mergeFileIn', 'change', () => void importFile(editor, true));
   bind('btnImport', 'click', () => el<HTMLInputElement>('fileIn')?.click());
+  // Dropping a blueprint file on the canvas opens it, mirroring the import button.
+  const dropTarget = el('wrap') ?? document.body;
+  on(dropTarget, 'dragover', ((event: DragEvent) => {
+    if (!event.dataTransfer?.types.includes('Files')) return;
+    event.preventDefault();
+    event.dataTransfer.dropEffect = 'copy';
+  }) as EventListener);
+  on(dropTarget, 'drop', ((event: DragEvent) => {
+    const file = event.dataTransfer?.files?.[0];
+    if (!file) return;
+    event.preventDefault();
+    if (editor.pasting) editor.cancelPaste();
+    void importOne(editor, file, false);
+  }) as EventListener);
   bind('fileIn', 'change', () => void importFile(editor));
   bind('btnJson', 'click', () => downloadJson(editor));
   bind('btnCopyMaterials', 'click', async () => {
@@ -607,30 +624,87 @@ function downloadJson(editor: Editor): void {
   );
 }
 
-/** `#fileIn` handler of the original. */
+/** `#fileIn` handler of the original, extended with the game's own blueprint format and zip archives. */
 async function importFile(editor: Editor, merge = false): Promise<void> {
   const input = el<HTMLInputElement>(merge ? 'mergeFileIn' : 'fileIn');
   const file = input?.files?.[0];
   if (input) input.value = '';
-  if (!file) return;
+  if (file) await importOne(editor, file, merge);
+}
+
+/** One dropped or chosen file, whichever way it arrived. */
+async function importOne(editor: Editor, file: File, merge: boolean): Promise<void> {
   try {
-    // Recognition results embed preview images, so they may exceed a plain layout's limit. The web
-    // edition only takes the layout out of such a result; review mode exists only in the desktop app.
-    if (file.size > 64 * 1024 * 1024) throw Error('JSON 文件过大');
-    const parsed: unknown = JSON.parse(await file.text());
-    const envelope = parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : null;
-    const recognized = Boolean(envelope && 'layout' in envelope && 'report' in envelope);
-    if (DESKTOP_EDITION && !merge && recognized) {
-      // A screenshot/recording recognition result: import it straight into review mode.
-      window.dispatchEvent(new CustomEvent(RECOGNITION_IMPORT_EVENT, { detail: parsed }));
+    if (file.size > 64 * 1024 * 1024) throw Error('文件过大');
+    if (/\.zip$/i.test(file.name) || file.type === 'application/zip') {
+      await importArchive(editor, file, merge);
       return;
     }
-    if (file.size > 10 * 1024 * 1024 && !recognized) throw Error('JSON 文件过大');
-    if (merge) editor.mergeLayout(envelope && 'layout' in envelope ? envelope.layout : parsed);
-    else editor.importLayout(envelope && 'layout' in envelope ? envelope.layout : parsed);
+    await importText(editor, await file.text(), merge, file.name);
   } catch (error) {
     editor.message(`导入失败：${(error as Error).message}`, true);
   }
+}
+
+/**
+ * Opens one JSON document: this editor's layout, a recognition result, or an official blueprint.
+ *
+ * The official format is converted first, so everything downstream sees the editor's own model.
+ */
+async function importText(editor: Editor, text: string, merge: boolean, label = ''): Promise<void> {
+  const parsed: unknown = JSON.parse(text);
+  const envelope = parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : null;
+  const recognized = Boolean(envelope && 'layout' in envelope && 'report' in envelope);
+  if (DESKTOP_EDITION && !merge && recognized) {
+    // A screenshot/recording recognition result: import it straight into review mode.
+    window.dispatchEvent(new CustomEvent(RECOGNITION_IMPORT_EVENT, { detail: parsed }));
+    return;
+  }
+  const official = isOfficialBlueprint(parsed) ? officialToLayout(parsed, editor.buildings) : null;
+  const document = official ? official.layout : envelope && 'layout' in envelope ? envelope.layout : parsed;
+  if (merge) editor.mergeLayout(document);
+  // The game stacks devices on purpose (loaders on machines, buses and admission ports as a floor),
+  // so its own blueprints must not be rejected by this editor's stricter placement rules.
+  else editor.importLayout(document, official ? { tolerateOverlap: true } : {});
+  if (official) {
+    // The generic "已导入 N 个设备" line is right but hides the conversions; say what was dropped.
+    const source = official.code ? `官方蓝图 ${official.code}` : `官方蓝图 ${label}`.trim();
+    const problems = official.warnings.length ? `；${official.warnings.join('；')}` : '';
+    editor.message(
+      `${source}：${official.layout.nodes.length} 个设备 / ${official.layout.conveyors.length} 段线路${problems}`,
+    );
+  }
+}
+
+/** Opens every blueprint inside a zip; a multi-blueprint archive asks which one to load. */
+async function importArchive(editor: Editor, file: Blob, merge: boolean): Promise<void> {
+  const entries = await readZipEntries(file);
+  if (!entries.length) throw Error('压缩包里没有 JSON 蓝图');
+  const documents: Array<{ label: string; detail: string; text: string }> = [];
+  for (const entry of entries) {
+    // oxlint-disable-next-line no-await-in-loop -- entries are inflated one at a time on purpose
+    const text = await entry.text();
+    try {
+      const parsed: unknown = JSON.parse(text);
+      if (!isOfficialBlueprint(parsed) && !(parsed && typeof parsed === 'object' && 'nodes' in parsed)) continue;
+      const official = isOfficialBlueprint(parsed) ? officialToLayout(parsed, editor.buildings) : null;
+      const layout = official ? official.layout : (parsed as Layout);
+      documents.push({
+        label: official?.code ?? layout.name ?? entry.name,
+        detail: `${layout.nodes?.length ?? 0} 个设备 / ${layout.conveyors?.length ?? 0} 段线路`,
+        text,
+      });
+    } catch {
+      /* A share-code archive may also carry images or unreadable entries; skip them silently. */
+    }
+  }
+  if (!documents.length) throw Error('压缩包里没有可识别的蓝图 JSON');
+  const chosen = documents.length === 1 ? 0 : await pickBlueprint(documents, '选择要打开的蓝图');
+  if (chosen === null) {
+    editor.message('已取消导入');
+    return;
+  }
+  await importText(editor, documents[chosen]!.text, merge, documents[chosen]!.label);
 }
 
 /**
