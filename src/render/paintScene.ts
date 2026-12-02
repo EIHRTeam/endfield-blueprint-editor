@@ -185,7 +185,8 @@ export function drawNode(
     for (const layer of statusLayers[node.itemStatus ?? 'normal'] ?? []) {
       let image: CanvasImageSource | null = assets.get(layer.asset);
       if (!image) continue;
-      if (layer.theme) image = assets.tintedStatus(layer.asset, image as HTMLImageElement, node.itemStatusColor || '#00ffff');
+      if (layer.theme)
+        image = assets.tintedStatus(layer.asset, image as HTMLImageElement, node.itemStatusColor || '#00ffff');
       c.drawImage(
         image,
         x + w / 2 + (layer.x / 128) * s,
