@@ -219,15 +219,20 @@ export function officialToLayout(input: unknown, buildings: BuildingIndex): Offi
     }
     const direction = officialDirection(raw);
     const extent = dims(buildings[templateId]!, direction);
-    // Rows are mirrored, so the device's top edge here is its far edge in the document.
-    const pzTop = z - pz - extent.d;
-    if (!fits(px, pzTop, extent.w, extent.d)) {
+    // The document names a corner of the device, and rotating the device walks that corner around its
+    // footprint: top-left, then bottom-left, bottom-right, top-right. Rows are mirrored as well, so
+    // the corner lands on the opposite side of the row.
+    const cornerX = direction >= 2 ? -(extent.w - 1) : 0;
+    const cornerZ = direction === 1 || direction === 2 ? extent.d - 1 : 0;
+    const pxTop = px + cornerX;
+    const pzTop = z - pz - extent.d + cornerZ;
+    if (!fits(pxTop, pzTop, extent.w, extent.d)) {
       dropped += 1;
       continue;
     }
-    width = Math.max(width, px + extent.w);
+    width = Math.max(width, pxTop + extent.w);
     depth = Math.max(depth, pzTop + extent.d);
-    const node: BlueprintNode = { templateId, position: { x: px, z: pzTop }, direction };
+    const node: BlueprintNode = { templateId, position: { x: pxTop, z: pzTop }, direction };
     if (typeof raw.productIcon === 'string' && raw.productIcon) node.productIcon = raw.productIcon;
     nodes.push(node);
   }

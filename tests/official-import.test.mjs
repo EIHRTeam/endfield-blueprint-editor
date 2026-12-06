@@ -82,9 +82,11 @@ checks.check('devices keep their position, rotation and product icon', () => {
   assert.equal(code, 'EF01TEST');
   assert.equal(layout.name, '测试蓝图');
   assert.deepEqual(layout.size, { x: 20, z: 20 });
-  // Rows are mirrored: the document counts from the far side, the editor from the top.
+  // Two conversions stack up here: rows are mirrored (the document counts from the far side), and the
+  // device's named corner walks around its footprint as it rotates — a 90° turn moves it to the far
+  // row of the footprint, so the 3×3 furnace lands one row lower than a plain mirror would put it.
   assert.deepEqual(layout.nodes, [
-    { templateId: 'furnance_1', position: { x: 4, z: 11 }, direction: 1, productIcon: 'item_iron_nugget' },
+    { templateId: 'furnance_1', position: { x: 4, z: 13 }, direction: 1, productIcon: 'item_iron_nugget' },
     { templateId: 'loader_1', position: { x: 0, z: 19 }, direction: 0 },
   ]);
   assert.deepEqual(layout.conveyors, []);
