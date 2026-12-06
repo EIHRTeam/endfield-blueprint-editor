@@ -94,6 +94,11 @@ export function officialPoints(points: unknown): Array<{ x: number; z: number }>
   return cells;
 }
 
+/** A line's flow direction is a grid vector: mirroring the rows swaps +z and -z. */
+function mirrorDirection(direction: Direction): Direction {
+  return ((4 - direction) % 4) as Direction;
+}
+
 /** Unit step from one cell to the next, or null when they are not orthogonally adjacent. */
 function step(from: { x: number; z: number }, to: { x: number; z: number }): Direction | null {
   const dx = Math.sign(to.x - from.x);
@@ -188,13 +193,15 @@ export function officialToLayout(input: unknown, buildings: BuildingIndex): Offi
         const outgoing = i < cells.length - 1 ? step(cell, cells[i + 1]!) : null;
         // The last cell keeps the running direction: a belt does not turn on its final cell.
         const incoming = i > 0 ? step(cells[i - 1]!, cell) : null;
-        const direction = outgoing ?? incoming ?? fallback;
+        const direction = mirrorDirection(outgoing ?? incoming ?? fallback);
         const from = incoming;
-        const belt: Conveyor = { x: cell.x, z: cell.z, kind: lineKind, dir: direction };
+        const belt: Conveyor = { x: cell.x, z: z - 1 - cell.z, kind: lineKind, dir: direction };
         // `fromDir` records the incoming direction so corners route like the original path.
         // A reversal would be a one-cell U-turn, which the editor rejects; keep the cell straight.
-        if (from !== null && from !== direction && (from + 2) % 4 !== direction) belt.fromDir = from;
-        const key = `${lineKind}:${cell.x},${cell.z}`;
+        if (from !== null && from !== direction && (from + 2) % 4 !== direction) {
+          belt.fromDir = mirrorDirection(from);
+        }
+        const key = `${lineKind}:${cell.x},${belt.z}`;
         if (!conveyors.has(key)) conveyors.set(key, belt);
       }
       continue;
@@ -212,13 +219,15 @@ export function officialToLayout(input: unknown, buildings: BuildingIndex): Offi
     }
     const direction = officialDirection(raw);
     const extent = dims(buildings[templateId]!, direction);
-    if (!fits(px, pz, extent.w, extent.d)) {
+    // Rows are mirrored, so the device's top edge here is its far edge in the document.
+    const pzTop = z - pz - extent.d;
+    if (!fits(px, pzTop, extent.w, extent.d)) {
       dropped += 1;
       continue;
     }
     width = Math.max(width, px + extent.w);
-    depth = Math.max(depth, pz + extent.d);
-    const node: BlueprintNode = { templateId, position: { x: px, z: pz }, direction };
+    depth = Math.max(depth, pzTop + extent.d);
+    const node: BlueprintNode = { templateId, position: { x: px, z: pzTop }, direction };
     if (typeof raw.productIcon === 'string' && raw.productIcon) node.productIcon = raw.productIcon;
     nodes.push(node);
   }

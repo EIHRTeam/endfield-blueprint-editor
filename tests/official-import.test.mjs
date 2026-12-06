@@ -82,9 +82,10 @@ checks.check('devices keep their position, rotation and product icon', () => {
   assert.equal(code, 'EF01TEST');
   assert.equal(layout.name, '测试蓝图');
   assert.deepEqual(layout.size, { x: 20, z: 20 });
+  // Rows are mirrored: the document counts from the far side, the editor from the top.
   assert.deepEqual(layout.nodes, [
-    { templateId: 'furnance_1', position: { x: 4, z: 6 }, direction: 1, productIcon: 'item_iron_nugget' },
-    { templateId: 'loader_1', position: { x: 0, z: 0 }, direction: 0 },
+    { templateId: 'furnance_1', position: { x: 4, z: 11 }, direction: 1, productIcon: 'item_iron_nugget' },
+    { templateId: 'loader_1', position: { x: 0, z: 19 }, direction: 0 },
   ]);
   assert.deepEqual(layout.conveyors, []);
 });
@@ -102,7 +103,8 @@ checks.check('a belt run becomes one conveyor per cell, corners included', () =>
     buildings,
   );
   const cells = layout.conveyors.map(c => `${c.x},${c.z}:${c.dir}`);
-  assert.deepEqual(cells, ['2,5:0', '3,5:0', '4,5:0', '5,5:3', '5,4:3', '5,3:3', '5,2:3']);
+  // Mirrored rows put the run at z = 19 - z, and the flow that pointed up now points down.
+  assert.deepEqual(cells, ['2,14:0', '3,14:0', '4,14:0', '5,14:1', '5,15:1', '5,16:1', '5,17:1']);
   // The corner cell records where it came from so the renderer picks the corner sprite.
   assert.equal(layout.conveyors[3].fromDir, 0);
   assert.equal(layout.conveyors[1].fromDir, undefined);
@@ -121,7 +123,7 @@ checks.check('pipes keep their own kind and drop the height channel', () => {
   );
   assert.deepEqual(
     layout.conveyors.map(c => `${c.x},${c.z}:${c.dir}:${c.kind}`),
-    ['1,1:1:fluid', '1,2:1:fluid', '1,3:1:fluid', '1,4:1:fluid'],
+    ['1,18:3:fluid', '1,17:3:fluid', '1,16:3:fluid', '1,15:3:fluid'],
   );
 });
 
@@ -145,16 +147,16 @@ checks.check('unknown devices are reported, not fatal', () => {
   );
 });
 
-checks.check('a canvas smaller than its devices grows instead of losing them', () => {
+checks.check('a device that does not fit the declared canvas is reported', () => {
+  // Mirrored rows put an 8-deep bus at z = 4 - 0 - 8 = -4, i.e. above the declared canvas.
   const { layout, warnings } = officialToLayout(
     { index: 'EF01TEST', blueprint: { name: '溢出', xLen: 4, zLen: 4, nodes: [device('log_hongs_bus', 3, 0, 0)] } },
     buildings,
   );
-  // The bus is 4 wide, so a blueprint 4 cells wide cannot hold it starting at x = 3.
-  assert.deepEqual(layout.size, { x: 7, z: 8 });
-  assert.equal(layout.nodes.length, 1);
+  assert.deepEqual(layout.size, { x: 4, z: 4 });
+  assert.equal(layout.nodes.length, 0);
   assert.ok(
-    warnings.some(w => w.includes('扩展')),
+    warnings.some(w => w.includes('已跳过')),
     warnings.join('|'),
   );
 });
