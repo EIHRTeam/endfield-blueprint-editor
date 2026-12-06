@@ -51,11 +51,13 @@ checks.check('detects the official wrapper and rejects a plain layout', () => {
   assert.equal(isOfficialBlueprint({ blueprint: { nodes: [] } }), false);
 });
 
-checks.check('sparse points repeat the previous coordinate', () => {
+checks.check('omitted point coordinates mean zero, not "repeat the previous"', () => {
+  // The document is protobuf JSON: fields equal to their zero value are dropped. `position: {}` on a
+  // device at the origin proves it, so `{z: 7}` is the cell (0, 7), not (previous x, 7).
   assert.deepEqual(officialPoints([{ x: 3, z: 4 }, { z: 7 }, { x: 9, y: 3 }]), [
     { x: 3, z: 4 },
-    { x: 3, z: 7 },
-    { x: 9, z: 7 },
+    { x: 0, z: 7 },
+    { x: 9, z: 0 },
   ]);
 });
 

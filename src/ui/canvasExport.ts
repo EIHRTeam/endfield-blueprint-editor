@@ -65,7 +65,9 @@ export async function exportCanvas(
   options: CanvasExportOptions = {},
 ): Promise<HTMLCanvasElement> {
   const paint = editor.paintContextPublic();
-  const source = validate(clone(layout), paint.buildings);
+  // Exporting must work for documents the editor accepts, and documents imported from the game's own
+  // blueprints stack devices on purpose — rendering does not care, so only bounds are enforced.
+  const source = validate(clone(layout), paint.buildings, { tolerateOverlap: true });
   // Reject invalid settings and clearly oversized canvases before loading or allocating anything.
   canvasExportMetrics(source, paint.buildings, cell, transparent, options);
   await editor.prepareScene(source, base);

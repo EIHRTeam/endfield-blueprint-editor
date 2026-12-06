@@ -7,6 +7,7 @@
  * part of migrating the app rather than replacing it.
  */
 import type { Bounds, Layout, Point } from '../core/types';
+import type { ValidateOptions } from '../core/validate';
 import type { CanvasExportOptions } from './canvasExport';
 import type { PreviewExportOptions } from './presentationPaint';
 import type { Editor } from './editor';
@@ -17,7 +18,8 @@ import { exportCanvas } from './wiring';
 
 export interface PublicEditor {
   getData: () => Layout;
-  importLayout: (input: unknown) => void;
+  /** `options` lets embedders load documents that break this editor's stricter placement rules. */
+  importLayout: (input: unknown, options?: ValidateOptions) => void;
   mergeLayout: (input: unknown) => void;
   selectRegion: (bounds: Bounds) => void;
   copySelection: () => boolean;
@@ -66,8 +68,8 @@ export function publishApi(editor: Editor, state: PresentationState, base: strin
 
   const api: PublicEditor = {
     getData: () => structuredClone(editor.data),
-    importLayout: input => {
-      editor.importLayout(input);
+    importLayout: (input, options) => {
+      editor.importLayout(input, options);
     },
     mergeLayout: input => editor.mergeLayout(input),
     selectRegion: bounds => editor.selectRegion(bounds),

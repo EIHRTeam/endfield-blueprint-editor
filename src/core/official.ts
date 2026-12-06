@@ -72,17 +72,24 @@ export function officialDirection(node: Record<string, unknown>): Direction {
   return (((turns % 4) + 4) % 4) as Direction;
 }
 
-/** Expands the sparse `points` list into absolute cells. The `y` (height) channel is ignored. */
+/**
+ * Expands a `points` list into absolute cells, filling in the coordinates the document omits.
+ *
+ * The file is protobuf JSON, which drops fields equal to their zero value — the same reason a device
+ * at the origin has `position: {}` and one at x = 20 has `position: { x: 20 }`. A point that lists
+ * only `z` therefore sits at **x = 0**, not at the previous point's x: "repeat the previous value"
+ * pulls every such run that few cells short of the canvas edge, exactly where the game's pipes and
+ * belts touch the border. The `y` channel is the pipe's height and is ignored here.
+ */
 export function officialPoints(points: unknown): Array<{ x: number; z: number }> {
   if (!Array.isArray(points)) return [];
   const cells: Array<{ x: number; z: number }> = [];
-  let x = 0;
-  let z = 0;
   for (const point of points) {
     if (!isRecord(point)) continue;
-    if (Number.isInteger(point.x)) x = point.x as number;
-    if (Number.isInteger(point.z)) z = point.z as number;
-    cells.push({ x, z });
+    cells.push({
+      x: Number.isInteger(point.x) ? (point.x as number) : 0,
+      z: Number.isInteger(point.z) ? (point.z as number) : 0,
+    });
   }
   return cells;
 }
