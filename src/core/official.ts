@@ -99,6 +99,19 @@ function mirrorDirection(direction: Direction): Direction {
   return ((4 - direction) % 4) as Direction;
 }
 
+/**
+ * The euler angle a belt or pipe stores is **not** the device rotation.
+ *
+ * A device's `direction.y` is its own quarter turn, but a line stores the direction it flows and the
+ * two conventions differ by one step: `y = 90` means "flowing +x" (this editor's 0), so the mapping is
+ * `1 - y/90`. Reading it like a device rotation turns every run a quarter turn off, which is what made
+ * belts meet their devices pointing the wrong way.
+ */
+function lineDirection(node: { direction?: unknown }): Direction {
+  const turns = Math.round(officialDirection(node) / 1);
+  return ((((1 - turns) % 4) + 4) % 4) as Direction;
+}
+
 /** Unit step from one cell to the next, or null when they are not orthogonally adjacent. */
 function step(from: { x: number; z: number }, to: { x: number; z: number }): Direction | null {
   const dx = Math.sign(to.x - from.x);
@@ -180,8 +193,16 @@ export function officialToLayout(input: unknown, buildings: BuildingIndex): Offi
         brokenRuns += 1;
         continue;
       }
-      // A one-cell run has no direction of its own; fall back to the run's declared rotation.
-      const fallback = officialDirection(raw);
+      // Every cell of a run carries two directions: where the belt enters and where it leaves. Interior
+      // cells get both from the path, but the first and last cell each have only one neighbour — their
+      // other side is the run's declared `directionIn` / `directionOut`. Without those the run is drawn
+      // as if it ended straight, which is exactly where it meets a device: the belt then stops pointing
+      // the wrong way and the port decoration is lost.
+      const fallback = lineDirection(raw);
+      const declaredIn = lineDirection({ direction: raw.directionIn });
+      const declaredOut = lineDirection({ direction: raw.directionOut });
+      const hasIn = isRecord(raw.directionIn) && Object.keys(raw.directionIn).length > 0;
+      const hasOut = isRecord(raw.directionOut) && Object.keys(raw.directionOut).length > 0;
       for (let i = 0; i < cells.length; i += 1) {
         const cell = cells[i]!;
         if (!fits(cell.x, cell.z, 1, 1)) {
@@ -190,16 +211,21 @@ export function officialToLayout(input: unknown, buildings: BuildingIndex): Offi
         }
         width = Math.max(width, cell.x + 1);
         depth = Math.max(depth, cell.z + 1);
-        const outgoing = i < cells.length - 1 ? step(cell, cells[i + 1]!) : null;
-        // The last cell keeps the running direction: a belt does not turn on its final cell.
+        const last = i === cells.length - 1;
+        const outgoing = last ? null : step(cell, cells[i + 1]!);
         const incoming = i > 0 ? step(cells[i - 1]!, cell) : null;
-        const direction = mirrorDirection(outgoing ?? incoming ?? fallback);
-        const from = incoming;
-        const belt: Conveyor = { x: cell.x, z: z - 1 - cell.z, kind: lineKind, dir: direction };
-        // `fromDir` records the incoming direction so corners route like the original path.
+        const out = outgoing === null ? null : mirrorDirection(outgoing);
+        const into = incoming === null ? null : mirrorDirection(incoming);
+        const direction = last
+          ? hasOut
+            ? mirrorDirection(declaredOut)
+            : (into ?? mirrorDirection(fallback))
+          : (out ?? mirrorDirection(fallback));
         // A reversal would be a one-cell U-turn, which the editor rejects; keep the cell straight.
+        const from = into ?? (i === 0 && hasIn ? mirrorDirection(declaredIn) : null);
+        const belt: Conveyor = { x: cell.x, z: z - 1 - cell.z, kind: lineKind, dir: direction };
         if (from !== null && from !== direction && (from + 2) % 4 !== direction) {
-          belt.fromDir = mirrorDirection(from);
+          belt.fromDir = from;
         }
         const key = `${lineKind}:${cell.x},${belt.z}`;
         if (!conveyors.has(key)) conveyors.set(key, belt);

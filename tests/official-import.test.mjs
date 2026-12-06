@@ -129,11 +129,14 @@ checks.check('pipes keep their own kind and drop the height channel', () => {
   );
 });
 
-checks.check('a one-cell run still gets a direction', () => {
+checks.check('a one-cell run takes its direction from the line convention', () => {
+  // No `directionIn`/`directionOut`, so it falls back to the run's own rotation. A line's `direction.y`
+  // of 0 means "flowing -x" (a device rotation would read it as 0 = +x); mirroring the row turns that
+  // into +x, i.e. 3.
   const { layout } = officialToLayout(official([belt([{ x: 7, z: 7 }])]), buildings);
   assert.deepEqual(
     layout.conveyors.map(c => c.dir),
-    [0],
+    [3],
   );
 });
 
